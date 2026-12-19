@@ -1,0 +1,1594 @@
+{
+  "status": "pass",
+  "started_utc": "2026-10-25T21:39:01.060105+00:00",
+  "scope": "Rebuild the trainer successor and both preserved delivery disks in isolation.\n\nNo existing Build objects or Dist disks enter the build workspace. Dist copies\nare comparison references outside it. The earlier expensive original-depacker\nproof is reused only after its input/resource/log hashes are checked. A fresh\n668-sector NIB/G64 audit and G64 DOS extraction run inside the new workspace.\nEvery complete D64 must be byte-identical, and source/tool inputs must remain\nunchanged during the run. Native gameplay qualification remains separate.\n",
+  "isolation_folder": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e",
+  "isolated_workspace": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+  "copied_existing_build_objects": false,
+  "copied_dist_as_build_input": false,
+  "native_emulators_started": false,
+  "expected_artifact_sha256": {
+    "FlimbosQuest-Ultimate-Bitfire-Dali.d64": "25e95bb663294d56dbc0b7c1ad273e11211c73ec4890b9c7ba00b2cfaff9aeab",
+    "FlimbosQuest-Bitfire-Dali.d64": "fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63",
+    "FlimbosQuest-Extracted-Dali.d64": "7c53deb5595a01a7b23b18e3757c2963c237d0ab359f46281736bf492325fbee"
+  },
+  "inputs": [
+    {
+      "path": "tools/build_bitfire.py",
+      "bytes": 5854,
+      "sha256": "5e610b2e3360033cbb4f5d7936678edf9a89d0b6f6c1246eaa8d15abeecc705a",
+      "original_input": false
+    },
+    {
+      "path": "tools/build_game.py",
+      "bytes": 4628,
+      "sha256": "bf7469913519674232e8797808bea699c8d24b138a60c2b28e0c3485ba450f22",
+      "original_input": false
+    },
+    {
+      "path": "tools/build_extracted_disk.py",
+      "bytes": 10464,
+      "sha256": "b6ff681e96cde49cb5571e453d4995279423b2b480743f41e8ea0d898314e952",
+      "original_input": false
+    },
+    {
+      "path": "tools/build_ultimate.py",
+      "bytes": 9967,
+      "sha256": "50a7db93fa71d82f45b228ce8351865a34f92eb23dd390f89f31a45af03cfcbd",
+      "original_input": false
+    },
+    {
+      "path": "tools/verify_game_disk.py",
+      "bytes": 9941,
+      "sha256": "25b8d3a05303d35394558f8765e55ce0c089a40ef5ed4081a5c57cdef3db8555",
+      "original_input": false
+    },
+    {
+      "path": "tools/resources.py",
+      "bytes": 9233,
+      "sha256": "75c01a69c8e00c34187e1e439dfc396e6212a31eee0c9806d8eeabf35533480b",
+      "original_input": false
+    },
+    {
+      "path": "tools/audit_nib.py",
+      "bytes": 12323,
+      "sha256": "bcb27287550349f39440cbe48cc22c156333170602e8c0026f4191daf05acfd5",
+      "original_input": false
+    },
+    {
+      "path": "tools/audit_original.py",
+      "bytes": 16076,
+      "sha256": "fe1ee6be5e60201a10d6420c36fda169ba1776662330cb8ce1dc6372e3dce9f1",
+      "original_input": false
+    },
+    {
+      "path": "tools/qualify_ultimate_rebuild.py",
+      "bytes": 15013,
+      "sha256": "fd0e4a1d0f09135eced27c094505f0a758f40b13b47efc19ebea95542aa1788e",
+      "original_input": false
+    },
+    {
+      "path": "Source/bitfire-state-copy.asm",
+      "bytes": 616,
+      "sha256": "064d4a1893cf41ef3f7f88989e5897295db41158c430858e522e35e5e78cc66d",
+      "original_input": false
+    },
+    {
+      "path": "Source/bitfireconfig-game.inc",
+      "bytes": 856,
+      "sha256": "ee6112d673141524a9604e57af1a2bf2b89398afeb70056271bb3629e1a6a99d",
+      "original_input": false
+    },
+    {
+      "path": "Source/bitfireconfig.inc",
+      "bytes": 856,
+      "sha256": "d13bbe5077112e85c5bcae397bedce78c86d64019ac1afc6cb1f844608e44fb5",
+      "original_input": false
+    },
+    {
+      "path": "Source/boot.asm",
+      "bytes": 1158,
+      "sha256": "d4283824ed255b530e007e8d86427b067954e78a0456d2e411be775165865f48",
+      "original_input": false
+    },
+    {
+      "path": "Source/game-docs.asm",
+      "bytes": 2521,
+      "sha256": "4d7068aa5a12675d219504a525b62974ee00340d46d01d12688ba17968c2b62c",
+      "original_input": false
+    },
+    {
+      "path": "Source/game-loader.asm",
+      "bytes": 593,
+      "sha256": "f4db2ca557323f93ee832a51e7f7327fb4fda8f6b413bc0408cd5ef860d30651",
+      "original_input": false
+    },
+    {
+      "path": "Source/loader-wrapper.asm",
+      "bytes": 1255,
+      "sha256": "89815b24a4427db5e6c62c8db32617bd10ed808e5828bc48dbb9f6d60938b23a",
+      "original_input": false
+    },
+    {
+      "path": "Source/loaderconfig.inc",
+      "bytes": 10989,
+      "sha256": "04894411b4900b26ccf73cce12013f53417dbf2e2814495c199a530da39a6157",
+      "original_input": false
+    },
+    {
+      "path": "Source/story-exit.asm",
+      "bytes": 2142,
+      "sha256": "c7c0b0a0691c03bcee518cfbb12662faca206f68a47cadb8bd6e3cd1fb9651db",
+      "original_input": false
+    },
+    {
+      "path": "Source/trainer-engine.asm",
+      "bytes": 5392,
+      "sha256": "e6c96503e1e441b9d21fe4d290722f01432a8e661bc4d5b8ba06860ccf7beea2",
+      "original_input": false
+    },
+    {
+      "path": "Source/trainer-menu.asm",
+      "bytes": 12891,
+      "sha256": "d030d8a4b67e7828837ffdab02870d13247005bd52726d507c8b01f8bffa0167",
+      "original_input": false
+    },
+    {
+      "path": "Source/ultimate-boot.asm",
+      "bytes": 1538,
+      "sha256": "23a955362a2548965e5605bee1ddcdc9657a4860dfbe309674eeee2d20497bfd",
+      "original_input": false
+    },
+    {
+      "path": "Source/ultimate-loader-wrapper.asm",
+      "bytes": 1785,
+      "sha256": "7f6783a6938c8a70d43568018d986c4e485e1908f3ce2b49afa459358407bec5",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/provenance.json",
+      "bytes": 779,
+      "sha256": "7fc00b9ad4d7a5496303dcd2cc46ae4cd7c34ac21c1759c494169546490cc758",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/README.md",
+      "bytes": 3050,
+      "sha256": "bb8bff3c78fb4d68fa78d6eec9fbe91ee36ba5b224d49381654b589dfb2aad0c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/.gitmodules",
+      "bytes": 156,
+      "sha256": "7e3d653790b44cfe867d354e5d791ea6dd8543f427335b59764c9b0b0dbf2855",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/benchmark_bitfire.ods",
+      "bytes": 58390,
+      "sha256": "fde811addba44efab6fdb2504e14238f6c12bd9c407eea9e0f966e2cc391c72b",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/checksum.asm",
+      "bytes": 13717,
+      "sha256": "1f5014430ef4e69e2e239d10e1ecbbc3ce8752bc28cb0eda5c7f06662c75d00d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/a",
+      "bytes": 8571,
+      "sha256": "5339614ed34f01326ad3db086aa108165c59f0a62df8071f9f5c77c041e3dc86",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/a.lz",
+      "bytes": 2886,
+      "sha256": "099e3731f3734e85803ba92d84b31747fce67ef635e337070e32f0d0707e7b19",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/b",
+      "bytes": 38786,
+      "sha256": "c37dc9928c3802931c1958312d65ce4d5350dcb59017020dbc68fcce70f7d499",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/b.lz",
+      "bytes": 21792,
+      "sha256": "b9fb859fe05be941cdf9e5958692235a3ba0aaba9679295b90e342c0b3aae3b4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/c",
+      "bytes": 18690,
+      "sha256": "d32d6df078a5f97e4f68eaaa7bef761a72b53c454e7e0ff8d9df688d7f31b5c2",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/c.lz",
+      "bytes": 4793,
+      "sha256": "076e4fc0b4ae783410ebb702c5226fd44905ca4ca916008f002b0404e7242d81",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/d",
+      "bytes": 6530,
+      "sha256": "6df7076afdd9a3bbd8b8d32a37ccaedd285f16d4720b94b8542c8e464d89ff4c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/d.lz",
+      "bytes": 2581,
+      "sha256": "4e886dc484ac4dcb36a1c8f8c669ded84f957cb7bb42a70fb97b0d6e6d5ed521",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/e",
+      "bytes": 15874,
+      "sha256": "5b5a1e20ed1b0a27e759651aaa7d5b601b40b559b7820f60ea1a4d8e6e002cdf",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/e.lz",
+      "bytes": 10013,
+      "sha256": "3387befa53ed4b7ab58e033c1ff76574a1b9f287e46efedf28d15a472eab9234",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/f",
+      "bytes": 7064,
+      "sha256": "7ced5811b9f1b69b20d88ac0550f9ef100e6df512bcf231f63167da1eb79dd7f",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/f.lz",
+      "bytes": 4463,
+      "sha256": "34aca29612def9698b95021272b80dc32e48102b866a514176fabe93a11c5f3a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/g",
+      "bytes": 1751,
+      "sha256": "56bac50efd3c75dbcbabc8236061aba6a18895a432e7e93c170ac162599ea10c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/g.lz",
+      "bytes": 1168,
+      "sha256": "1e46cca6caee7f85ef67a586d490a81308d25d082e642d6c9d2ae90381677882",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/h",
+      "bytes": 1282,
+      "sha256": "4e0ccaacfbaecf9255085ef98a0c2c07461b3faadb606165fa94fb04cfb089ce",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/h.lz",
+      "bytes": 483,
+      "sha256": "53635caacd15632e9603b4ca9fd515f66956d70e7e1c49c1e541f9c44e3f86d2",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/i",
+      "bytes": 7170,
+      "sha256": "b47140b8785428caca47f605c7cb11885659b5cad81a8a2c48d8d3b6deca16d6",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/i.lz",
+      "bytes": 3609,
+      "sha256": "8c6c8e2d2ab785a885605a141b724b0cf5bcb3bb2fc8900733041b724b0b010d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/j",
+      "bytes": 7002,
+      "sha256": "12c7cd3fde1c45b02978633ed8c12f487c9ec5854733be6b4afba233bdafb596",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/j.lz",
+      "bytes": 3719,
+      "sha256": "ba7c3a8feab0c6323bc4363fdc78c55180739128f7b5b9ed914145f15a057508",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/k",
+      "bytes": 14850,
+      "sha256": "dcf2e46c0cd4a7fd0090fae254da33ff9d01efc5120ee858278a57dfdcad11b1",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/k.lz",
+      "bytes": 10062,
+      "sha256": "38d9e6cedc843f8ec046bc201b354863b91af7bf89f8fd05e0116eeadd042caf",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/l",
+      "bytes": 4610,
+      "sha256": "6f23b5742cefc4025d314fe1f1bbf8f901dd7b8a300e85468d12c2c79f5df434",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/l.lz",
+      "bytes": 2478,
+      "sha256": "31727aec93659e17367687e438e1fd882ed6ddd50db288ca53dce54c9ad78f58",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/m",
+      "bytes": 16291,
+      "sha256": "849cc75a116fd4236ef7fabbf2490fbade76a99439867049d266941d3248fdbd",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/m.lz",
+      "bytes": 3969,
+      "sha256": "d8435943c260ed4814c53c3b061e4c3533d65fc97ffc96b60075e640246bf33a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/n",
+      "bytes": 1529,
+      "sha256": "e419579fa2d5847b212b9df854308268c680d8348f5528ab8f984683f770077b",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/n.lz",
+      "bytes": 868,
+      "sha256": "59f98fed4df0ce42fff32eec2e7236386c1a5e4ebd7ec99c183de408edfb870d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/o",
+      "bytes": 6658,
+      "sha256": "7b12ca53d44422ea618bc5c03b538054c5695fc13bf948e2d8a5b57581d93c48",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/o.lz",
+      "bytes": 1714,
+      "sha256": "9b672e535b44cf1800fdeb72bdc1a7c962d11d1ee193e3e08ef26c3c3063c98e",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/p",
+      "bytes": 7938,
+      "sha256": "c34283463ac0844f705a64e9d36d98e9aec3f243a7ce79d595022d7ad5d0ddef",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/p.lz",
+      "bytes": 3496,
+      "sha256": "b63b4c68dd502e1ef790aa7de813622c77b8aec14d6d5b3a101f067b6bbd6b3e",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/q",
+      "bytes": 15981,
+      "sha256": "8b8f4b294b4eec004349ea5e6431c7887e525f23473b45d9622bb688e57cfbb6",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/q.lz",
+      "bytes": 10574,
+      "sha256": "c9af89e169aea419a717183b6f5d46f9ff1e8c55df00b7b2c172c56472529f37",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/r",
+      "bytes": 10242,
+      "sha256": "c1521c0b4ed5ed0074d5cb0f9334efb4f8a52e41d966a95745e5b35cd5f09b8a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/files/r.lz",
+      "bytes": 4654,
+      "sha256": "1c6f559b2745ec6c578c7047f1d58eb4040e9d95698b6923e20b1f5708fdb39f",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/benchmark/Makefile",
+      "bytes": 1313,
+      "sha256": "9bad54929f887e8e0da450d2eac894062a2a247a8d1be4089a6405f7bf75ece9",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/changelog",
+      "bytes": 7729,
+      "sha256": "1ce126f80e274436928cd55d0979fa176f3c83a8a19b65c33fb64df2b4f6731e",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/config.inc",
+      "bytes": 827,
+      "sha256": "a3fa1b4634451db84c7c36087f9a3b808543c3584658971d09cc3d09486423a7",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/crtwrite/bootstrap.asm",
+      "bytes": 3006,
+      "sha256": "f3b7d9eca57108a9401e5bcfec9cf3dca561650f7f43bb3e5acbcd992e742f9d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/crtwrite/crtwrite.c",
+      "bytes": 3857,
+      "sha256": "2bc7f55d361d49b230fecc2ab9dd6ce6f4339eabba9df7e7bd0bbab3086cfc31",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/crtwrite/debug.h",
+      "bytes": 2825,
+      "sha256": "7ed15de385a1b8abd6c5f1f9cdc4eed73c561a59672d18d59da58d0c2ad735a4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/crtwrite/loop.asm",
+      "bytes": 319,
+      "sha256": "8fce6f5969bfeef7c2b2baa7c00ee105bb220a3a2b030cacd4586a30f2ce0676",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/crtwrite/Makefile",
+      "bytes": 1227,
+      "sha256": "9acc1a1933a52add364aa7a9a51d02fb6da82c3fdc9e680f9d73e38bb4227534",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/d64write/d64.h",
+      "bytes": 6263,
+      "sha256": "48faaf34e25687da4bc18fb7a2d75132541fc98f7e66b5444c4f278635dea838",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/d64write/d64write.c",
+      "bytes": 47585,
+      "sha256": "78f3200efc32fdc4f92670bf7ac84a0dc016b4310b46396c0ab16fc720c8b5c1",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/d64write/debug.h",
+      "bytes": 3104,
+      "sha256": "3f7a8d89688d7220904e163554f1b9bd0b5437d33ce20d250529c0bc84d9421d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/d64write/Makefile",
+      "bytes": 622,
+      "sha256": "7cccc23dde82fe6eec9ab2f4cb9811e7367cf8ca343c7827556bc47d3e04c4af",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/d64write/romchar.h",
+      "bytes": 23077,
+      "sha256": "cdbb726d91e1c3330e3113ade3af4af38f6a4f7d22d6aad90a392ce5597ef179",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/d64write/stb_image.h",
+      "bytes": 283019,
+      "sha256": "9ca5ec77167c572851fb899f196375c5797b23f32e6a2fc9098e7b547ef700da",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/depack_only/example.asm",
+      "bytes": 1595,
+      "sha256": "1f91fbe8d87f1835ed3afbb89d417d5d6c6815da74ad01390c476476f5333b5c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/depack_only/Makefile",
+      "bytes": 384,
+      "sha256": "ea915b10869e1d0e2f63702fd2328b850265603b3884e99d40fc3d8c86be57f5",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/dirart/exampledir.bin",
+      "bytes": 562,
+      "sha256": "9fd314ea7a472f4a9c27145c1bfac62cc4e3a7c54b0417b69c0bf7b42e8b15a7",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/dirart/exampledir.png",
+      "bytes": 2705,
+      "sha256": "b1ae83cb6f33d4547e6592cabf795e4b91f7bdcf44dce7ceca621faa6c4c3553",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/bitfire/place_bitfire_as_a_submodule_here",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/bootstrap/boot.asm",
+      "bytes": 1496,
+      "sha256": "067984cb341c3c6732b0c7ca1a36c61fe833130f33df42519f81311448672159",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/bootstrap/Makefile",
+      "bytes": 318,
+      "sha256": "01e6631ecf8034eb80ba0fba400bb510293740b97bcbd627daef3dab72015200",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/config.inc",
+      "bytes": 1595,
+      "sha256": "20f2d5fad9b9393be4940b15ecf961f44930580ee09331e8520c0d3141e75b03",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/installer/installer.asm",
+      "bytes": 613,
+      "sha256": "c2ea9b52f9bf67d958408d7e12d8d795785196ecfb0c8f0c400bde696f3bf215",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/installer/Makefile",
+      "bytes": 261,
+      "sha256": "7babb8a64749de4963a43c4bf8c23491a6b4c76c86765033fd1fc01a6c2b0758",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/link/Makefile.example.for.demo.build",
+      "bytes": 3248,
+      "sha256": "10fa5608241578c520dac751e96d2abfa68a0f0195db26919fe4af7c9ab9a407",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/example_project/music.inc",
+      "bytes": 267,
+      "sha256": "5fdaa7215c71c48c2c64cafd09cc6e82a4ada031c8af64bc044e5de299b44efb",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/loadertest/example.asm",
+      "bytes": 1206,
+      "sha256": "0df4c35d714cde8b0314b69df180c138853e4720503c9f66ad9f27fbd94b22a4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/loadertest/files/pic1.bin",
+      "bytes": 8002,
+      "sha256": "35ebe0d0a92f1db5da39fb55b1f7c7febb9e2bff2f3952edcc4fc284209981d0",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/loadertest/files/pic2.bin",
+      "bytes": 8002,
+      "sha256": "164938d04fbdbf5bbc6dd216df6c4977bcf144de378b367f7264d8776f2bc924",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/example/loadertest/Makefile",
+      "bytes": 724,
+      "sha256": "40a51a3c7aef57edfcaf8ff525bc192ae620d63465a1e9b6a7fbf8ecf621112b",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/LICENSE",
+      "bytes": 1525,
+      "sha256": "69bf2163bfbd0a908f3e912ea6f1a6df288408d6f78ba0294499d8a3fdc9f9af",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/constants.inc",
+      "bytes": 261,
+      "sha256": "3add7304b263e097de10889c9eb79a07e53bf0b890d40071bd77669674631a54",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/detect.asm",
+      "bytes": 2577,
+      "sha256": "bed617c4e13e2f7bf545bbf222d7a16e547f24617c3b4827759259ebef9b9b86",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/drivecode.asm",
+      "bytes": 58305,
+      "sha256": "bcea2c9703767b3e500b61fdf17e54d0dad71ab7f20d151f83ec24fa069deb4a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/frag.c",
+      "bytes": 17840,
+      "sha256": "1ac404cad84ced0838c5aaacb0dbf9899bb78f6f4f8570398387549ba770ccc4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/gcr_tables.c",
+      "bytes": 11185,
+      "sha256": "8a9e812f69eea6fc8483d1623df7d65678d58796faebf8d3c7d1265dae7314a2",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/gcrstream.c",
+      "bytes": 6362,
+      "sha256": "0bf3e8034716171d58f8de28cb9fd100cc008b42b29c24ea7a5bbeec61567b71",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/installer.asm",
+      "bytes": 7969,
+      "sha256": "4a87837737b838f36e4eb840ed809855325eddf7821638a3fdb9b3932522baaf",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/Makefile",
+      "bytes": 2896,
+      "sha256": "3e1467f3bf2d9974c4eaaea71523cbee87d288347734a5ecebad5f99a5ccdbf5",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/resident.asm",
+      "bytes": 24585,
+      "sha256": "87d8f77d54f1c6dbee25a84cb3bc128e240f174cd1d25753cd7ad070a42708f1",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/tables1",
+      "bytes": 256,
+      "sha256": "c399c3da119f58adbf1dd39427d3f37c93329b6fc8897646b80d6443326fb39e",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/loader/tables2",
+      "bytes": 512,
+      "sha256": "b06f2dc08eef093ea6ce7691930a927ce0c2bac9adbe0568573adabc9d8ca915",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/convert.sh",
+      "bytes": 3225,
+      "sha256": "c3f0d9af738a072a11f86727bc678ca719710d027d1f8366cb282d1a7536bbbe",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/link_macros_64tass.inc",
+      "bytes": 4382,
+      "sha256": "d489416003d8f4a9d17c1b1f75eb7b93d1a25a7abb9cc09b0c78f92c12d9829b",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/link_macros_acme.inc",
+      "bytes": 4697,
+      "sha256": "7b8f20b90f84f5505597c1ebbad7e4324e4b74dc2539c0626e4fb054e0a5201c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/link_macros_ca65.inc",
+      "bytes": 4834,
+      "sha256": "ed07210d8b161f114f30f4b9a57a63aacd8f7f4db54d59afee65aafbdb4cc4e0",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/link_macros_dasm.inc",
+      "bytes": 4307,
+      "sha256": "341f192199287c7ef01513c40381e31af0149a7fa18ccc93853bef58f74d4e17",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/link_macros_dreamass.inc",
+      "bytes": 4674,
+      "sha256": "b7c327456f62dcf97c7b1f09c391bb7103f7fb2108165629bb25168e86cc10b7",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/link_macros_kickass.inc",
+      "bytes": 4505,
+      "sha256": "149bf826cb0b3e49fe5d4a5d5de9e651c4af28d990caf3e009ee253b7fd32ec0",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/macros/Makefile",
+      "bytes": 288,
+      "sha256": "2f1b8b79c9b1be0e31391b69cfedd1d7f58f9513d0cf04f6b74ec382a32e6c9c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/Makefile",
+      "bytes": 1185,
+      "sha256": "a0fa6bfc0a32f4a7090315fb7f973b6fcecbb456dff12a48c1f79091c82ceb7b",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/music.inc",
+      "bytes": 267,
+      "sha256": "5fdaa7215c71c48c2c64cafd09cc6e82a4ada031c8af64bc044e5de299b44efb",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/dali.c",
+      "bytes": 36408,
+      "sha256": "18d2e65ffa778c8ab112aa54cce7270d64027b3ff223f699e1c2a0c223bfa4a4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/dzx0_dali.asm",
+      "bytes": 9937,
+      "sha256": "35f1951faea2f5a1c86daeb89930273a69514199d02e84f411647a3aa865562c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/dzx0_orig_zx0_v1.asm",
+      "bytes": 5206,
+      "sha256": "565f88024aa7e748dd21752f7248a9c81f70b3003614cc65bff02cda421428f6",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/dzx0_orig_zx0_v2.asm",
+      "bytes": 4328,
+      "sha256": "07fba4bc0d2aecf58622b57b009f40acad4675f9863b7bac8956e7298627be57",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/example.asm",
+      "bytes": 1606,
+      "sha256": "6348aee6879f85a7b5bbea818c26caa8505d98626409b0a6600d4d593c9f659c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/Makefile",
+      "bytes": 4893,
+      "sha256": "4f42b8625ecdb37aa84118d04d5d5ddc8327f6055efa42772a6af7177a039a9a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/sfx.asm",
+      "bytes": 9927,
+      "sha256": "920584c121ccd19b8dfb0f82c6e9676341532ca898ebc3fa9a11e18fdb44f73c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/sfx_plus4.asm",
+      "bytes": 9629,
+      "sha256": "4229a0c4f7d06eb13f870a1b9860b07ea8f28698c854be160f65afa3d55f7e7e",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/dali/sfx_vc20.asm",
+      "bytes": 9508,
+      "sha256": "62292fc9fc911612701db214d5647f06daff7042981f71197d2d029386d50d4f",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/6502/depack.asm",
+      "bytes": 1876,
+      "sha256": "5f89683ff806445c62c316ef707f07a6d4c396ba90b9b396bf20d68df40aaeb4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/6502/dzx0_v1.asm",
+      "bytes": 5206,
+      "sha256": "565f88024aa7e748dd21752f7248a9c81f70b3003614cc65bff02cda421428f6",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/6502/dzx0_v2.asm",
+      "bytes": 4290,
+      "sha256": "1018ceae912f2e84c96bdcc4534e108e164e555f86caed00ba352d91a847d113",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/6502/Makefile",
+      "bytes": 198,
+      "sha256": "3a421a639c73aeec115be347bc488687fcaf4ea9c9e997cd76a406bcfb01dedf",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/6502/testfile",
+      "bytes": 8569,
+      "sha256": "aadb0ab7aafe535fc663e62eee989082c2a29a02d5550a227df4e27ab11e7e6d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/6502/testfile.zx0",
+      "bytes": 2884,
+      "sha256": "cb75893f49de689b4ae1ed309eaf2fbf724f02edcd941fd0d6eefcf9d28cabc9",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/compress.c",
+      "bytes": 8447,
+      "sha256": "f128d0f78e6865125779198fb795f79d650dab54163aaaf7f4fbebe47bb28444",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/compress.h",
+      "bytes": 1844,
+      "sha256": "1f076769f3310ad4df6d25da3ee16bd30b379c751be0a4dc0f165e9f75ad819c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/dzx0.c",
+      "bytes": 6228,
+      "sha256": "b5669c53b651ec3d298ec64ec142bbde8fad884b452ffcab750137f9be4d2b50",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/LICENSE",
+      "bytes": 1621,
+      "sha256": "30b34440293429db69c7b93d40d2d45fb2b19258a56039eea2e886ca175826ac",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/Makefile",
+      "bytes": 1266,
+      "sha256": "38cff9e1c588d797d767189eb501247a2edd652e6f018a9496abe365bae03289",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/optimize.c",
+      "bytes": 13129,
+      "sha256": "f2ee5b8ff396f4da5b14c8a57b69d12e4a718c91d14f4b001a6bec2e71bf3131",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/optimize.h",
+      "bytes": 1753,
+      "sha256": "49a201c3e1b20c68c593bf49cd0f6384366781b0ee4b057912060821d9616665",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/sfx.asm",
+      "bytes": 7915,
+      "sha256": "9eadf26ec302ac6b821ba5f09f2536c6b634313c018b10897963bb1348fdb637",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/zx0.c",
+      "bytes": 15766,
+      "sha256": "18286dcb619dc9c43a2615a20bcc98735cfe67d0756b2343fc642392c84facf5",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/packer/zx0/zx0.h",
+      "bytes": 2529,
+      "sha256": "1fde3b8d770a7cc686007f750c6a33e15dff03c940ad5b6ff8e2e9776deb23fd",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/README.md",
+      "bytes": 8057,
+      "sha256": "63eada3621b2df8b8a05f8efc3d28027ab14ba41f9c6b3284a2c5e1f616f3708",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/readme.txt",
+      "bytes": 32157,
+      "sha256": "a51dd97ec5b9c393cec9e5e21cea46808e1594c5023d019a744b614b55c9aef8",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/source/syncpoints.inc",
+      "bytes": 502,
+      "sha256": "8aaf042d8b7951c33787cb03374b65f633b286a26a38a43ff351382ee1408997",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/SOURCE_SHA256SUMS.txt",
+      "bytes": 11503,
+      "sha256": "fa44a0cc352654d1c8db54cb3e3a6627f5d1bafa4aa56dba0c0e74ab3710b56a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/bitfire/upstream-5a3964b5.zip",
+      "bytes": 511426,
+      "sha256": "39b9aa9a92d901d73bc4f377e70f289b9891693b6108df7e58ed751732c19c9e",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/bin/dali035.exe",
+      "bytes": 148480,
+      "sha256": "7845c0809abd05193f1dffab6e7ba665a39355a2946846571f955e20ac1bac4a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/bin/Makefile",
+      "bytes": 3972,
+      "sha256": "c1932348d1f4594d0a12a47dbd2702823ef17a73468784292ade61b2dd712cbf",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/dali.c",
+      "bytes": 36408,
+      "sha256": "18d2e65ffa778c8ab112aa54cce7270d64027b3ff223f699e1c2a0c223bfa4a4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/dali035-win_x64.7z",
+      "bytes": 60713,
+      "sha256": "e097f542263432a69b51325dd1bd3c98727861594926011045a961c6ce32b3b3",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/dzx0_dali.asm",
+      "bytes": 9937,
+      "sha256": "35f1951faea2f5a1c86daeb89930273a69514199d02e84f411647a3aa865562c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/example.asm",
+      "bytes": 1606,
+      "sha256": "6348aee6879f85a7b5bbea818c26caa8505d98626409b0a6600d4d593c9f659c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/Makefile",
+      "bytes": 4893,
+      "sha256": "4f42b8625ecdb37aa84118d04d5d5ddc8327f6055efa42772a6af7177a039a9a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/provenance.json",
+      "bytes": 1526,
+      "sha256": "dd1e9c5573bcd9216f1651d50e8559abf560adfa75830c13b0a618bbfba46579",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/all-byte-values.lz",
+      "bytes": 268,
+      "sha256": "d15505cb1e90f3112834293b3c9587a6786170b0502309267dc071a2049526fc",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/all-byte-values.prg",
+      "bytes": 514,
+      "sha256": "0b473f550fc16c62920eb5089f363a021c9e61d06a88f065f7217b24827af0fb",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/depacker-c000.bin",
+      "bytes": 273,
+      "sha256": "31914d90e0159d70943bc7f9a249791e1554c32c4bff503de71765bc0506556c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/depacker-c000.labels",
+      "bytes": 139,
+      "sha256": "807c43d3a99547e8c380ceb897596e4b6d179d9f2671cddd40b6187ddf7d92bf",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/incompressible.lz",
+      "bytes": 1029,
+      "sha256": "0f813612dc95334d957ad66cc4074e6b039728df61c67c229024476c2a820ffe",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/incompressible.prg",
+      "bytes": 1026,
+      "sha256": "c2b480df3df739188abf924ce70a3e5bc5d4d3c1990fa030729a771d6f665688",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/mixed.lz",
+      "bytes": 2346,
+      "sha256": "90d33a7775a0a1f7c1a2ac264254d82f5b30e3b567595937a57b6d866fdd3b22",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/mixed.prg",
+      "bytes": 6948,
+      "sha256": "6edc41c1d90d6edd19bb972df5f99f40657b738b22a55d10d4f3d058756d2288",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/one-byte-repeat.lz",
+      "bytes": 11,
+      "sha256": "b7511e815126868a9ab29326f86f8743ad1008af6fda3e23a4b4a356af232f86",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/one-byte-repeat.prg",
+      "bytes": 8194,
+      "sha256": "a779f113a30524333c80e8ead91429f8e24a48682959cc8f264abd44918d6056",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/one-byte.lz",
+      "bytes": 4,
+      "sha256": "162bfd1419eac28fff40d6c8ae5c133876051f42ecf68b50e2fa3f9428464043",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/one-byte.prg",
+      "bytes": 3,
+      "sha256": "d5d708016b8845cde832b84469f300459430d6061892070dbee46c28daf4a11a",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/probe.lz",
+      "bytes": 312,
+      "sha256": "4773fb0d2e5caa8d74647653eff8e0f6b32965292ab92a39a0416e8131bd07df",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/probe.prg",
+      "bytes": 2274,
+      "sha256": "aa4f4ce2474c0212bef09f4cb5aec3c15721b59ba815894c395972bd4d28c45d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/repeat-pages.lz",
+      "bytes": 269,
+      "sha256": "94106335fe8d38177a9021a1df522c79f7d103f6f862e6d194dd12fe373c6359",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/repeat-pages.prg",
+      "bytes": 8194,
+      "sha256": "59192b2c4991bbb948c563d08d3e01bd63480d3f0f765fcad25ed3efc099bb51",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/seeded-random-repeat.lz",
+      "bytes": 4111,
+      "sha256": "cfd1141aa0e060e892a956fa69c0f01072e9994c90f1c0150469cda59ff058dc",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/seeded-random-repeat.prg",
+      "bytes": 8194,
+      "sha256": "99e35a704acb1f530f9952d84c50a745868567f5a4f6625538a0f8e9df7fddaa",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/small-repeat.lz",
+      "bytes": 9,
+      "sha256": "fb201543d9dc4151e1739d9ad700ee6451b7dd677da65b9498dc0924f6a516d1",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/small-repeat.prg",
+      "bytes": 66,
+      "sha256": "8290f78694d2a7fa3295a3bc9a9a57778c060b945d8aefe54054ae462674edd0",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/verification.json",
+      "bytes": 3220,
+      "sha256": "0281fb5708c794e685692f34e8a4bc850c44781e842e4acfe69278b9310d2b7d",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/qualification/verify_memory_depacker.py",
+      "bytes": 5317,
+      "sha256": "48d052a9f2a5d895ce211d14a1d8b3c7875934c41d617f76f5d940af11b0b690",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/README.md",
+      "bytes": 3534,
+      "sha256": "0aebc3b14d0a8caac7b9368212e1bea13f6bf5c5d99ca91d6e7b859b84ee0185",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/dali035/sfx.asm",
+      "bytes": 9927,
+      "sha256": "920584c121ccd19b8dfb0f82c6e9676341532ca898ebc3fa9a11e18fdb44f73c",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/bin/nibconv.exe",
+      "bytes": 52736,
+      "sha256": "fba8b5cb386ec371e736487ac31247f73b8cdec910eafd87236026a5b364ccbb",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/bin/nibread.exe",
+      "bytes": 62464,
+      "sha256": "af0a8228207a50a7661e2d764574bb09f30f59309264f481e44df2866f83f36f",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/bin/nibrepair.exe",
+      "bytes": 48640,
+      "sha256": "0e013427db59901dd31987018bee52fb45644d73ba0caa6f49a1c70256f6d492",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/bin/nibscan.exe",
+      "bytes": 54272,
+      "sha256": "0778617de764620217ee56d142a9976f205e0fa71b6521c8985dedaea66ef389",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/bin/nibwrite.exe",
+      "bytes": 65024,
+      "sha256": "fdd36d12217c5e17e26e258e9c88ad412fd5ef820f6fcbfccca21a1dd73af0bc",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/fileio.c",
+      "bytes": 41605,
+      "sha256": "799e8b8d2a00c9dbaffdebe6976a001b5d2457a539bb8cc37e0201a05cfddbd0",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/lz.c",
+      "bytes": 17994,
+      "sha256": "543f1725608a9a8a36e804096051ce2cb04229bd8ad0fe4621f8a193d7f0b253",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/nibconv.c",
+      "bytes": 6935,
+      "sha256": "a20f2a9e8c0084b9e0594b22a0acacee3c8b9e47b222040a6df03bea77da6f46",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/nibtools-msvc-opencbm5-amd64-r112924.zip",
+      "bytes": 147978,
+      "sha256": "1a647096a5727edd15887ede6879d5307f514e89ee9326a4e48e4b50888e95f0",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/provenance.json",
+      "bytes": 1261,
+      "sha256": "43e829a116d1a46be8ce63c12a3aedfc2d3037cf4c645f0aad8819456f965fc4",
+      "original_input": false
+    },
+    {
+      "path": "tools/vendor/nibtools/README.md",
+      "bytes": 1078,
+      "sha256": "fff318870aa922ec770e60947bbffc498b0f293bebbf1bafec1362f5e43a8d81",
+      "original_input": false
+    },
+    {
+      "path": "Original/c64pp_flimbos_quest_original_g64.zip",
+      "bytes": 149142,
+      "sha256": "c5dc61bbf4d362efe94a9401954d363110b47aab17eee30cb0ab7b6feb5953c6",
+      "original_input": true
+    },
+    {
+      "path": "Original/flimbos_quest[system3_1990].g64",
+      "bytes": 278234,
+      "sha256": "dd2df9fb359d6d2a3aab1ef4de23a7c3f6b855389d76ba0329f572a4f8f38700",
+      "original_input": true
+    },
+    {
+      "path": "Original/flimbos_quest[system3_1990].nbz",
+      "bytes": 176484,
+      "sha256": "d1c0d48978d86f10d5af774663ca43348b1c6972f0297d49b008f181eb6f9a41",
+      "original_input": true
+    },
+    {
+      "path": "Original/flimbos_quest[system3_1990].nib",
+      "bytes": 327936,
+      "sha256": "54d6ddf06e0525699a5afa3be62adfded1a4e248744d95b8f5283c16122db41e",
+      "original_input": true
+    },
+    {
+      "path": "Original/preservation64-imageinfo.json",
+      "bytes": 1901,
+      "sha256": "28b68f55422e3173186f2d2f9a7281bc54ca771e63291e379d5750ab06ce72a3",
+      "original_input": true
+    },
+    {
+      "path": "Original/provenance.json",
+      "bytes": 7143,
+      "sha256": "ed60b0e27c8722389bbfca83cdfb8922ca46500b45afb297dae31449643b42b6",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/00-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "0dbd43ae0a6f62ffa784189dcc32ff373f30b4b55a383a15c9464948809da581",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/01-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "b71dadbfc4908f0bfebc7a6d073d92db5e8bc88f5732bff54efb8beb14761201",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/02-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "41a7c9f0232762822fcabb54fb39f43438e4afdc88dac50572290371fe163dd0",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/03-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "0bc7becd08887b58cde3f2ecd56d717ba09a8e2612692a2c1ed7a700151f8263",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/04-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "27ce2d8cbc815dec5b4cd380471061dc304dc536b53bf42a18f67ec0e2d310b0",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/05-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "e7ab9efba8a06a3abde3aff8b3ea86bd48514695771eb6403f336a459cd935a6",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/06-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "5a1d069f9e43ee7bf2f0d66e85b85dc0d84aff84fac2096d3966a1d721686b98",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/07-7a80-c7ff.prg",
+      "bytes": 19842,
+      "sha256": "8123a61af6c81573821d01110a190be07dc6ae92395dcec5e5670e287204ca5f",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/10-ac00-aff8.prg",
+      "bytes": 1019,
+      "sha256": "e08570f206b8f3d20e289bd8064ed1fb51dda6303d0229d34b2b1d4d4aad0702",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/10-b000-c7ff.prg",
+      "bytes": 6146,
+      "sha256": "c8ff9bb7d015522bc4af1a071ba85de0d02a32f362b95cfa68c1f5a85a0af1d1",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/10-ce00-cfef.prg",
+      "bytes": 498,
+      "sha256": "ff1cc5000e0213afe844cc841af3c28b32e61fa59b3d1df06cd162377100f1bc",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/10-e000-ff3f.prg",
+      "bytes": 8002,
+      "sha256": "861577cac11b93c82a0f80dcfc1580064a36994720d0e6ff618bd144cd5fb9ae",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/11-6000-6bff.prg",
+      "bytes": 3074,
+      "sha256": "cc27aca30e57552310105423704094f6f96743ad0451bb56b2159040dad82a92",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/12-0800-cfff.prg",
+      "bytes": 51202,
+      "sha256": "8ab53a50d5243e80cc511534fd6b6eef01302ff12afb1cdaa5af31502f3f3f05",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/13-0803-9a7f.prg",
+      "bytes": 37503,
+      "sha256": "5b32f0d44394d172162577f7fd13c30beaa629957073e22df5d59f80675b0c31",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Resources/resources.json",
+      "bytes": 41657,
+      "sha256": "de0b5a62519e00ae81f37b77b235d6bb840327a205e5bb116829d32cf9fa413d",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Native/original-pal-01/ram-05.bin",
+      "bytes": 65536,
+      "sha256": "9efef559309437e20d3c218e750dc5fd4bc90df1a5c2ef10bf811d41d02b3cff",
+      "original_input": true
+    },
+    {
+      "path": "Analysis/Preservation/nibconv-expanded-diagnostic.nib",
+      "bytes": 680192,
+      "sha256": "f903545990eaa4b456cf23ac7542b2c732213f934867472176f79caf1dc8c84a",
+      "original_input": true
+    }
+  ],
+  "steps": [
+    {
+      "name": "canonical-nib-g64-sector-audit",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/audit_nib.py"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 3.172,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\00-canonical-nib-g64-sector-audit.log",
+      "log_sha256": "17c4a7dddd19e0980f1d382430583f08354752d486d56046670b4c1f0d409ee9"
+    },
+    {
+      "name": "original-g64-dos-reextraction",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/audit_original.py",
+        "Original/flimbos_quest[system3_1990].g64",
+        "--out",
+        "Analysis/Extracted/flimbos_quest-trailer-audit"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 1.312,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\01-original-g64-dos-reextraction.log",
+      "log_sha256": "65013eb5084f123ec4ba14d140545dc6db494942763e4bfef15bef6d2f447db1"
+    },
+    {
+      "name": "bitfire-startup-profile",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/build_bitfire.py"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 15.907,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\02-bitfire-startup-profile.log",
+      "log_sha256": "c876acc4b8da0d207020ef12d9065a2905856757762277c30efe931bab2c9af8"
+    },
+    {
+      "name": "bitfire-game-profile",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/build_bitfire.py",
+        "--config",
+        "Source/bitfireconfig-game.inc",
+        "--out",
+        "Build/BitfireGame",
+        "--skip-d64write"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 1.203,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\03-bitfire-game-profile.log",
+      "log_sha256": "e929f4a1a09a8060ea79305822ffa79c2786fa7b525879d893fd32e5652525aa"
+    },
+    {
+      "name": "untrained-baseline-disk",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/build_game.py"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 13.985,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\04-untrained-baseline-disk.log",
+      "log_sha256": "6ae54aac227481bc699ccaf2f72b201971f4babf28af2babccbd4d219f87f844"
+    },
+    {
+      "name": "untrained-baseline-independent-audit",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/verify_game_disk.py"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 0.234,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\05-untrained-baseline-independent-audit.log",
+      "log_sha256": "897b03ae0bffd6510ddbd0d620d288a59c6210a60c5b1a77b96ca05c89834dfa"
+    },
+    {
+      "name": "trainer-successor-disk",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/build_ultimate.py"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 14.891,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\06-trainer-successor-disk.log",
+      "log_sha256": "aae899745595ae07947256cc2c6fe4e1159a8ca5a760953398e1a71b1ab3de59"
+    },
+    {
+      "name": "trainer-successor-independent-audit",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/verify_game_disk.py",
+        "--disk",
+        "Dist/FlimbosQuest-Ultimate-Bitfire-Dali.d64",
+        "--manifest",
+        "Build/Ultimate/manifest.json",
+        "--out",
+        "Analysis/ultimate-bitfire-disk-audit.json"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 0.375,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\07-trainer-successor-independent-audit.log",
+      "log_sha256": "a2f4141cec756f760647b3b13699a07bfe0d5a52b54ea2a6baba066874dd5148"
+    },
+    {
+      "name": "standard-dos-resource-archive",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/build_extracted_disk.py"
+      ],
+      "cwd": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\workspace",
+      "exit_code": 0,
+      "wall_seconds": 36.984,
+      "log": "Build\\Ultimate-Reproducibility-20261025T213901Z-5383974e\\08-standard-dos-resource-archive.log",
+      "log_sha256": "22c4217f3ac475efe7c2add27a1479910c660fe799cd9630868b2d93f8a333e0"
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "FlimbosQuest-Ultimate-Bitfire-Dali.d64",
+      "bytes": 174848,
+      "byte_identical": true,
+      "expected_sha256": "25e95bb663294d56dbc0b7c1ad273e11211c73ec4890b9c7ba00b2cfaff9aeab",
+      "rebuilt_sha256": "25e95bb663294d56dbc0b7c1ad273e11211c73ec4890b9c7ba00b2cfaff9aeab",
+      "first_difference": null
+    },
+    {
+      "file": "FlimbosQuest-Bitfire-Dali.d64",
+      "bytes": 174848,
+      "byte_identical": true,
+      "expected_sha256": "fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63",
+      "rebuilt_sha256": "fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63",
+      "first_difference": null
+    },
+    {
+      "file": "FlimbosQuest-Extracted-Dali.d64",
+      "bytes": 174848,
+      "byte_identical": true,
+      "expected_sha256": "7c53deb5595a01a7b23b18e3757c2963c237d0ab359f46281736bf492325fbee",
+      "rebuilt_sha256": "7c53deb5595a01a7b23b18e3757c2963c237d0ab359f46281736bf492325fbee",
+      "first_difference": null
+    }
+  ],
+  "evidence_files": [
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/00-canonical-nib-g64-sector-audit.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/01-original-g64-dos-reextraction.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/02-bitfire-startup-profile.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/03-bitfire-game-profile.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/04-untrained-baseline-disk.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/05-untrained-baseline-independent-audit.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/06-trainer-successor-disk.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/07-trainer-successor-independent-audit.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/08-standard-dos-resource-archive.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/prior-resource-proof/original-resource-reextraction.log",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/prior-resource-proof/prior-reproducibility.json",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/reference/FlimbosQuest-Bitfire-Dali.d64",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/reference/FlimbosQuest-Extracted-Dali.d64",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/reference/FlimbosQuest-Ultimate-Bitfire-Dali.d64",
+    "Build/Ultimate-Reproducibility-20261025T213901Z-5383974e/report.json"
+  ],
+  "resource_reextraction_proof": {
+    "scope": "Prior original6510-depacker execution reused after exact source/RAM/resource/log checks; not re-executed by this driver",
+    "prior_report_sha256": "23c171f3606a697f0577bc9880036bb825ee8ff210f26297f9b262e0e812f852",
+    "prior_report_status": "pass",
+    "prior_log_sha256": "fdfadaafb5cec81d3415d7c7c173f180bd6626c3306ee774c7436991b027dac6",
+    "all_15_prgs_byte_exact": true,
+    "cases": [
+      {
+        "file": "00-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "0dbd43ae0a6f62ffa784189dcc32ff373f30b4b55a383a15c9464948809da581"
+      },
+      {
+        "file": "01-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "b71dadbfc4908f0bfebc7a6d073d92db5e8bc88f5732bff54efb8beb14761201"
+      },
+      {
+        "file": "02-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "41a7c9f0232762822fcabb54fb39f43438e4afdc88dac50572290371fe163dd0"
+      },
+      {
+        "file": "03-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "0bc7becd08887b58cde3f2ecd56d717ba09a8e2612692a2c1ed7a700151f8263"
+      },
+      {
+        "file": "04-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "27ce2d8cbc815dec5b4cd380471061dc304dc536b53bf42a18f67ec0e2d310b0"
+      },
+      {
+        "file": "05-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "e7ab9efba8a06a3abde3aff8b3ea86bd48514695771eb6403f336a459cd935a6"
+      },
+      {
+        "file": "06-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "5a1d069f9e43ee7bf2f0d66e85b85dc0d84aff84fac2096d3966a1d721686b98"
+      },
+      {
+        "file": "07-7a80-c7ff.prg",
+        "bytes": 19842,
+        "byte_exact": true,
+        "sha256": "8123a61af6c81573821d01110a190be07dc6ae92395dcec5e5670e287204ca5f"
+      },
+      {
+        "file": "10-ac00-aff8.prg",
+        "bytes": 1019,
+        "byte_exact": true,
+        "sha256": "e08570f206b8f3d20e289bd8064ed1fb51dda6303d0229d34b2b1d4d4aad0702"
+      },
+      {
+        "file": "10-b000-c7ff.prg",
+        "bytes": 6146,
+        "byte_exact": true,
+        "sha256": "c8ff9bb7d015522bc4af1a071ba85de0d02a32f362b95cfa68c1f5a85a0af1d1"
+      },
+      {
+        "file": "10-ce00-cfef.prg",
+        "bytes": 498,
+        "byte_exact": true,
+        "sha256": "ff1cc5000e0213afe844cc841af3c28b32e61fa59b3d1df06cd162377100f1bc"
+      },
+      {
+        "file": "10-e000-ff3f.prg",
+        "bytes": 8002,
+        "byte_exact": true,
+        "sha256": "861577cac11b93c82a0f80dcfc1580064a36994720d0e6ff618bd144cd5fb9ae"
+      },
+      {
+        "file": "11-6000-6bff.prg",
+        "bytes": 3074,
+        "byte_exact": true,
+        "sha256": "cc27aca30e57552310105423704094f6f96743ad0451bb56b2159040dad82a92"
+      },
+      {
+        "file": "12-0800-cfff.prg",
+        "bytes": 51202,
+        "byte_exact": true,
+        "sha256": "8ab53a50d5243e80cc511534fd6b6eef01302ff12afb1cdaa5af31502f3f3f05"
+      },
+      {
+        "file": "13-0803-9a7f.prg",
+        "bytes": 37503,
+        "byte_exact": true,
+        "sha256": "5b32f0d44394d172162577f7fd13c30beaa629957073e22df5d59f80675b0c31"
+      }
+    ],
+    "frozen_d64": "Analysis/Extracted/flimbos_quest-trailer-audit/logical-diagnostic-with-errors.d64",
+    "frozen_ram": "Analysis/Native/original-pal-01/ram-05.bin"
+  },
+  "fresh_workspace_has_no_build_or_dist": true,
+  "python": {
+    "executable": "C:\\Programme\\Python\\Python39\\python.exe",
+    "version": "3.9.0 (tags/v3.9.0:9cf6752, Oct  5 2020, 15:34:40) [MSC v.1927 64 bit (AMD64)]",
+    "sha256": "9042daa88b2d3879a51bfabc2d90d4a56da05ebf184b6492a22a46fdc1c936a4",
+    "py65_version": "1.2.0"
+  },
+  "external_toolchain": [
+    {
+      "path": "C:\\C64\\Tools\\Assembler\\acme0.95.6win\\acme\\acme.exe",
+      "sha256": "7067d45dd3136928b407af0e95e72ff0df4c98086607dab313b004b8255169da"
+    },
+    {
+      "path": "C:\\C64\\Tools\\acme\\acme.exe",
+      "sha256": "10ba0a336aa00023a0a75025e24a7db04dc04cddee1e853bdad99246e635b8cd"
+    },
+    {
+      "path": "C:\\msys64\\mingw64\\bin\\gcc.exe",
+      "sha256": "28af7c96b3de562d11910b6b19398d454664ad6e5279442c65248ac03f0031f2"
+    },
+    {
+      "path": "C:\\C64\\Tools\\GTK3VICE-3.10-win64\\bin\\c1541.exe",
+      "sha256": "34d627aa7733d57447bd89d93993c0dbf04054c0fb687ffe7c762bcfa3204aed"
+    }
+  ],
+  "canonical_nib_g64_gate": {
+    "matching_checksum_valid_sectors": 668,
+    "sector_payload_differences": 0,
+    "report_sha256": "f9b7144b609abf18b1628aaaf99916f58c1b0120720b0012fdfad8cd6457364c",
+    "physical_flux_integrity_certified": false
+  },
+  "standard_dos_files": 17,
+  "standard_dos_free_blocks": 205,
+  "source_inputs_changed_during_run": [],
+  "isolated_inputs_changed_during_run": [],
+  "all_frozen_inputs_unchanged": true,
+  "finished_utc": "2026-10-25T21:40:33.450512+00:00"
+}

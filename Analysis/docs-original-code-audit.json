@@ -1,0 +1,69 @@
+{
+  "status": "pass",
+  "source": "Analysis/Resources/13-0803-9a7f.prg",
+  "source_sha256": "5b32f0d44394d172162577f7fd13c30beaa629957073e22df5d59f80675b0c31",
+  "scope": "Read original price tables and execute unmodified original decimal purchase-cost path226b..22aa; stop before shop-sound dispatch. Flat6502 proof, not native shop presentation.",
+  "price_high_table": "73bf..73c4",
+  "price_low_table": "73c5..73ca",
+  "dispatch_low_table": "73cb..73d0",
+  "dispatch_high_table": "73d1..73d6",
+  "rows": [
+    {
+      "index": 0,
+      "item": "super scroll",
+      "price_decimal": 2500,
+      "price_bcd": "2500",
+      "dispatch": "2a2b",
+      "balance_before_bcd": "005000",
+      "balance_after_bcd": "002500",
+      "instructions": 24
+    },
+    {
+      "index": 2,
+      "item": "super weapon",
+      "price_decimal": 350,
+      "price_bcd": "0350",
+      "dispatch": "2a42",
+      "balance_before_bcd": "005000",
+      "balance_after_bcd": "004650",
+      "instructions": 24
+    },
+    {
+      "index": 3,
+      "item": "scroll",
+      "price_decimal": 400,
+      "price_bcd": "0400",
+      "dispatch": "2a1d",
+      "balance_before_bcd": "005000",
+      "balance_after_bcd": "004600",
+      "instructions": 24
+    },
+    {
+      "index": 4,
+      "item": "extra time",
+      "price_decimal": 300,
+      "price_bcd": "0300",
+      "dispatch": "2a49",
+      "balance_before_bcd": "005000",
+      "balance_after_bcd": "004700",
+      "instructions": 24
+    },
+    {
+      "index": 5,
+      "item": "invulnerability",
+      "price_decimal": 250,
+      "price_bcd": "0250",
+      "dispatch": "2a37",
+      "balance_before_bcd": "005000",
+      "balance_after_bcd": "004750",
+      "instructions": 28
+    }
+  ],
+  "title_controls": {
+    "scan_address": "7aeb..7b20",
+    "keyboard_row": "CIA1 PA=fe",
+    "F1": "PB4 toggles bit7 of6b at7b01",
+    "F3": "PB5 toggles bit0 of6b at7b15"
+  },
+  "manual_discrepancy": "Kixx transcription lists weapon300/time350; original C64 executable has weapon350/time300. Invulnerability250 is present in code but absent from transcription price table."
+}

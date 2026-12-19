@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "archive": "Dist/FlimbosQuest-Ultimate-PAL-NTSC-2026-10-26.zip",
+  "bytes": 56099727,
+  "sha256": "2368fd9b416b2ad1633e396616c275a61d807af097136213f93cfb41b121b748",
+  "members": 2475,
+  "payload_files": 2473,
+  "every_member_readback_verified": true,
+  "every_payload_and_manifest_in_sha256sums": true,
+  "sha256sums_self_hash_in_external_audit": true,
+  "sha256sums_sha256": "1f3f6641cf6217e6299bfd9d5f2c96d2c412a547697168a9e0a4c072cac09120",
+  "manifest_sha256": "26c280df440bf8e130cf77c4d8b39dbb3d73b82967e40f64f41acfb4f6534e27",
+  "crc_verified": true,
+  "no_duplicate_member_paths": true,
+  "every_recorded_build_input_included": true,
+  "frozen_packaging_inputs_unchanged": true,
+  "previous_pal_disk_preserved": true,
+  "previous_source_archive_present_and_unchanged": true,
+  "previous_source_archive_sha256": "b0e187171444fe8ea2184e66992ea5c96eb97a86367d39f389517508e783d7ea",
+  "qualification_sha256": "944ec8e5461ca46c292054624669d7f973dc954bc9738db74656feff6c6ba7b4"
+}

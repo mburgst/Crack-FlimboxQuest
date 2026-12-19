@@ -1,0 +1,26 @@
+{
+  "fetched_date": "2026-10-24",
+  "release_url": "https://csdb.dk/release/?id=247483",
+  "archive_url": "https://csdb.dk/getinternalfile.php/262704/dali035-win_x64.7z",
+  "archive_sha256": "e097f542263432a69b51325dd1bd3c98727861594926011045a961c6ce32b3b3",
+  "executable_sha256": "7845c0809abd05193f1dffab6e7ba665a39355a2946846571f955e20ac1bac4a",
+  "source_commit": "5a3964b533656332c12cc0904f2ce92f44499c6f",
+  "source_commit_date": "2026-09-10T10:32:29Z",
+  "source_base_url": "https://raw.githubusercontent.com/bboxy/bitfire/5a3964b533656332c12cc0904f2ce92f44499c6f/packer/dali/",
+  "source_files": {
+    "dzx0_dali.asm": "35f1951faea2f5a1c86daeb89930273a69514199d02e84f411647a3aa865562c",
+    "example.asm": "6348aee6879f85a7b5bbea818c26caa8505d98626409b0a6600d4d593c9f659c",
+    "dali.c": "18d2e65ffa778c8ab112aa54cce7270d64027b3ff223f699e1c2a0c223bfa4a4",
+    "Makefile": "4f42b8625ecdb37aa84118d04d5d5ddc8327f6055efa42772a6af7177a039a9a",
+    "sfx.asm": "920584c121ccd19b8dfb0f82c6e9676341532ca898ebc3fa9a11e18fdb44f73c"
+  },
+  "scope": "Packer executable and version-matched memory depacker utility only; no external game bytes.",
+  "utility_qualification": {
+    "report": "qualification/verification.json",
+    "report_sha256": "0281fb5708c794e685692f34e8a4bc850c44781e842e4acfe69278b9310d2b7d",
+    "positive_byte_exact_cases": 6,
+    "expected_packer_rejections": 2,
+    "depacker_bytes": 273,
+    "scope": "Synthetic utility compatibility only; not game or drive qualification"
+  }
+}

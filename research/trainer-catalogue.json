@@ -1,0 +1,52 @@
+{
+  "checked_on": "2026-10-25",
+  "policy": "Public metadata/comments/screenshots only; no cracked binaries, code, patches, game assets or scene docs imported",
+  "csdb_release_search": {
+    "url": "https://csdb.dk/search/?seinsel=releases&search=Flimbo&all=1",
+    "results": 57,
+    "includes_non_games_and_duplicate_imports": true
+  },
+  "historical_trainer_effects": [
+    {"id": "lives", "label": "Unlimited lives", "evidence": "CSDb254033 published menu screenshot"},
+    {"id": "time", "label": "Unlimited time", "evidence": "CSDb254033 published menu screenshot"},
+    {"id": "credits", "label": "Unlimited shop credit", "evidence": "CSDb254033 published menu screenshot"},
+    {"id": "invulnerability", "label": "Invulnerability", "evidence": "CSDb254033 menu combines this with long shooting"},
+    {"id": "weapon", "label": "Long shooting range", "evidence": "CSDb254033 menu combines this with invulnerability"},
+    {"id": "rapid_fire", "label": "Rapid-fire gun", "evidence": "CSDb254033 published menu screenshot"}
+  ],
+  "trainer_menu_source": {
+    "release_id": 254033,
+    "release_url": "https://csdb.dk/release/?id=254033&show=all",
+    "screenshot_url": "https://csdb.dk/gfx/releases/254000/254033.png",
+    "date": "1992-01",
+    "suffix_count": 5,
+    "combined_option": ["invulnerability", "weapon"],
+    "screenshot_only_viewed_not_reused": true
+  },
+  "other_release_evidence": [
+    {"id": 6331, "url": "https://csdb.dk/release/?id=6331&show=all", "finding": "Illusion/ATC+6F; Sauron trainers and Pudwerx NTSC fix credited; exactsix labels not on page"},
+    {"id": 26497, "url": "https://csdb.dk/release/?id=26497&show=all", "finding": "Lurid/Tricycle+2H+SCPU; production note says three trainers and NTSC fix removed, highscore saver installed"},
+    {"id": 140789, "url": "https://csdb.dk/release/?id=140789&show=all", "finding": "AuthorSAM: JOY2down skips intro, C= inside shop skips level"},
+    {"id": 50813, "url": "https://csdb.dk/release/?id=50813&show=all", "finding": "Genesis Project+4 proper100 claim; no concrete originalbugfix identified"},
+    {"id": 201419, "url": "https://csdb.dk/release/?id=201419&show=all", "finding": "F4CG+3D; trainer credit Mao; no concrete fix notes or trainer labels on page"},
+    {"id": 254209, "url": "https://csdb.dk/release/?id=254209&show=all", "finding": "Aster/Illusion+6 tape adaptation; Sauron trainer credit; no extra option descriptions"}
+  ],
+  "user_requested_additions": ["C64 left-arrow level skip", "Trainer menu", "In-game toggle hotkeys where safe"],
+  "independent_practice_features_not_proven_historical": ["starting-level selection", "initial-lives selection", "full-word assistance", "separate hotkey enable"],
+  "bug_reports": [
+    {"url": "https://csdb.dk/release/?id=44268&show=all", "source": "Didi goof report2020-08-19", "category": "cracked-release trainer defect", "trigger": "Enter shop with credits trainer enabled", "symptom": "Immediate crash", "original_game_bug_proven": false},
+    {"url": "https://www.lemon64.com/forum/viewtopic.php?p=1114823", "source": "Solo1870 author update2026-09-12", "category": "EasyFlash adaptation stack-context defect", "trigger": "Watch intro, then play and die", "symptom": "Crash on death", "original_game_bug_proven": false, "patch_code_not_used": true}
+  ],
+  "confirmed_original_game_bugfixes": [],
+  "nostalgia_remember_check": {
+    "matching_csdb_flimbo_releases": 0,
+    "nostalgia": {"group_url": "https://csdb.dk/group/?id=146&sort=alpha", "release_links_on_page": 588, "flimbo_occurrences": 0, "captured_html_sha256": "dbe7ba03b45ebffacab96c55c49fd878f33050992245ff352ada7a753f80b31d", "official_lists": ["https://www.n0stalgia.org/common/pages/releases.php?section=games", "https://www.n0stalgia.org/common/pages/releases.php?section=Misc.+Games", "https://www.n0stalgia.org/common/pages/releases.php?section=easyflash"], "official_list_flimbo_occurrences": 0},
+    "remember": {"group_url": "https://csdb.dk/group/?id=248&sort=alpha", "release_links_on_page": 486, "flimbo_occurrences": 0, "captured_html_sha256": "7312ab57c2e192c97645f5d52c3ccfc55c4157b8a0a62abd52e7683973de64c3", "old_homepage": "https://www.remember64.de/", "old_homepage_result": "timeout", "numbered2012_catalogue_reproduction": "https://demozoo.org/pages/remember-releases/", "numbered_catalogue_flimbo_occurrences": 0},
+    "conclusion": "No substantiated Nostalgia or Remember Flimbo release/fix note found; not proof no unindexed release ever existed"
+  },
+  "documentation_sources": [
+    {"url": "https://retroshowcase.gr/manuals_games/computers/Flimbo%20s%20Quest.pdf", "kind": "Original instructions scan, five pages", "availability": "PDF accessible", "full_manual_not_copied": true},
+    {"url": "https://www.lemon64.com/doc/flimbos-quest/1388", "kind": "Kixx inlay transcription with original SystemThree copyright", "availability": "Accessible", "full_manual_not_copied": true}
+  ],
+  "documentation_plan": "New factual instructions based on original manual, with source references; verify build controls/prices in our original-derived game and add independently written trainer documentation"
+}

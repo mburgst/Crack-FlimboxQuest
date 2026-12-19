@@ -1,0 +1,203 @@
+FLIMBO'S QUEST - EXPANDED GAME GUIDE AND TRAINER CONTROLS
+28 October 2026
+
+This newly written factual guide expands the previous short summary.
+The in-game Docs viewer now has eight pages. Use joystick LEFT/RIGHT
+(or UP/DOWN) to turn pages; FIRE or D returns to the trainer menu.
+It covers the game rules and this conversion's controls. It is not a
+verbatim copy of the original manual, packaging or story narrative.
+
+DISK LOADING
+Choose the PAL or NTSC image for your C64. Use a loading device supported by
+this edition. LOAD"*",device,1 then RUN, using the actual device number (usually 8).
+The menu and game guide are on the disk; no separate loader tool is needed.
+This edition uses Krill with Dali-packed resources. Hold SPACE when RUN starts
+to select ordinary KERNAL loading. This compatibility path can load more slowly
+and pause animation/music while fetching its helper. Sprites are temporarily
+hidden during compatibility loading; music IRQs run during the game-file load.
+Include your device firmware in feedback. Native Krill loading retains sprites.
+
+PAGE 1 OF 8
+GETTING STARTED / GUIDE PAGES
+
+Choose the PAL or NTSC disk for the C64.
+Load its first file, then RUN.
+Joystick port 2. FIRE at title starts.
+F1: MUSIC ON/OFF (ORIGINAL TITLE)
+F3: EFFECTS ON/OFF (ORIGINAL TITLE)
+RUN/STOP: PAUSE / RESUME (IN GAME)
+
+In this menu: F1 game, F3 story, D docs.
+Story: DOWN or RUN/STOP returns here.
+
+DOCS: JOYSTICK LEFT/RIGHT = PAGE.
+Joystick UP/DOWN also changes page.
+FIRE or D returns to the menu.
+Pages wrap from the last to the first.
+
+Rules, items, shop and trainer help
+continue on the following pages.
+
+PAGE 2 OF 8
+YOUR QUEST / SCROLLS
+
+Rescue Pearly through seven worlds.
+The status portrait identifies the
+scroll species; its carrier flashes.
+Shoot it; bring the scroll to Dazz.
+
+SCROLL       ONE SPELL LETTER
+SUPER SCROLL COMPLETE SPELL WORD
+
+Complete the word, then find an exit.
+Later worlds need longer words.
+
+Carry one object: another replaces it.
+Money and potions are exceptions.
+
+The shop displays delivered letters
+and your heart-colour collection.
+
+PAGE 3 OF 8
+MOVEMENT / DOORWAYS
+
+JOYSTICK LEFT/RIGHT   MOVE
+JOYSTICK UP           JUMP
+JOYSTICK DOWN         DROP A PLATFORM
+FIRE                  SHOOT
+DOWN + FIRE           DUCK
+
+Stand at an entrance and push UP.
+Try doors and caves; some hide rooms.
+Only one shop per world: note its door.
+
+Duck to search for hidden scrolls.
+
+RUN/STOP pauses and resumes gameplay.
+
+Watch the timer and remaining lives.
+
+PAGE 4 OF 8
+DAZZ'S SHOP / ORIGINAL C64 PRICES
+
+Joystick selects; FIRE buys.
+Scrolls/hearts deposit on entry.
+A crossed icon means already owned.
+
+ICONS: LEFT COLUMN / RIGHT COLUMN
+SUPER SCROLL       / SCROLL
+EXIT SHOP          / EXTRA TIME
+SUPER WEAPON       / INVULNERABILITY
+
+SUPER SCROLL          2500
+SCROLL                 400
+SUPER WEAPON           350
+EXTRA TIME             300
+INVULNERABILITY        250
+
+Prices verified in original C64 code.
+Insufficient cash prevents a purchase.
+
+PAGE 5 OF 8
+ITEMS / HEARTS / TREASURE
+
+Super weapon: longer, stronger shots.
+Extra time extends the countdown.
+Invulnerability: temporary protection.
+Green face; flashing warns it is ending.
+
+A heart-colour set earns a life.
+Shoot hearts to change their colour.
+
+Treasure rooms: touch coins to collect.
+Wait for a higher-value colour.
+Jump past lesser coins to reach it.
+High value lasts until collection.
+
+Time keeps running: do not linger.
+
+Mutants can also drop shop items.
+
+PAGE 6 OF 8
+TRAINER QUESTIONS / INITIAL STATE
+
+First: TRAINERS AVAILABLE? YES / NO.
+NO keeps normal game rules.
+NO disables ALL trainer hotkeys,
+including dedicated LEFT-ARROW skip.
+NO also resets the starting world.
+
+YES asks SIX SEPARATE YES/NO questions.
+Each answer sets that trainer's state
+at the beginning of the game.
+
+An individual NO means initially OFF.
+With availability YES, its hotkey can
+still enable that effect during play.
+
+Use Y/N, or joystick LEFT/RIGHT + FIRE.
+The review menu lets you change choices.
+All six effects default OFF.
+
+PAGE 7 OF 8
+IN-GAME TRAINER KEYS
+
+F1  INFINITE LIVES        TOGGLE
+F3  INFINITE TIME         TOGGLE
+F5  FREE SHOP PURCHASES   TOGGLE
+F7  INVULNERABILITY       TOGGLE
+C=  LONGER SHOOTING RANGE TOGGLE
+S   RAPID/AUTOMATIC FIRE  TOGGLE
+
+LEFT-ARROW: NEXT WORLD / ENDING
+
+These keys work only with availability
+YES and during normal eligible play.
+Release before pressing again.
+Holding a key does not repeat toggles.
+
+C= means the Commodore key.
+LEFT-ARROW is the dedicated C64 key,
+not a cursor-left combination.
+
+PAGE 8 OF 8
+PRACTICE / EFFECT DETAILS
+
+START WORLD selects worlds 1-7.
+Availability NO always starts world 1.
+
+Enable free purchases BEFORE the shop.
+This preserves the genuine cash balance.
+Hold joystick FIRE for automatic shots.
+Long range and rapid fire are separate.
+
+Invulnerability blocks new contact
+damage; lives and time are independent.
+
+LEFT-ARROW follows the original world
+transition. After world 7 it reaches
+the ending, then returns to world 1.
+
+Use FIRE at the ending's prompt to
+continue after the ending.
+
+PRICE NOTE
+The original C64 game charges 350 for the super weapon, 300 for extra time,
+250 for invulnerability, 400 for a scroll and 2500 for a super scroll.
+These values were read from the unchanged original executable and checked
+through its original decimal purchase-cost routine. The Kixx instruction
+transcription swaps the weapon/time figures and omits the potion price.
+This guide follows the actual C64 program; no game price has been changed.
+See Analysis/docs-original-code-audit.json and Docs/DOCS-AUDIT-2026-10-27.md.
+
+SOURCES AND SCOPE
+Original System 3/Kixx instruction transcription:
+https://www.lemon64.com/doc/flimbos-quest/1388
+Original instruction scan reference:
+https://retroshowcase.gr/manuals_games/computers/Flimbo%20s%20Quest.pdf
+The scan was not downloaded: the host returned 403 during this update.
+Primary transcription text was available through indexed search results.
+Original title keys, shop prices and item dispatches were independently
+checked against Analysis/Resources/13-0803-9a7f.prg, never another crack.
+Trainer/menu/guide controls describe this conversion's own source code.
+Full copyrighted manual and other groups' scene docs are not copied here.

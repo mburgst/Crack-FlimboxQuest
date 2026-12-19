@@ -1,0 +1,8 @@
+{
+  "status": "preserved",
+  "pal_disk": "Dist\\Backup-PAL-2026-10-25\\FlimbosQuest-Ultimate-PAL-25e95bb6.d64",
+  "pal_disk_sha256": "25e95bb663294d56dbc0b7c1ad273e11211c73ec4890b9c7ba00b2cfaff9aeab",
+  "complete_pal_source_and_evidence_archive": "Dist\\FlimbosQuest-Ultimate-Bitfire-Dali-2026-10-25.zip",
+  "archive_sha256": "b0e187171444fe8ea2184e66992ea5c96eb97a86367d39f389517508e783d7ea",
+  "scope": "Previous qualified PAL release, prior to NTSC/master-switch/keymap successor"
+}

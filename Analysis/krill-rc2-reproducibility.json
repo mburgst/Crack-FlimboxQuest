@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "image_sha256": {
+    "pal": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+    "ntsc": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875"
+  },
+  "rebuilds": [
+    {
+      "video": "pal",
+      "candidate": "Dist/FlimbosQuest-Krill-PAL-candidate11.d64",
+      "rebuild": "Dist/FlimbosQuest-Krill-PAL-rebuild-check.d64",
+      "sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "source_and_tool_inputs_unchanged": true,
+      "recompressed_payloads_byte_identical": true,
+      "proof_note": "Existing CPU byte proofs reused only for identical raw/packed bytes, decoder and compressor."
+    },
+    {
+      "video": "ntsc",
+      "candidate": "Dist/FlimbosQuest-Krill-NTSC-candidate09.d64",
+      "rebuild": "Dist/FlimbosQuest-Krill-NTSC-rebuild-check.d64",
+      "sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "source_and_tool_inputs_unchanged": true,
+      "recompressed_payloads_byte_identical": true,
+      "proof_note": "Existing CPU byte proofs reused only for identical raw/packed bytes, decoder and compressor."
+    }
+  ],
+  "previous_release_sha256": {
+    "Dist/FlimbosQuest-Ultimate-PAL.d64": "ee43607699c057e3314f0e8a530106772668153aa84942bb51a3b2f7047cb493",
+    "Dist/FlimbosQuest-Ultimate-NTSC.d64": "dc7a8031205f59fae42e369e8c7d37a11d10afbbcba668864a461eda6af7c9bf",
+    "Dist/Backup-PAL-2026-10-25/FlimbosQuest-Ultimate-PAL-25e95bb6.d64": "25e95bb663294d56dbc0b7c1ad273e11211c73ec4890b9c7ba00b2cfaff9aeab"
+  },
+  "preserved_original_inputs_unchanged": true,
+  "completed_utc": "2026-10-28T20:24:38.186168+00:00"
+}

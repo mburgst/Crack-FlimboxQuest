@@ -1,0 +1,8 @@
+INPLACE  =$1
+lz_len_hi  =$f5
+lz_src  =$f3
+CONFIG_ZP_ADDR  =$f0
+lz_bits  =$f0
+LZ_BITS_LEFT  =$1
+depack  =$c000; unused
+lz_dst  =$f1

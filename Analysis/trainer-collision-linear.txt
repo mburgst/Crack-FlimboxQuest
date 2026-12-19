@@ -1,0 +1,2176 @@
+4000  4c3e4c  JMP $4c3e
+4003  4cf34b  JMP $4bf3
+4006  4c2a4c  JMP $4c2a
+4009  4cb54b  JMP $4bb5
+400c  a507    LDA $07
+400e  f02d    BEQ $403d
+4010  3014    BMI $4026
+4012  a205    LDX #$05
+4014  bd7e03  LDA $037e,X
+4017  f008    BEQ $4021
+4019  fe6003  INC $0360,X
+401c  d003    BNE $4021
+401e  fe6603  INC $0366,X
+4021  ca      DEX
+4022  10f0    BPL $4014
+4024  3017    BMI $403d
+4026  a205    LDX #$05
+4028  bd7e03  LDA $037e,X
+402b  f00d    BEQ $403a
+402d  de6003  DEC $0360,X
+4030  bd6003  LDA $0360,X
+4033  c9ff    CMP #$ff
+4035  d003    BNE $403a
+4037  de6603  DEC $0366,X
+403a  ca      DEX
+403b  10eb    BPL $4028
+403d  a51b    LDA $1b
+403f  304b    BMI $408c
+4041  a528    LDA $28
+4043  0a      ASL A
+4044  0a      ASL A
+4045  6951    ADC #$51
+4047  8db847  STA $47b8
+404a  a904    LDA #$04
+404c  8dc547  STA $47c5
+404f  a529    LDA $29
+4051  0a      ASL A
+4052  0a      ASL A
+4053  0a      ASL A
+4054  6932    ADC #$32
+4056  8dd147  STA $47d1
+4059  a908    LDA #$08
+405b  8dde47  STA $47de
+405e  a205    LDX #$05
+4060  bd6603  LDA $0366,X
+4063  d024    BNE $4089
+4065  bd9c03  LDA $039c,X
+4068  f01f    BEQ $4089
+406a  bd8a03  LDA $038a,X
+406d  d01a    BNE $4089
+406f  20b247  JSR $47b2
+4072  b015    BCS $4089
+4074  bd9603  LDA $0396,X
+4077  2908    AND #$08
+4079  f007    BEQ $4082
+407b  bd9603  LDA $0396,X
+407e  c90a    CMP #$0a
+4080  d007    BNE $4089
+4082  a901    LDA #$01
+4084  8534    STA $34
+4086  9df603  STA $03f6,X
+4089  ca      DEX
+408a  10d4    BPL $4060
+408c  a50f    LDA $0f
+408e  29fc    AND #$fc
+4090  a408    LDY $08
+4092  c000    CPY #$00
+4094  d007    BNE $409d
+4096  c900    CMP #$00
+4098  d003    BNE $409d
+409a  4c5541  JMP $4155
+409d  8c9340  STY $4093
+40a0  8d9740  STA $4097
+40a3  38      SEC
+40a4  e90c    SBC #$0c
+40a6  8542    STA $42
+40a8  a510    LDA $10
+40aa  e900    SBC #$00
+40ac  8543    STA $43
+40ae  a508    LDA $08
+40b0  4a      LSR A
+40b1  2901    AND #$01
+40b3  8d1341  STA $4113
+40b6  a542    LDA $42
+40b8  18      CLC
+40b9  6970    ADC #$70
+40bb  8542    STA $42
+40bd  a543    LDA $43
+40bf  69be    ADC #$be
+40c1  8543    STA $43
+40c3  c9be    CMP #$be
+40c5  d00c    BNE $40d3
+40c7  a542    LDA $42
+40c9  c970    CMP #$70
+40cb  b004    BCS $40d1
+40cd  a201    LDX #$01
+40cf  d00e    BNE $40df
+40d1  a543    LDA $43
+40d3  c9bf    CMP #$bf
+40d5  d00f    BNE $40e6
+40d7  a542    LDA $42
+40d9  c9bd    CMP #$bd
+40db  9009    BCC $40e6
+40dd  a200    LDX #$00
+40df  a900    LDA #$00
+40e1  8dc64c  STA $4cc6
+40e4  f005    BEQ $40eb
+40e6  a201    LDX #$01
+40e8  8ec64c  STX $4cc6
+40eb  bcde4c  LDY $4cde,X
+40ee  b142    LDA ($42),Y
+40f0  f05d    BEQ $414f
+40f2  8d2e41  STA $412e
+40f5  c8      INY
+40f6  b142    LDA ($42),Y
+40f8  e000    CPX #$00
+40fa  f002    BEQ $40fe
+40fc  0902    ORA #$02
+40fe  8d4141  STA $4141
+4101  c8      INY
+4102  b142    LDA ($42),Y
+4104  8d4641  STA $4146
+4107  c8      INY
+4108  b142    LDA ($42),Y
+410a  8d4b41  STA $414b
+410d  ad4141  LDA $4141
+4110  2901    AND #$01
+4112  4900    EOR #$00
+4114  d017    BNE $412d
+4116  ad2e41  LDA $412e
+4119  2907    AND #$07
+411b  a8      TAY
+411c  a900    LDA #$00
+411e  e000    CPX #$00
+4120  d005    BNE $4127
+4122  99774d  STA $4d77,Y
+4125  f028    BEQ $414f
+4127  99974d  STA $4d97,Y
+412a  4c4f41  JMP $414f
+412d  a900    LDA #$00
+412f  8d3c41  STA $413c
+4132  2907    AND #$07
+4134  e000    CPX #$00
+4136  f002    BEQ $413a
+4138  691f    ADC #$1f
+413a  a8      TAY
+413b  a900    LDA #$00
+413d  99774d  STA $4d77,Y
+4140  a900    LDA #$00
+4142  997f4d  STA $4d7f,Y
+4145  a900    LDA #$00
+4147  99874d  STA $4d87,Y
+414a  a900    LDA #$00
+414c  998f4d  STA $4d8f,Y
+414f  ca      DEX
+4150  cec64c  DEC $4cc6
+4153  1096    BPL $40eb
+4155  a51e    LDA $1e
+4157  c903    CMP #$03
+4159  d006    BNE $4161
+415b  206649  JSR $4966
+415e  4c0c49  JMP $490c
+4161  aa      TAX
+4162  6903    ADC #$03
+4164  8da441  STA $41a4
+4167  a45b    LDY $5b
+4169  a516    LDA $16
+416b  6903    ADC #$03
+416d  8db847  STA $47b8
+4170  a907    LDA #$07
+4172  8dc547  STA $47c5
+4175  a502    LDA $02
+4177  79ec4c  ADC $4cec,Y
+417a  8dd147  STA $47d1
+417d  b9ee4c  LDA $4cee,Y
+4180  8dde47  STA $47de
+4183  a457    LDY $57
+4185  b9f34d  LDA $4df3,Y
+4188  8544    STA $44
+418a  b9094e  LDA $4e09,Y
+418d  8545    STA $45
+418f  b144    LDA ($44),Y
+4191  855c    STA $5c
+4193  c8      INY
+4194  b144    LDA ($44),Y
+4196  855d    STA $5d
+4198  bd9c03  LDA $039c,X
+419b  f006    BEQ $41a3
+419d  20ca41  JSR $41ca
+41a0  200b46  JSR $460b
+41a3  a200    LDX #$00
+41a5  bd9c03  LDA $039c,X
+41a8  f006    BEQ $41b0
+41aa  20ca41  JSR $41ca
+41ad  200b46  JSR $460b
+41b0  a457    LDY $57
+41b2  cca64c  CPY $4ca6
+41b5  9012    BCC $41c9
+41b7  d00e    BNE $41c7
+41b9  a46c    LDY $6c
+41bb  b15c    LDA ($5c),Y
+41bd  2904    AND #$04
+41bf  f002    BEQ $41c3
+41c1  0940    ORA #$40
+41c3  0980    ORA #$80
+41c5  854b    STA $4b
+41c7  c657    DEC $57
+41c9  60      RTS
+41ca  8641    STX $41
+41cc  bd6003  LDA $0360,X
+41cf  8548    STA $48
+41d1  bd6603  LDA $0366,X
+41d4  8549    STA $49
+41d6  bd6c03  LDA $036c,X
+41d9  854a    STA $4a
+41db  a54b    LDA $4b
+41dd  29f0    AND #$f0
+41df  1db102  ORA $02b1,X
+41e2  854b    STA $4b
+41e4  a556    LDA $56
+41e6  29f0    AND #$f0
+41e8  1d9603  ORA $0396,X
+41eb  8556    STA $56
+41ed  290f    AND #$0f
+41ef  a8      TAY
+41f0  b9f34d  LDA $4df3,Y
+41f3  8544    STA $44
+41f5  b9094e  LDA $4e09,Y
+41f8  8545    STA $45
+41fa  bd8a03  LDA $038a,X
+41fd  f040    BEQ $423f
+41ff  a000    LDY #$00
+4201  60      RTS
+4202  a900    LDA #$00
+4204  9da203  STA $03a2,X
+4207  9dea03  STA $03ea,X
+420a  9da803  STA $03a8,X
+420d  a54f    LDA $4f
+420f  2903    AND #$03
+4211  4903    EOR #$03
+4213  9dae03  STA $03ae,X
+4216  a8      TAY
+4217  a908    LDA #$08
+4219  2456    BIT $56
+421b  f006    BEQ $4223
+421d  b9234e  LDA $4e23,Y
+4220  4c2642  JMP $4226
+4223  b91f4e  LDA $4e1f,Y
+4226  a8      TAY
+4227  a908    LDA #$08
+4229  2456    BIT $56
+422b  f001    BEQ $422e
+422d  60      RTS
+422e  c8      INY
+422f  c8      INY
+4230  b144    LDA ($44),Y
+4232  2904    AND #$04
+4234  d003    BNE $4239
+4236  a005    LDY #$05
+4238  2ca009  BIT $09a0
+423b  20d14b  JSR $4bd1
+423e  60      RTS
+423f  a908    LDA #$08
+4241  2456    BIT $56
+4243  f011    BEQ $4256
+4245  bded4d  LDA $4ded,X
+4248  f003    BEQ $424d
+424a  deed4d  DEC $4ded,X
+424d  bcae03  LDY $03ae,X
+4250  b9234e  LDA $4e23,Y
+4253  4c7642  JMP $4276
+4256  bdde03  LDA $03de,X
+4259  f015    BEQ $4270
+425b  a000    LDY #$00
+425d  a54b    LDA $4b
+425f  29f0    AND #$f0
+4261  19374d  ORA $4d37,Y
+4264  854b    STA $4b
+4266  ce5c42  DEC $425c
+4269  1005    BPL $4270
+426b  a90c    LDA #$0c
+426d  8d5c42  STA $425c
+4270  bcae03  LDY $03ae,X
+4273  b91f4e  LDA $4e1f,Y
+4276  a8      TAY
+4277  18      CLC
+4278  6904    ADC #$04
+427a  8d9446  STA $4694
+427d  b144    LDA ($44),Y
+427f  854e    STA $4e
+4281  c8      INY
+4282  b144    LDA ($44),Y
+4284  854f    STA $4f
+4286  c8      INY
+4287  b144    LDA ($44),Y
+4289  8553    STA $53
+428b  c8      INY
+428c  b144    LDA ($44),Y
+428e  8558    STA $58
+4290  a54e    LDA $4e
+4292  2907    AND #$07
+4294  8d0844  STA $4408
+4297  dea803  DEC $03a8,X
+429a  1014    BPL $42b0
+429c  a54e    LDA $4e
+429e  4a      LSR A
+429f  4a      LSR A
+42a0  4a      LSR A
+42a1  2907    AND #$07
+42a3  9da803  STA $03a8,X
+42a6  dea203  DEC $03a2,X
+42a9  1005    BPL $42b0
+42ab  a905    LDA #$05
+42ad  9da203  STA $03a2,X
+42b0  bda203  LDA $03a2,X
+42b3  8d9246  STA $4692
+42b6  a549    LDA $49
+42b8  d009    BNE $42c3
+42ba  a523    LDA $23
+42bc  d005    BNE $42c3
+42be  20b247  JSR $47b2
+42c1  9003    BCC $42c6
+42c3  4c7743  JMP $4377
+42c6  a908    LDA #$08
+42c8  2456    BIT $56
+42ca  d010    BNE $42dc
+42cc  a53f    LDA $3f
+42ce  2901    AND #$01
+42d0  f003    BEQ $42d5
+42d2  4cbf43  JMP $43bf
+42d5  a901    LDA #$01
+42d7  8533    STA $33
+42d9  4c7743  JMP $4377
+42dc  bded4d  LDA $4ded,X
+42df  d0f8    BNE $42d9
+42e1  f8      SED
+42e2  a009    LDY #$09
+42e4  a546    LDA $46
+42e6  18      CLC
+42e7  7144    ADC ($44),Y
+42e9  8546    STA $46
+42eb  c8      INY
+42ec  a547    LDA $47
+42ee  7144    ADC ($44),Y
+42f0  8547    STA $47
+42f2  c8      INY
+42f3  a550    LDA $50
+42f5  7144    ADC ($44),Y
+42f7  8550    STA $50
+42f9  c8      INY
+42fa  a551    LDA $51
+42fc  7144    ADC ($44),Y
+42fe  8551    STA $51
+4300  d8      CLD
+4301  a000    LDY #$00
+4303  b144    LDA ($44),Y
+4305  a8      TAY
+4306  2901    AND #$01
+4308  f009    BEQ $4313
+430a  a20a    LDX #$0a
+430c  8e0051  STX $5100
+430f  a00a    LDY #$0a
+4311  d05c    BNE $436f
+4313  a902    LDA #$02
+4315  8d0051  STA $5100
+4318  98      TYA
+4319  2904    AND #$04
+431b  f010    BEQ $432d
+431d  a554    LDA $54
+431f  2901    AND #$01
+4321  f004    BEQ $4327
+4323  a900    LDA #$00
+4325  8555    STA $55
+4327  a903    LDA #$03
+4329  a00c    LDY #$0c
+432b  d042    BNE $436f
+432d  98      TYA
+432e  2902    AND #$02
+4330  d021    BNE $4353
+4332  98      TYA
+4333  2908    AND #$08
+4335  f006    BEQ $433d
+4337  200f14  JSR $140f
+433a  4c5043  JMP $4350
+433d  98      TYA
+433e  2910    AND #$10
+4340  f006    BEQ $4348
+4342  200c14  JSR $140c
+4345  4c5043  JMP $4350
+4348  98      TYA
+4349  2920    AND #$20
+434b  f027    BEQ $4374
+434d  200914  JSR $1409
+4350  a00c    LDY #$0c
+4352  60      RTS
+4353  a554    LDA $54
+4355  2901    AND #$01
+4357  f004    BEQ $435d
+4359  a900    LDA #$00
+435b  8555    STA $55
+435d  bdea03  LDA $03ea,X
+4360  a8      TAY
+4361  b9324d  LDA $4d32,Y
+4364  8d6e43  STA $436e
+4367  98      TYA
+4368  0a      ASL A
+4369  0a      ASL A
+436a  0a      ASL A
+436b  0902    ORA #$02
+436d  a000    LDY #$00
+436f  8554    STA $54
+4371  8cc802  STY $02c8
+4374  a00c    LDY #$0c
+4376  60      RTS
+4377  bde403  LDA $03e4,X
+437a  f008    BEQ $4384
+437c  a908    LDA #$08
+437e  2456    BIT $56
+4380  f03d    BEQ $43bf
+4382  d066    BNE $43ea
+4384  bdf603  LDA $03f6,X
+4387  f061    BEQ $43ea
+4389  a54b    LDA $4b
+438b  29f0    AND #$f0
+438d  0901    ORA #$01
+438f  854b    STA $4b
+4391  a906    LDA #$06
+4393  8d0051  STA $5100
+4396  a900    LDA #$00
+4398  9df603  STA $03f6,X
+439b  a908    LDA #$08
+439d  2456    BIT $56
+439f  d032    BNE $43d3
+43a1  a553    LDA $53
+43a3  2908    AND #$08
+43a5  f006    BEQ $43ad
+43a7  200242  JSR $4202
+43aa  4cea43  JMP $43ea
+43ad  a53f    LDA $3f
+43af  2902    AND #$02
+43b1  4a      LSR A
+43b2  a8      TAY
+43b3  bdd803  LDA $03d8,X
+43b6  38      SEC
+43b7  f9e04c  SBC $4ce0,Y
+43ba  9dd803  STA $03d8,X
+43bd  b02b    BCS $43ea
+43bf  f8      SED
+43c0  a546    LDA $46
+43c2  18      CLC
+43c3  7dcc03  ADC $03cc,X
+43c6  8546    STA $46
+43c8  a547    LDA $47
+43ca  7dd203  ADC $03d2,X
+43cd  8547    STA $47
+43cf  d8      CLD
+43d0  a001    LDY #$01
+43d2  60      RTS
+43d3  a000    LDY #$00
+43d5  b144    LDA ($44),Y
+43d7  2902    AND #$02
+43d9  f00f    BEQ $43ea
+43db  bcea03  LDY $03ea,X
+43de  c8      INY
+43df  c005    CPY #$05
+43e1  d003    BNE $43e6
+43e3  a001    LDY #$01
+43e5  60      RTS
+43e6  98      TYA
+43e7  9dea03  STA $03ea,X
+43ea  a54e    LDA $4e
+43ec  29c0    AND #$c0
+43ee  9de14d  STA $4de1,X
+43f1  f01c    BEQ $440f
+43f3  100f    BPL $4404
+43f5  a548    LDA $48
+43f7  38      SEC
+43f8  ed0844  SBC $4408
+43fb  8548    STA $48
+43fd  b010    BCS $440f
+43ff  c649    DEC $49
+4401  4c0f44  JMP $440f
+4404  a548    LDA $48
+4406  18      CLC
+4407  6900    ADC #$00
+4409  8548    STA $48
+440b  9002    BCC $440f
+440d  e649    INC $49
+440f  a549    LDA $49
+4411  300f    BMI $4422
+4413  4a      LSR A
+4414  a548    LDA $48
+4416  6a      ROR A
+4417  18      CLC
+4418  6904    ADC #$04
+441a  c9ac    CMP #$ac
+441c  b004    BCS $4422
+441e  c908    CMP #$08
+4420  b02d    BCS $444f
+4422  a006    LDY #$06
+4424  60      RTS
+4425  a003    LDY #$03
+4427  60      RTS
+4428  a558    LDA $58
+442a  2910    AND #$10
+442c  f043    BEQ $4471
+442e  a516    LDA $16
+4430  38      SEC
+4431  e548    SBC $48
+4433  b003    BCS $4438
+4435  a9d0    LDA #$d0
+4437  2ca9f0  BIT $f0a9
+443a  8d4244  STA $4442
+443d  bd9603  LDA $0396,X
+4440  2901    AND #$01
+4442  f041    BEQ $4485
+4444  bd9603  LDA $0396,X
+4447  4901    EOR #$01
+4449  9d9603  STA $0396,X
+444c  4c8844  JMP $4488
+444f  a54a    LDA $4a
+4451  c91e    CMP #$1e
+4453  90cd    BCC $4422
+4455  c9a8    CMP #$a8
+4457  b0cc    BCS $4425
+4459  a54f    LDA $4f
+445b  2904    AND #$04
+445d  f02c    BEQ $448b
+445f  18      CLC
+4460  202747  JSR $4727
+4463  1026    BPL $448b
+4465  a54f    LDA $4f
+4467  2920    AND #$20
+4469  f0bd    BEQ $4428
+446b  200242  JSR $4202
+446e  a000    LDY #$00
+4470  60      RTS
+4471  a54f    LDA $4f
+4473  2910    AND #$10
+4475  f00b    BEQ $4482
+4477  bd9603  LDA $0396,X
+447a  4901    EOR #$01
+447c  9d9603  STA $0396,X
+447f  a000    LDY #$00
+4481  60      RTS
+4482  a003    LDY #$03
+4484  60      RTS
+4485  200242  JSR $4202
+4488  a000    LDY #$00
+448a  60      RTS
+448b  a553    LDA $53
+448d  2910    AND #$10
+448f  f029    BEQ $44ba
+4491  a549    LDA $49
+4493  d025    BNE $44ba
+4495  a908    LDA #$08
+4497  2456    BIT $56
+4499  f003    BEQ $449e
+449b  a003    LDY #$03
+449d  2ca003  BIT $03a0
+44a0  a516    LDA $16
+44a2  f144    SBC ($44),Y
+44a4  8db044  STA $44b0
+44a7  c8      INY
+44a8  7144    ADC ($44),Y
+44aa  8db444  STA $44b4
+44ad  a548    LDA $48
+44af  c900    CMP #$00
+44b1  9007    BCC $44ba
+44b3  c900    CMP #$00
+44b5  b003    BCS $44ba
+44b7  200242  JSR $4202
+44ba  a54f    LDA $4f
+44bc  2940    AND #$40
+44be  f033    BEQ $44f3
+44c0  bda203  LDA $03a2,X
+44c3  d02e    BNE $44f3
+44c5  a553    LDA $53
+44c7  1019    BPL $44e2
+44c9  a516    LDA $16
+44cb  38      SEC
+44cc  e548    SBC $48
+44ce  b003    BCS $44d3
+44d0  a9d0    LDA #$d0
+44d2  2ca9f0  BIT $f0a9
+44d5  8ddd44  STA $44dd
+44d8  bd9603  LDA $0396,X
+44db  2901    AND #$01
+44dd  f003    BEQ $44e2
+44df  4ce844  JMP $44e8
+44e2  a558    LDA $58
+44e4  2902    AND #$02
+44e6  f008    BEQ $44f0
+44e8  bd9603  LDA $0396,X
+44eb  4901    EOR #$01
+44ed  9d9603  STA $0396,X
+44f0  200242  JSR $4202
+44f3  a553    LDA $53
+44f5  2901    AND #$01
+44f7  f012    BEQ $450b
+44f9  bcea03  LDY $03ea,X
+44fc  a54a    LDA $4a
+44fe  18      CLC
+44ff  79084d  ADC $4d08,Y
+4502  854a    STA $4a
+4504  c8      INY
+4505  98      TYA
+4506  290f    AND #$0f
+4508  9dea03  STA $03ea,X
+450b  a558    LDA $58
+450d  2920    AND #$20
+450f  f016    BEQ $4527
+4511  bce74d  LDY $4de7,X
+4514  a54a    LDA $4a
+4516  18      CLC
+4517  79b24c  ADC $4cb2,Y
+451a  854a    STA $4a
+451c  c8      INY
+451d  c00c    CPY #$0c
+451f  d002    BNE $4523
+4521  a000    LDY #$00
+4523  98      TYA
+4524  9de74d  STA $4de7,X
+4527  a553    LDA $53
+4529  2902    AND #$02
+452b  f014    BEQ $4541
+452d  a54a    LDA $4a
+452f  c502    CMP $02
+4531  9008    BCC $453b
+4533  c928    CMP #$28
+4535  900a    BCC $4541
+4537  c64a    DEC $4a
+4539  d006    BNE $4541
+453b  c982    CMP #$82
+453d  b002    BCS $4541
+453f  e64a    INC $4a
+4541  a54f    LDA $4f
+4543  2908    AND #$08
+4545  f002    BEQ $4549
+4547  c64a    DEC $4a
+4549  a54f    LDA $4f
+454b  1019    BPL $4566
+454d  bcea03  LDY $03ea,X
+4550  b9084d  LDA $4d08,Y
+4553  18      CLC
+4554  654a    ADC $4a
+4556  854a    STA $4a
+4558  98      TYA
+4559  18      CLC
+455a  6901    ADC #$01
+455c  c910    CMP #$10
+455e  9dea03  STA $03ea,X
+4561  d003    BNE $4566
+4563  200242  JSR $4202
+4566  a553    LDA $53
+4568  2940    AND #$40
+456a  f027    BEQ $4593
+456c  bcea03  LDY $03ea,X
+456f  a54a    LDA $4a
+4571  18      CLC
+4572  79184d  ADC $4d18,Y
+4575  854a    STA $4a
+4577  c019    CPY #$19
+4579  f00d    BEQ $4588
+457b  bdea03  LDA $03ea,X
+457e  18      CLC
+457f  6901    ADC #$01
+4581  9dea03  STA $03ea,X
+4584  c00d    CPY #$0d
+4586  900b    BCC $4593
+4588  202747  JSR $4727
+458b  3006    BMI $4593
+458d  200242  JSR $4202
+4590  a000    LDY #$00
+4592  60      RTS
+4593  a558    LDA $58
+4595  2940    AND #$40
+4597  f025    BEQ $45be
+4599  a54a    LDA $4a
+459b  bce74d  LDY $4de7,X
+459e  3007    BMI $45a7
+45a0  38      SEC
+45a1  ed0844  SBC $4408
+45a4  4cab45  JMP $45ab
+45a7  18      CLC
+45a8  6d0844  ADC $4408
+45ab  854a    STA $4a
+45ad  c980    CMP #$80
+45af  b004    BCS $45b5
+45b1  c934    CMP #$34
+45b3  b009    BCS $45be
+45b5  98      TYA
+45b6  4980    EOR #$80
+45b8  9de74d  STA $4de7,X
+45bb  200242  JSR $4202
+45be  a558    LDA $58
+45c0  2908    AND #$08
+45c2  f00e    BEQ $45d2
+45c4  38      SEC
+45c5  202747  JSR $4727
+45c8  3006    BMI $45d0
+45ca  200242  JSR $4202
+45cd  a000    LDY #$00
+45cf  60      RTS
+45d0  e64a    INC $4a
+45d2  a558    LDA $58
+45d4  1018    BPL $45ee
+45d6  2903    AND #$03
+45d8  f014    BEQ $45ee
+45da  2901    AND #$01
+45dc  f008    BEQ $45e6
+45de  ad0844  LDA $4408
+45e1  49ff    EOR #$ff
+45e3  4ce945  JMP $45e9
+45e6  ad0844  LDA $4408
+45e9  18      CLC
+45ea  654a    ADC $4a
+45ec  854a    STA $4a
+45ee  a908    LDA #$08
+45f0  2456    BIT $56
+45f2  f014    BEQ $4608
+45f4  a000    LDY #$00
+45f6  b144    LDA ($44),Y
+45f8  2902    AND #$02
+45fa  f00c    BEQ $4608
+45fc  bcea03  LDY $03ea,X
+45ff  a54b    LDA $4b
+4601  29f0    AND #$f0
+4603  19324d  ORA $4d32,Y
+4606  854b    STA $4b
+4608  a000    LDY #$00
+460a  60      RTS
+460b  a641    LDX $41
+460d  98      TYA
+460e  2902    AND #$02
+4610  f003    BEQ $4615
+4612  9df003  STA $03f0,X
+4615  98      TYA
+4616  2901    AND #$01
+4618  f019    BEQ $4633
+461a  9d8a03  STA $038a,X
+461d  a909    LDA #$09
+461f  18      CLC
+4620  7ddb4d  ADC $4ddb,X
+4623  9d9003  STA $0390,X
+4626  a900    LDA #$00
+4628  8d0051  STA $5100
+462b  20e746  JSR $46e7
+462e  a641    LDX $41
+4630  4c4246  JMP $4642
+4633  98      TYA
+4634  2904    AND #$04
+4636  f002    BEQ $463a
+4638  854c    STA $4c
+463a  98      TYA
+463b  f005    BEQ $4642
+463d  a90e    LDA #$0e
+463f  9d7203  STA $0372,X
+4642  bd8a03  LDA $038a,X
+4645  8d7846  STA $4678
+4648  f00b    BEQ $4655
+464a  de9003  DEC $0390,X
+464d  300e    BMI $465d
+464f  bd9003  LDA $0390,X
+4652  8d7c46  STA $467c
+4655  a54c    LDA $4c
+4657  f007    BEQ $4660
+4659  a900    LDA #$00
+465b  854c    STA $4c
+465d  4ce647  JMP $47e6
+4660  854d    STA $4d
+4662  a641    LDX $41
+4664  bdcc4c  LDA $4ccc,X
+4667  18      CLC
+4668  69b7    ADC #$b7
+466a  8d6e46  STA $466e
+466d  aeb74d  LDX $4db7
+4670  3061    BMI $46d3
+4672  a54b    LDA $4b
+4674  9d7803  STA $0378,X
+4677  a900    LDA #$00
+4679  f010    BEQ $468b
+467b  a000    LDY #$00
+467d  f003    BEQ $4682
+467f  ce7c46  DEC $467c
+4682  b9444d  LDA $4d44,Y
+4685  9d7203  STA $0372,X
+4688  4cc846  JMP $46c8
+468b  a44d    LDY $4d
+468d  18      CLC
+468e  b9cc4c  LDA $4ccc,Y
+4691  6900    ADC #$00
+4693  6900    ADC #$00
+4695  a8      TAY
+4696  b144    LDA ($44),Y
+4698  9d7203  STA $0372,X
+469b  a908    LDA #$08
+469d  2456    BIT $56
+469f  d033    BNE $46d4
+46a1  a54b    LDA $4b
+46a3  2940    AND #$40
+46a5  0a      ASL A
+46a6  0556    ORA $56
+46a8  8556    STA $56
+46aa  a910    LDA #$10
+46ac  18      CLC
+46ad  654d    ADC $4d
+46af  a8      TAY
+46b0  b144    LDA ($44),Y
+46b2  6548    ADC $48
+46b4  9d6003  STA $0360,X
+46b7  a549    LDA $49
+46b9  9d6603  STA $0366,X
+46bc  98      TYA
+46bd  18      CLC
+46be  6906    ADC #$06
+46c0  a8      TAY
+46c1  b144    LDA ($44),Y
+46c3  654a    ADC $4a
+46c5  9d6c03  STA $036c,X
+46c8  ee6e46  INC $466e
+46cb  e64d    INC $4d
+46cd  a54d    LDA $4d
+46cf  c906    CMP #$06
+46d1  d09a    BNE $466d
+46d3  60      RTS
+46d4  0a      ASL A
+46d5  8557    STA $57
+46d7  a548    LDA $48
+46d9  9d6003  STA $0360,X
+46dc  a549    LDA $49
+46de  9d6603  STA $0366,X
+46e1  a54a    LDA $4a
+46e3  9d6c03  STA $036c,X
+46e6  60      RTS
+46e7  a908    LDA #$08
+46e9  2556    AND $56
+46eb  f001    BEQ $46ee
+46ed  60      RTS
+46ee  854d    STA $4d
+46f0  bdcc4c  LDA $4ccc,X
+46f3  18      CLC
+46f4  69b7    ADC #$b7
+46f6  8dfa46  STA $46fa
+46f9  aeb74d  LDX $4db7
+46fc  3028    BMI $4726
+46fe  a9b0    LDA #$b0
+4700  654d    ADC $4d
+4702  a8      TAY
+4703  b144    LDA ($44),Y
+4705  6548    ADC $48
+4707  9d6003  STA $0360,X
+470a  a549    LDA $49
+470c  9d6603  STA $0366,X
+470f  98      TYA
+4710  18      CLC
+4711  6906    ADC #$06
+4713  a8      TAY
+4714  b144    LDA ($44),Y
+4716  654a    ADC $4a
+4718  9d6c03  STA $036c,X
+471b  eefa46  INC $46fa
+471e  e64d    INC $4d
+4720  a54d    LDA $4d
+4722  c906    CMP #$06
+4724  d0d3    BNE $46f9
+4726  60      RTS
+4727  9003    BCC $472c
+4729  a901    LDA #$01
+472b  2ca900  BIT $00a9
+472e  8d9847  STA $4798
+4731  a54a    LDA $4a
+4733  38      SEC
+4734  e91d    SBC #$1d
+4736  a8      TAY
+4737  2907    AND #$07
+4739  d074    BNE $47af
+473b  98      TYA
+473c  4a      LSR A
+473d  4a      LSR A
+473e  4a      LSR A
+473f  a8      TAY
+4740  a50f    LDA $0f
+4742  38      SEC
+4743  e915    SBC #$15
+4745  8d6b47  STA $476b
+4748  a510    LDA $10
+474a  e900    SBC #$00
+474c  8d7047  STA $4770
+474f  a506    LDA $06
+4751  0a      ASL A
+4752  2906    AND #$06
+4754  4a      LSR A
+4755  8d5c47  STA $475c
+4758  a548    LDA $48
+475a  38      SEC
+475b  e900    SBC #$00
+475d  8d6647  STA $4766
+4760  a549    LDA $49
+4762  e900    SBC #$00
+4764  4a      LSR A
+4765  a900    LDA #$00
+4767  6a      ROR A
+4768  4a      LSR A
+4769  18      CLC
+476a  6900    ADC #$00
+476c  8da747  STA $47a7
+476f  a900    LDA #$00
+4771  6900    ADC #$00
+4773  8da847  STA $47a8
+4776  b9534d  LDA $4d53,Y
+4779  18      CLC
+477a  6da747  ADC $47a7
+477d  8da747  STA $47a7
+4780  b9654d  LDA $4d65,Y
+4783  6da847  ADC $47a8
+4786  8da847  STA $47a8
+4789  c9a2    CMP #$a2
+478b  b007    BCS $4794
+478d  ada747  LDA $47a7
+4790  c950    CMP #$50
+4792  901b    BCC $47af
+4794  8eaa47  STX $47aa
+4797  a000    LDY #$00
+4799  a54e    LDA $4e
+479b  1006    BPL $47a3
+479d  beea4c  LDX $4cea,Y
+47a0  4ca647  JMP $47a6
+47a3  beca4c  LDX $4cca,Y
+47a6  bcffff  LDY $ffff,X
+47a9  a200    LDX #$00
+47ab  b90092  LDA $9200,Y
+47ae  60      RTS
+47af  a980    LDA #$80
+47b1  60      RTS
+47b2  bdc003  LDA $03c0,X
+47b5  f011    BEQ $47c8
+47b7  a900    LDA #$00
+47b9  38      SEC
+47ba  fd6003  SBC $0360,X
+47bd  38      SEC
+47be  fdb403  SBC $03b4,X
+47c1  1007    BPL $47ca
+47c3  18      CLC
+47c4  6900    ADC #$00
+47c6  1008    BPL $47d0
+47c8  38      SEC
+47c9  60      RTS
+47ca  ddc003  CMP $03c0,X
+47cd  9001    BCC $47d0
+47cf  60      RTS
+47d0  a900    LDA #$00
+47d2  38      SEC
+47d3  fd6c03  SBC $036c,X
+47d6  38      SEC
+47d7  fdba03  SBC $03ba,X
+47da  1006    BPL $47e2
+47dc  18      CLC
+47dd  6900    ADC #$00
+47df  c980    CMP #$80
+47e1  60      RTS
+47e2  ddc603  CMP $03c6,X
+47e5  60      RTS
+47e6  a905    LDA #$05
+47e8  854d    STA $4d
+47ea  bccc4c  LDY $4ccc,X
+47ed  beb74d  LDX $4db7,Y
+47f0  3057    BMI $4849
+47f2  bd9c03  LDA $039c,X
+47f5  f040    BEQ $4837
+47f7  8c0849  STY $4908
+47fa  bd9603  LDA $0396,X
+47fd  c909    CMP #$09
+47ff  d003    BNE $4804
+4801  ce9f48  DEC $489f
+4804  bdf003  LDA $03f0,X
+4807  f015    BEQ $481e
+4809  bdde03  LDA $03de,X
+480c  f004    BEQ $4812
+480e  a900    LDA #$00
+4810  8555    STA $55
+4812  a908    LDA #$08
+4814  2456    BIT $56
+4816  d017    BNE $482f
+4818  204a48  JSR $484a
+481b  4c2f48  JMP $482f
+481e  a908    LDA #$08
+4820  2456    BIT $56
+4822  d00b    BNE $482f
+4824  204a48  JSR $484a
+4827  205748  JSR $4857
+482a  f003    BEQ $482f
+482c  4cce48  JMP $48ce
+482f  ac0849  LDY $4908
+4832  a900    LDA #$00
+4834  9d9c03  STA $039c,X
+4837  9d7e03  STA $037e,X
+483a  a9ff    LDA #$ff
+483c  99b74d  STA $4db7,Y
+483f  a901    LDA #$01
+4841  9d8403  STA $0384,X
+4844  c8      INY
+4845  c64d    DEC $4d
+4847  10a4    BPL $47ed
+4849  60      RTS
+484a  bcb902  LDY $02b9,X
+484d  b90006  LDA $0600,Y
+4850  38      SEC
+4851  e901    SBC #$01
+4853  990006  STA $0600,Y
+4856  60      RTS
+4857  bdde03  LDA $03de,X
+485a  f003    BEQ $485f
+485c  a908    LDA #$08
+485e  60      RTS
+485f  cec74c  DEC $4cc7
+4862  1011    BPL $4875
+4864  a90e    LDA #$0e
+4866  8dc74c  STA $4cc7
+4869  a900    LDA #$00
+486b  c903    CMP #$03
+486d  f006    BEQ $4875
+486f  ee6a48  INC $486a
+4872  a90a    LDA #$0a
+4874  60      RTS
+4875  ac8c99  LDY $998c
+4878  b9f04c  LDA $4cf0,Y
+487b  d9aa4c  CMP $4caa,Y
+487e  f01e    BEQ $489e
+4880  18      CLC
+4881  b9f84c  LDA $4cf8,Y
+4884  6901    ADC #$01
+4886  d9a24c  CMP $4ca2,Y
+4889  d010    BNE $489b
+488b  a900    LDA #$00
+488d  99f84c  STA $4cf8,Y
+4890  b9f04c  LDA $4cf0,Y
+4893  6900    ADC #$00
+4895  99f04c  STA $4cf0,Y
+4898  a90b    LDA #$0b
+489a  60      RTS
+489b  99f84c  STA $4cf8,Y
+489e  a900    LDA #$00
+48a0  ac8c99  LDY $998c
+48a3  d9be4c  CMP $4cbe,Y
+48a6  f014    BEQ $48bc
+48a8  bdc102  LDA $02c1,X
+48ab  2938    AND #$38
+48ad  8db948  STA $48b9
+48b0  bcb902  LDY $02b9,X
+48b3  b90006  LDA $0600,Y
+48b6  2938    AND #$38
+48b8  c900    CMP #$00
+48ba  d003    BNE $48bf
+48bc  a900    LDA #$00
+48be  60      RTS
+48bf  b90006  LDA $0600,Y
+48c2  18      CLC
+48c3  6908    ADC #$08
+48c5  990006  STA $0600,Y
+48c8  ee9f48  INC $489f
+48cb  a909    LDA #$09
+48cd  60      RTS
+48ce  9d9603  STA $0396,X
+48d1  a8      TAY
+48d2  b9f34d  LDA $4df3,Y
+48d5  8544    STA $44
+48d7  b9094e  LDA $4e09,Y
+48da  8545    STA $45
+48dc  a900    LDA #$00
+48de  9dae03  STA $03ae,X
+48e1  9d8a03  STA $038a,X
+48e4  9da803  STA $03a8,X
+48e7  9da203  STA $03a2,X
+48ea  9dea03  STA $03ea,X
+48ed  a904    LDA #$04
+48ef  9ded4d  STA $4ded,X
+48f2  a9ff    LDA #$ff
+48f4  9d9003  STA $0390,X
+48f7  a002    LDY #$02
+48f9  b144    LDA ($44),Y
+48fb  9db102  STA $02b1,X
+48fe  a004    LDY #$04
+4900  8c0051  STY $5100
+4903  c8      INY
+4904  20d14b  JSR $4bd1
+4907  a000    LDY #$00
+4909  4c4448  JMP $4844
+490c  a205    LDX #$05
+490e  bd8403  LDA $0384,X
+4911  d005    BNE $4918
+4913  ca      DEX
+4914  10f8    BPL $490e
+4916  304d    BMI $4965
+4918  bcd84c  LDY $4cd8,X
+491b  99e44c  STA $4ce4,Y
+491e  a900    LDA #$00
+4920  9d8403  STA $0384,X
+4923  e640    INC $40
+4925  a2fa    LDX #$fa
+4927  a0fa    LDY #$fa
+4929  b9ea4b  LDA $4bea,Y
+492c  d00e    BNE $493c
+492e  2456    BIT $56
+4930  1003    BPL $4935
+4932  8a      TXA
+4933  3003    BMI $4938
+4935  b94602  LDA $0246,Y
+4938  9dd84b  STA $4bd8,X
+493b  e8      INX
+493c  c8      INY
+493d  d0ea    BNE $4929
+493f  a0fa    LDY #$fa
+4941  b9ea4b  LDA $4bea,Y
+4944  f00c    BEQ $4952
+4946  a900    LDA #$00
+4948  99ea4b  STA $4bea,Y
+494b  b94602  LDA $0246,Y
+494e  9dd84b  STA $4bd8,X
+4951  e8      INX
+4952  c8      INY
+4953  d0ec    BNE $4941
+4955  a005    LDY #$05
+4957  b9d24c  LDA $4cd2,Y
+495a  994003  STA $0340,Y
+495d  aa      TAX
+495e  98      TYA
+495f  9dd84c  STA $4cd8,X
+4962  88      DEY
+4963  10f2    BPL $4957
+4965  60      RTS
+4966  a540    LDA $40
+4968  f0fb    BEQ $4965
+496a  a007    LDY #$07
+496c  8cac49  STY $49ac
+496f  a555    LDA $55
+4971  d025    BNE $4998
+4973  8d8d49  STA $498d
+4976  a207    LDX #$07
+4978  b9774d  LDA $4d77,Y
+497b  f00b    BEQ $4988
+497d  b9874d  LDA $4d87,Y
+4980  c900    CMP #$00
+4982  f046    BEQ $49ca
+4984  c900    CMP #$00
+4986  f042    BEQ $49ca
+4988  88      DEY
+4989  ca      DEX
+498a  10ec    BPL $4978
+498c  a900    LDA #$00
+498e  d008    BNE $4998
+4990  a027    LDY #$27
+4992  8c8d49  STY $498d
+4995  4c7649  JMP $4976
+4998  20e94b  JSR $4be9
+499b  2907    AND #$07
+499d  a8      TAY
+499e  be774d  LDX $4d77,Y
+49a1  d010    BNE $49b3
+49a3  0920    ORA #$20
+49a5  a8      TAY
+49a6  be774d  LDX $4d77,Y
+49a9  d008    BNE $49b3
+49ab  a900    LDA #$00
+49ad  ceac49  DEC $49ac
+49b0  10eb    BPL $499d
+49b2  60      RTS
+49b3  b98f4d  LDA $4d8f,Y
+49b6  be874d  LDX $4d87,Y
+49b9  4a      LSR A
+49ba  4a      LSR A
+49bb  291c    AND #$1c
+49bd  f00a    BEQ $49c9
+49bf  dd6406  CMP $0664,X
+49c2  f046    BEQ $4a0a
+49c4  a901    LDA #$01
+49c6  8d194b  STA $4b19
+49c9  8a      TXA
+49ca  8562    STA $62
+49cc  b9774d  LDA $4d77,Y
+49cf  8560    STA $60
+49d1  b97f4d  LDA $4d7f,Y
+49d4  8561    STA $61
+49d6  b98f4d  LDA $4d8f,Y
+49d9  8563    STA $63
+49db  a662    LDX $62
+49dd  bd0006  LDA $0600,X
+49e0  2907    AND #$07
+49e2  8dec49  STA $49ec
+49e5  a561    LDA $61
+49e7  4a      LSR A
+49e8  4a      LSR A
+49e9  2907    AND #$07
+49eb  c900    CMP #$00
+49ed  f01b    BEQ $4a0a
+49ef  a560    LDA $60
+49f1  2907    AND #$07
+49f3  8d534a  STA $4a53
+49f6  a8      TAY
+49f7  b9f34d  LDA $4df3,Y
+49fa  8544    STA $44
+49fc  b9094e  LDA $4e09,Y
+49ff  8545    STA $45
+4a01  a000    LDY #$00
+4a03  a540    LDA $40
+4a05  38      SEC
+4a06  f144    SBC ($44),Y
+4a08  b001    BCS $4a0b
+4a0a  60      RTS
+4a0b  8d104b  STA $4b10
+4a0e  b144    LDA ($44),Y
+4a10  8d4b4a  STA $4a4b
+4a13  a000    LDY #$00
+4a15  8c2e4a  STY $4a2e
+4a18  8c1c4a  STY $4a1c
+4a1b  a000    LDY #$00
+4a1d  be4003  LDX $0340,Y
+4a20  bd7e03  LDA $037e,X
+4a23  1d8403  ORA $0384,X
+4a26  f005    BEQ $4a2d
+4a28  ee1c4a  INC $4a1c
+4a2b  d0ee    BNE $4a1b
+4a2d  a900    LDA #$00
+4a2f  f01e    BEQ $4a4f
+4a31  a901    LDA #$01
+4a33  9d7e03  STA $037e,X
+4a36  a000    LDY #$00
+4a38  18      CLC
+4a39  ad2e4a  LDA $4a2e
+4a3c  79cc4c  ADC $4ccc,Y
+4a3f  a8      TAY
+4a40  8a      TXA
+4a41  99b74d  STA $4db7,Y
+4a44  ee2e4a  INC $4a2e
+4a47  ad2e4a  LDA $4a2e
+4a4a  c900    CMP #$00
+4a4c  d0da    BNE $4a28
+4a4e  60      RTS
+4a4f  8e374a  STX $4a37
+4a52  a900    LDA #$00
+4a54  9d9603  STA $0396,X
+4a57  ad4b4a  LDA $4a4b
+4a5a  9ddb4d  STA $4ddb,X
+4a5d  a561    LDA $61
+4a5f  2902    AND #$02
+4a61  f003    BEQ $4a66
+4a63  a901    LDA #$01
+4a65  2ca900  BIT $00a9
+4a68  9d6603  STA $0366,X
+4a6b  8def4a  STA $4aef
+4a6e  a50f    LDA $0f
+4a70  2903    AND #$03
+4a72  0a      ASL A
+4a73  0a      ASL A
+4a74  8d914a  STA $4a91
+4a77  a561    LDA $61
+4a79  2901    AND #$01
+4a7b  f008    BEQ $4a85
+4a7d  ad914a  LDA $4a91
+4a80  6910    ADC #$10
+4a82  8d914a  STA $4a91
+4a85  a506    LDA $06
+4a87  0a      ASL A
+4a88  2906    AND #$06
+4a8a  4908    EOR #$08
+4a8c  4a      LSR A
+4a8d  0920    ORA #$20
+4a8f  38      SEC
+4a90  e900    SBC #$00
+4a92  8de84a  STA $4ae8
+4a95  9d6003  STA $0360,X
+4a98  a563    LDA $63
+4a9a  2903    AND #$03
+4a9c  9dae03  STA $03ae,X
+4a9f  a8      TAY
+4aa0  b91f4e  LDA $4e1f,Y
+4aa3  a8      TAY
+4aa4  b144    LDA ($44),Y
+4aa6  29c0    AND #$c0
+4aa8  8ddf4a  STA $4adf
+4aab  c8      INY
+4aac  bd9603  LDA $0396,X
+4aaf  2901    AND #$01
+4ab1  cdef4a  CMP $4aef
+4ab4  f016    BEQ $4acc
+4ab6  b144    LDA ($44),Y
+4ab8  2910    AND #$10
+4aba  f010    BEQ $4acc
+4abc  bd9603  LDA $0396,X
+4abf  4901    EOR #$01
+4ac1  9d9603  STA $0396,X
+4ac4  addf4a  LDA $4adf
+4ac7  49c0    EOR #$c0
+4ac9  8ddf4a  STA $4adf
+4acc  a205    LDX #$05
+4ace  bd9c03  LDA $039c,X
+4ad1  3d7e03  AND $037e,X
+4ad4  d005    BNE $4adb
+4ad6  ca      DEX
+4ad7  10f5    BPL $4ace
+4ad9  3034    BMI $4b0f
+4adb  bde14d  LDA $4de1,X
+4ade  c900    CMP #$00
+4ae0  d0f4    BNE $4ad6
+4ae2  adef4a  LDA $4aef
+4ae5  f013    BEQ $4afa
+4ae7  a900    LDA #$00
+4ae9  38      SEC
+4aea  fd6003  SBC $0360,X
+4aed  a8      TAY
+4aee  a900    LDA #$00
+4af0  fd6603  SBC $0366,X
+4af3  d004    BNE $4af9
+4af5  c00c    CPY #$0c
+4af7  b0dd    BCS $4ad6
+4af9  60      RTS
+4afa  bd6003  LDA $0360,X
+4afd  38      SEC
+4afe  ede84a  SBC $4ae8
+4b01  a8      TAY
+4b02  bd6603  LDA $0366,X
+4b05  edef4a  SBC $4aef
+4b08  d004    BNE $4b0e
+4b0a  c00c    CPY #$0c
+4b0c  b0c8    BCS $4ad6
+4b0e  60      RTS
+4b0f  a900    LDA #$00
+4b11  8540    STA $40
+4b13  a662    LDX $62
+4b15  fe0006  INC $0600,X
+4b18  a900    LDA #$00
+4b1a  f006    BEQ $4b22
+4b1c  fe6406  INC $0664,X
+4b1f  ce194b  DEC $4b19
+4b22  8a      TXA
+4b23  ae374a  LDX $4a37
+4b26  9db902  STA $02b9,X
+4b29  a561    LDA $61
+4b2b  4a      LSR A
+4b2c  4a      LSR A
+4b2d  9dc102  STA $02c1,X
+4b30  a560    LDA $60
+4b32  29f8    AND #$f8
+4b34  18      CLC
+4b35  6925    ADC #$25
+4b37  9d6c03  STA $036c,X
+4b3a  a901    LDA #$01
+4b3c  9d9c03  STA $039c,X
+4b3f  a900    LDA #$00
+4b41  9da203  STA $03a2,X
+4b44  9da803  STA $03a8,X
+4b47  9d8a03  STA $038a,X
+4b4a  9dea03  STA $03ea,X
+4b4d  9de74d  STA $4de7,X
+4b50  9df603  STA $03f6,X
+4b53  9dde03  STA $03de,X
+4b56  9df003  STA $03f0,X
+4b59  9ded4d  STA $4ded,X
+4b5c  9de403  STA $03e4,X
+4b5f  a9ff    LDA #$ff
+4b61  9d9003  STA $0390,X
+4b64  20e94b  JSR $4be9
+4b67  2901    AND #$01
+4b69  a8      TAY
+4b6a  c8      INY
+4b6b  b144    LDA ($44),Y
+4b6d  9db102  STA $02b1,X
+4b70  a00f    LDY #$0f
+4b72  b144    LDA ($44),Y
+4b74  9dd803  STA $03d8,X
+4b77  bcae03  LDY $03ae,X
+4b7a  b91f4e  LDA $4e1f,Y
+4b7d  a8      TAY
+4b7e  c8      INY
+4b7f  c8      INY
+4b80  b144    LDA ($44),Y
+4b82  2904    AND #$04
+4b84  d003    BNE $4b89
+4b86  a005    LDY #$05
+4b88  2ca009  BIT $09a0
+4b8b  20d14b  JSR $4bd1
+4b8e  a00d    LDY #$0d
+4b90  b144    LDA ($44),Y
+4b92  9dcc03  STA $03cc,X
+4b95  c8      INY
+4b96  b144    LDA ($44),Y
+4b98  9dd203  STA $03d2,X
+4b9b  a555    LDA $55
+4b9d  d013    BNE $4bb2
+4b9f  a562    LDA $62
+4ba1  cd8149  CMP $4981
+4ba4  f005    BEQ $4bab
+4ba6  cd8549  CMP $4985
+4ba9  d007    BNE $4bb2
+4bab  a901    LDA #$01
+4bad  8555    STA $55
+4baf  9dde03  STA $03de,X
+4bb2  4c314a  JMP $4a31
+4bb5  a063    LDY #$63
+4bb7  a900    LDA #$00
+4bb9  990006  STA $0600,Y
+4bbc  996406  STA $0664,Y
+4bbf  88      DEY
+4bc0  10f7    BPL $4bb9
+4bc2  a007    LDY #$07
+4bc4  99f04c  STA $4cf0,Y
+4bc7  99004d  STA $4d00,Y
+4bca  88      DEY
+4bcb  10f7    BPL $4bc4
+4bcd  8d6a48  STA $486a
+4bd0  60      RTS
+4bd1  b144    LDA ($44),Y
+4bd3  9db403  STA $03b4,X
+4bd6  c8      INY
+4bd7  b144    LDA ($44),Y
+4bd9  9dc003  STA $03c0,X
+4bdc  c8      INY
+4bdd  b144    LDA ($44),Y
+4bdf  9dba03  STA $03ba,X
+4be2  c8      INY
+4be3  b144    LDA ($44),Y
+4be5  9dc603  STA $03c6,X
+4be8  60      RTS
+4be9  ad00a4  LDA $a400
+4bec  4deb4b  EOR $4beb
+4bef  eeea4b  INC $4bea
+4bf2  60      RTS
+4bf3  20e94b  JSR $4be9
+4bf6  2907    AND #$07
+4bf8  aa      TAX
+4bf9  bd004d  LDA $4d00,X
+4bfc  f007    BEQ $4c05
+4bfe  ca      DEX
+4bff  10f8    BPL $4bf9
+4c01  a207    LDX #$07
+4c03  10f4    BPL $4bf9
+4c05  fe004d  INC $4d00,X
+4c08  bd0093  LDA $9300,X
+4c0b  8d8149  STA $4981
+4c0e  bd0893  LDA $9308,X
+4c11  8d8549  STA $4985
+4c14  bd1093  LDA $9310,X
+4c17  8dcc02  STA $02cc
+4c1a  bd1893  LDA $9318,X
+4c1d  8d314c  STA $4c31
+4c20  bd2093  LDA $9320,X
+4c23  8d324c  STA $4c32
+4c26  a900    LDA #$00
+4c28  8555    STA $55
+4c2a  a930    LDA #$30
+4c2c  8501    STA $01
+4c2e  a040    LDY #$40
+4c30  b9feff  LDA $fffe,Y
+4c33  99ff03  STA $03ff,Y
+4c36  88      DEY
+4c37  d0f7    BNE $4c30
+4c39  a935    LDA #$35
+4c3b  8501    STA $01
+4c3d  60      RTS
+4c3e  a004    LDY #$04
+4c40  8440    STY $40
+4c42  c8      INY
+4c43  98      TYA
+4c44  994003  STA $0340,Y
+4c47  99d84c  STA $4cd8,Y
+4c4a  a900    LDA #$00
+4c4c  997e03  STA $037e,Y
+4c4f  998403  STA $0384,Y
+4c52  996003  STA $0360,Y
+4c55  996603  STA $0366,Y
+4c58  999c03  STA $039c,Y
+4c5b  99e44c  STA $4ce4,Y
+4c5e  88      DEY
+4c5f  10e2    BPL $4c43
+4c61  a007    LDY #$07
+4c63  99774d  STA $4d77,Y
+4c66  99974d  STA $4d97,Y
+4c69  88      DEY
+4c6a  10f7    BPL $4c63
+4c6c  854c    STA $4c
+4c6e  8d9f48  STA $489f
+4c71  8d194b  STA $4b19
+4c74  8557    STA $57
+4c76  a063    LDY #$63
+4c78  846c    STY $6c
+4c7a  b90006  LDA $0600,Y
+4c7d  2938    AND #$38
+4c7f  990006  STA $0600,Y
+4c82  88      DEY
+4c83  10f5    BPL $4c7a
+4c85  a023    LDY #$23
+4c87  a9ff    LDA #$ff
+4c89  99b74d  STA $4db7,Y
+4c8c  88      DEY
+4c8d  10fa    BPL $4c89
+4c8f  a901    LDA #$01
+4c91  8d7e03  STA $037e
+4c94  8d7f03  STA $037f
+4c97  a554    LDA $54
+4c99  c901    CMP #$01
+4c9b  f004    BEQ $4ca1
+4c9d  a900    LDA #$00
+4c9f  8555    STA $55
+4ca1  60      RTS
+4ca2  1c      ???
+4ca3  fe0008  INC $0800,X
+4ca6  0c      ???
+4ca7  04      ???
+4ca8  0c      ???
+4ca9  00      BRK
+4caa  02      ???
+4cab  0100    ORA ($00,X)
+4cad  02      ???
+4cae  0a      ASL A
+4caf  02      ???
+4cb0  04      ???
+4cb1  00      BRK
+4cb2  02      ???
+4cb3  03      ???
+4cb4  0100    ORA ($00,X)
+4cb6  ff      ???
+4cb7  ff      ???
+4cb8  fefdff  INC $fffd,X
+4cbb  00      BRK
+4cbc  0101    ORA ($01,X)
+4cbe  03      ???
+4cbf  03      ???
+4cc0  03      ???
+4cc1  03      ???
+4cc2  03      ???
+4cc3  03      ???
+4cc4  03      ???
+4cc5  03      ???
+4cc6  00      BRK
+4cc7  08      PHP
+4cc8  00      BRK
+4cc9  00      BRK
+4cca  03      ???
+4ccb  0100    ORA ($00,X)
+4ccd  060c    ASL $0c
+4ccf  12      ???
+4cd0  18      CLC
+4cd1  1e0001  ASL $0100,X
+4cd4  02      ???
+4cd5  03      ???
+4cd6  04      ???
+4cd7  0500    ORA $00
+4cd9  0102    ORA ($02,X)
+4cdb  03      ???
+4cdc  04      ???
+4cdd  0500    ORA $00
+4cdf  40      RTI
+4ce0  0103    ORA ($03,X)
+4ce2  04      ???
+4ce3  0900    ORA #$00
+4ce5  00      BRK
+4ce6  00      BRK
+4ce7  00      BRK
+4ce8  00      BRK
+4ce9  00      BRK
+4cea  00      BRK
+4ceb  02      ???
+4cec  060f    ASL $0f
+4cee  1d1400  ORA $0014,X
+4cf1  00      BRK
+4cf2  00      BRK
+4cf3  00      BRK
+4cf4  00      BRK
+4cf5  00      BRK
+4cf6  00      BRK
+4cf7  00      BRK
+4cf8  00      BRK
+4cf9  00      BRK
+4cfa  00      BRK
+4cfb  00      BRK
+4cfc  00      BRK
+4cfd  00      BRK
+4cfe  00      BRK
+4cff  00      BRK
+4d00  00      BRK
+4d01  00      BRK
+4d02  00      BRK
+4d03  00      BRK
+4d04  00      BRK
+4d05  00      BRK
+4d06  00      BRK
+4d07  00      BRK
+4d08  ff      ???
+4d09  fefefd  INC $fdfe,X
+4d0c  fdfefe  SBC $fefe,X
+4d0f  ff      ???
+4d10  0102    ORA ($02,X)
+4d12  02      ???
+4d13  03      ???
+4d14  03      ???
+4d15  02      ???
+4d16  02      ???
+4d17  01fc    ORA ($fc,X)
+4d19  fc      ???
+4d1a  fc      ???
+4d1b  fc      ???
+4d1c  fc      ???
+4d1d  fefefe  INC $fefe,X
+4d20  feffff  INC $ffff,X
+4d23  ff      ???
+4d24  ff      ???
+4d25  0101    ORA ($01,X)
+4d27  0101    ORA ($01,X)
+4d29  02      ???
+4d2a  02      ???
+4d2b  02      ???
+4d2c  02      ???
+4d2d  04      ???
+4d2e  04      ???
+4d2f  04      ???
+4d30  04      ???
+4d31  04      ???
+4d32  02      ???
+4d33  0a      ASL A
+4d34  0506    ORA $06
+4d36  04      ???
+4d37  0b      ???
+4d38  0902    ORA #$02
+4d3a  08      PHP
+4d3b  0a      ASL A
+4d3c  07      ???
+4d3d  0107    ORA ($07,X)
+4d3f  0a      ASL A
+4d40  08      PHP
+4d41  02      ???
+4d42  090b    ORA #$0b
+4d44  0e2726  ASL $2627
+4d47  2524    AND $24
+4d49  23      ???
+4d4a  22      ???
+4d4b  2120    AND ($20,X)
+4d4d  1e0e0e  ASL $0e0e,X
+4d50  0e0e0e  ASL $0e0e
+4d53  50e0    BVC $4d35
+4d55  7000    BVS $4d57
+4d57  9020    BCC $4d79
+4d59  b040    BCS $4d9b
+4d5b  d060    BNE $4dbd
+4d5d  f080    BEQ $4cdf
+4d5f  10a0    BPL $4d01
+4d61  30c0    BMI $4d23
+4d63  50e0    BVC $4d45
+4d65  a2a3    LDX #$a3
+4d67  a5a7    LDA $a7
+4d69  a8      TAY
+4d6a  aa      TAX
+4d6b  ab      ???
+4d6c  adaeb0  LDA $b0ae
+4d6f  b1b3    LDA ($b3),Y
+4d71  b5b6    LDA $b6,X
+4d73  b8      CLV
+4d74  b9bbbc  LDA $bcbb,Y
+4d77  00      BRK
+4d78  00      BRK
+4d79  00      BRK
+4d7a  00      BRK
+4d7b  00      BRK
+4d7c  00      BRK
+4d7d  00      BRK
+4d7e  00      BRK
+4d7f  00      BRK
+4d80  00      BRK
+4d81  00      BRK
+4d82  00      BRK
+4d83  00      BRK
+4d84  00      BRK
+4d85  00      BRK
+4d86  00      BRK
+4d87  00      BRK
+4d88  00      BRK
+4d89  00      BRK
+4d8a  00      BRK
+4d8b  00      BRK
+4d8c  00      BRK
+4d8d  00      BRK
+4d8e  00      BRK
+4d8f  00      BRK
+4d90  00      BRK
+4d91  00      BRK
+4d92  00      BRK
+4d93  00      BRK
+4d94  00      BRK
+4d95  00      BRK
+4d96  00      BRK
+4d97  00      BRK
+4d98  00      BRK
+4d99  00      BRK
+4d9a  00      BRK
+4d9b  00      BRK
+4d9c  00      BRK
+4d9d  00      BRK
+4d9e  00      BRK
+4d9f  00      BRK
+4da0  00      BRK
+4da1  00      BRK
+4da2  00      BRK
+4da3  00      BRK
+4da4  00      BRK
+4da5  00      BRK
+4da6  00      BRK
+4da7  00      BRK
+4da8  00      BRK
+4da9  00      BRK
+4daa  00      BRK
+4dab  00      BRK
+4dac  00      BRK
+4dad  00      BRK
+4dae  00      BRK
+4daf  00      BRK
+4db0  00      BRK
+4db1  00      BRK
+4db2  00      BRK
+4db3  00      BRK
+4db4  00      BRK
+4db5  00      BRK
+4db6  00      BRK
+4db7  ff      ???
+4db8  ff      ???
+4db9  ff      ???
+4dba  ff      ???
+4dbb  ff      ???
+4dbc  ff      ???
+4dbd  ff      ???
+4dbe  ff      ???
+4dbf  ff      ???
+4dc0  ff      ???
+4dc1  ff      ???
+4dc2  ff      ???
+4dc3  ff      ???
+4dc4  ff      ???
+4dc5  ff      ???
+4dc6  ff      ???
+4dc7  ff      ???
+4dc8  ff      ???
+4dc9  ff      ???
+4dca  ff      ???
+4dcb  ff      ???
+4dcc  ff      ???
+4dcd  ff      ???
+4dce  ff      ???
+4dcf  ff      ???
+4dd0  ff      ???
+4dd1  ff      ???
+4dd2  ff      ???
+4dd3  ff      ???
+4dd4  ff      ???
+4dd5  ff      ???
+4dd6  ff      ???
+4dd7  ff      ???
+4dd8  ff      ???
+4dd9  ff      ???
+4dda  ff      ???
+4ddb  00      BRK
+4ddc  00      BRK
+4ddd  00      BRK
+4dde  00      BRK
+4ddf  00      BRK
+4de0  00      BRK
+4de1  00      BRK
+4de2  00      BRK
+4de3  00      BRK
+4de4  00      BRK
+4de5  00      BRK
+4de6  00      BRK
+4de7  00      BRK
+4de8  00      BRK
+4de9  00      BRK
+4dea  00      BRK
+4deb  00      BRK
+4dec  00      BRK
+4ded  00      BRK
+4dee  00      BRK
+4def  00      BRK
+4df0  00      BRK
+4df1  00      BRK
+4df2  00      BRK
+4df3  28      PLP
+4df4  e4a0    CPX $a0
+4df6  5c      ???
+4df7  18      CLC
+4df8  d4      ???
+4df9  904c    BCC $4e47
+4dfb  08      PHP
+4dfc  294a    AND #$4a
+4dfe  6b      ???
+4dff  8112    STA ($12,X)
+4e01  4a      LSR A
+4e02  9b      ???
+4e03  c941    CMP #$41
+4e05  29c8    AND #$c8
+4e07  a8      TAY
+4e08  f3      ???
+4e09  93      ???
+4e0a  93      ???
+4e0b  9495    STY $95,X
+4e0d  9696    STX $96,Y
+4e0f  97      ???
+4e10  98      TYA
+4e11  999999  STA $9999,Y
+4e14  999995  STA $9599,Y
+4e17  9696    STX $96,Y
+4e19  97      ???
+4e1a  98      TYA
+4e1b  98      TYA
+4e1c  999999  STA $9999,Y
+4e1f  1c      ???
+4e20  44      ???
+4e21  6c940d  JMP ($0d94)
+4e24  17      ???
+4e25  33      ???
+4e26  33      ???
+4e27  33      ???
+4e28  33      ???
+4e29  33      ???
+4e2a  33      ???
+4e2b  33      ???
+4e2c  33      ???
+4e2d  33      ???
+4e2e  33      ???
+4e2f  33      ???
+4e30  33      ???
+4e31  33      ???
+4e32  33      ???
+4e33  33      ???
+4e34  33      ???
+4e35  33      ???
+4e36  33      ???
+4e37  33      ???
+4e38  33      ???
+4e39  33      ???
+4e3a  33      ???
+4e3b  33      ???
+4e3c  33      ???
+4e3d  33      ???
+4e3e  33      ???
+4e3f  33      ???
+4e40  33      ???
+4e41  33      ???
+4e42  33      ???
+4e43  33      ???
+4e44  33      ???
+4e45  33      ???
+4e46  33      ???
+4e47  33      ???
+4e48  33      ???
+4e49  33      ???
+4e4a  33      ???
+4e4b  33      ???
+4e4c  33      ???
+4e4d  33      ???
+4e4e  33      ???
+4e4f  33      ???
+4e50  33      ???
+4e51  33      ???
+4e52  33      ???
+4e53  33      ???
+4e54  33      ???
+4e55  33      ???
+4e56  33      ???
+4e57  33      ???
+4e58  33      ???
+4e59  33      ???
+4e5a  33      ???
+4e5b  33      ???
+4e5c  33      ???
+4e5d  33      ???
+4e5e  33      ???
+4e5f  33      ???
+4e60  12      ???
+4e61  73      ???
+4e62  74      ???
+4e63  7576    ADC $76,X
+4e65  77      ???
+4e66  00      BRK
+4e67  00      BRK
+4e68  00      BRK
+4e69  00      BRK
+4e6a  7c      ???
+4e6b  7d0000  ADC $0000,X
+4e6e  00      BRK
+4e6f  00      BRK
+4e70  32      ???
+4e71  83      ???
+4e72  00      BRK
+4e73  00      BRK
+4e74  00      BRK
+4e75  00      BRK
+4e76  89      ???
+4e77  8a      TXA
+4e78  8b      ???
+4e79  8c0000  STY $0000
+4e7c  00      BRK
+4e7d  00      BRK
+4e7e  00      BRK
+4e7f  00      BRK
+4e80  00      BRK
+4e81  00      BRK
+4e82  00      BRK
+4e83  9697    STX $97,Y
+4e85  00      BRK
+4e86  00      BRK
+4e87  00      BRK
+4e88  9a      TXS
+4e89  9b      ???
+4e8a  9c      ???
+4e8b  9d9e9f  STA $9f9e,X
+4e8e  a0a1    LDY #$a1
+4e90  a2a3    LDX #$a3
+4e92  a4a5    LDY $a5
+4e94  a6a7    LDX $a7
+4e96  a8      TAY
+4e97  a9aa    LDA #$aa
+4e99  ab      ???
+4e9a  acadae  LDY $aead
+4e9d  00      BRK
+4e9e  b1b2    LDA ($b2),Y
+4ea0  b3      ???
+4ea1  b4b5    LDY $b5,X
+4ea3  b6b7    LDX $b7,Y
+4ea5  b8      CLV
+4ea6  b9babb  LDA $bbba,Y
+4ea9  bcbdbe  LDY $bebd,X
+4eac  bf      ???
+4ead  c000    CPY #$00
+4eaf  00      BRK
+4eb0  c2      ???
+4eb1  c3      ???
+4eb2  c4c5    CPY $c5
+4eb4  c6c7    DEC $c7
+4eb6  c8      INY
+4eb7  c9ca    CMP #$ca
+4eb9  cb      ???
+4eba  cccdce  CPY $cecd
+4ebd  cf      ???
+4ebe  d0d1    BNE $4e91
+4ec0  d2      ???
+4ec1  00      BRK
+4ec2  d4      ???
+4ec3  d5d6    CMP $d6,X
+4ec5  00      BRK
+4ec6  d9da32  CMP $32da,Y
+4ec9  dc      ???
+4eca  dddedf  CMP $dfde,X
+4ecd  e0e1    CPX #$e1
+4ecf  e2      ???
+4ed0  e3      ???
+4ed1  e4e5    CPX $e5
+4ed3  e6e7    INC $e7
+4ed5  00      BRK
+4ed6  00      BRK
+4ed7  00      BRK
+4ed8  db      ???
+4ed9  68      PLA
+4eda  00      BRK
+4edb  82      ???
+4edc  13      ???
+4edd  d3      ???
+4ede  d7      ???
+4edf  d8      CLD
+4ee0  8d8e8f  STA $8f8e
+4ee3  9091    BCC $4e76
+4ee5  92      ???
+4ee6  93      ???
+4ee7  9495    STY $95,X
+4ee9  00      BRK
+4eea  c1af    CMP ($af,X)
+4eec  b000    BCS $4eee
+4eee  98      TYA
+4eef  998485  STA $8584,Y
+4ef2  8687    STX $87
+4ef4  88      DEY
+4ef5  7e7f80  ROR $807f,X
+4ef8  8178    STA ($78,X)
+4efa  797a7b  ADC $7b7a,Y
+4efd  00      BRK
+4efe  00      BRK
+4eff  00      BRK
+4f00  00      BRK
+4f01  00      BRK
+4f02  00      BRK
+4f03  00      BRK
+4f04  00      BRK
+4f05  00      BRK
+4f06  00      BRK
+4f07  00      BRK
+4f08  00      BRK
+4f09  00      BRK
+4f0a  00      BRK
+4f0b  00      BRK
+4f0c  00      BRK
+4f0d  00      BRK
+4f0e  00      BRK
+4f0f  00      BRK
+4f10  00      BRK
+4f11  00      BRK
+4f12  00      BRK
+4f13  00      BRK
+4f14  00      BRK
+4f15  00      BRK
+4f16  00      BRK
+4f17  00      BRK
+4f18  00      BRK
+4f19  00      BRK
+4f1a  00      BRK
+4f1b  00      BRK
+4f1c  00      BRK
+4f1d  00      BRK
+4f1e  00      BRK
+4f1f  00      BRK
+4f20  00      BRK
+4f21  00      BRK
+4f22  00      BRK
+4f23  00      BRK
+4f24  00      BRK
+4f25  00      BRK
+4f26  00      BRK
+4f27  00      BRK
+4f28  00      BRK
+4f29  00      BRK
+4f2a  00      BRK
+4f2b  00      BRK
+4f2c  00      BRK
+4f2d  00      BRK
+4f2e  00      BRK
+4f2f  00      BRK
+4f30  00      BRK
+4f31  0b      ???
+4f32  00      BRK
+4f33  00      BRK
+4f34  00      BRK
+4f35  00      BRK
+4f36  00      BRK
+4f37  0600    ASL $00
+4f39  00      BRK
+4f3a  0600    ASL $00
+4f3c  0b      ???
+4f3d  0b      ???
+4f3e  00      BRK
+4f3f  00      BRK
+4f40  00      BRK
+4f41  0c      ???
+4f42  00      BRK
+4f43  0606    ASL $06
+4f45  0900    ORA #$00
+4f47  02      ???
+4f48  0900    ORA #$00
+4f4a  02      ???
+4f4b  00      BRK
+4f4c  0c      ???
+4f4d  0500    ORA $00
+4f4f  0b      ???
+4f50  00      BRK
+4f51  0f      ???
+4f52  060e    ASL $0e
+4f54  02      ???
+4f55  08      PHP
+4f56  060a    ASL $0a
+4f58  08      PHP
+4f59  0904    ORA #$04
+4f5b  0b      ???
+4f5c  0c      ???
+4f5d  0d060c  ORA $0c06
+4f60  c0c1    CPY #$c1
+4f62  c2      ???
+4f63  00      BRK
+4f64  0102    ORA ($02,X)
+4f66  40      RTI
+4f67  4142    EOR ($42,X)
+4f69  80      ???
+4f6a  8182    STA ($82,X)
+4f6c  c0c1    CPY #$c1
+4f6e  c2      ???
+4f6f  e1e2    SBC ($e2,X)
+4f71  e3      ???
+4f72  2122    AND ($22,X)
+4f74  23      ???
+4f75  6162    ADC ($62,X)
+4f77  63      ???
+4f78  a1a2    LDA ($a2,X)
+4f7a  a3      ???
+4f7b  e1e2    SBC ($e2,X)
+4f7d  e3      ???
+4f7e  04      ???
+4f7f  04      ???
+4f80  04      ???
+4f81  0505    ORA $05
+4f83  0505    ORA $05
+4f85  0505    ORA $05
+4f87  0505    ORA $05
+4f89  0505    ORA $05
+4f8b  0505    ORA $05
+4f8d  04      ???
+4f8e  04      ???
+4f8f  04      ???
+4f90  0505    ORA $05
+4f92  0505    ORA $05
+4f94  0505    ORA $05
+4f96  0505    ORA $05
+4f98  0505    ORA $05
+4f9a  0505    ORA $05
+4f9c  04      ???
+4f9d  04      ???
+4f9e  03      ???
+4f9f  03      ???
+4fa0  02      ???
+4fa1  02      ???
+4fa2  02      ???
+4fa3  02      ???
+4fa4  0101    ORA ($01,X)
+4fa6  0101    ORA ($01,X)
+4fa8  0100    ORA ($00,X)
+4faa  ff      ???
+4fab  ff      ???
+4fac  ff      ???
+4fad  ff      ???
+4fae  ff      ???
+4faf  fefefe  INC $fefe,X
+4fb2  fefdfd  INC $fdfd,X
+4fb5  fdfdfc  SBC $fcfd,X
+4fb8  fc      ???
+4fb9  00      BRK
+4fba  28      PLP
+4fbb  5078    BVC $5035
+4fbd  a0c8    LDY #$c8
+4fbf  f018    BEQ $4fd9
+4fc1  40      RTI
+4fc2  68      PLA
+4fc3  90b8    BCC $4f7d
+4fc5  e008    CPX #$08
+4fc7  3058    BMI $5021
+4fc9  80      ???
+4fca  a8      TAY
+4fcb  00      BRK
+4fcc  00      BRK
+4fcd  00      BRK
+4fce  00      BRK
+4fcf  00      BRK
+4fd0  00      BRK
+4fd1  00      BRK
+4fd2  0101    ORA ($01,X)
+4fd4  0101    ORA ($01,X)
+4fd6  0101    ORA ($01,X)
+4fd8  02      ???
+4fd9  02      ???
+4fda  02      ???
+4fdb  02      ???
+4fdc  02      ???
+4fdd  de5a5b  DEC $5b5a,X
+4fe0  5c      ???
+4fe1  5d5e5f  EOR $5f5e,X
+4fe4  78      SEI
+4fe5  797a7b  ADC $7b7a,Y
+4fe8  7c      ???
+4fe9  7d7eda  ADC $da7e,X
+4fec  db      ???
+4fed  00      BRK
+4fee  20a8a8  JSR $a8a8
+4ff1  a8      TAY
+4ff2  a8      TAY
+4ff3  2000ff  JSR $ff00
+4ff6  cf      ???
+4ff7  03      ???
+4ff8  03      ???
+4ff9  03      ???
+4ffa  03      ???
+4ffb  cf      ???
+4ffc  ff      ???
+4ffd  3f      ???
+4ffe  33      ???
+4fff  00      BRK
+5000  78      SEI

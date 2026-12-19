@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "scope": "Execute emitted trainer6510 code, including master-NO and joystick ghost masking.",
+  "assembled_program_sha256": "d7b67ce675c41c0b5ae63364a464103eea69e2d91f0f4f26f79209961697a647",
+  "original_prg_sha256": "5b32f0d44394d172162577f7fd13c30beaa629957073e22df5d59f80675b0c31",
+  "option_world_combinations": 896,
+  "patch_off_values_pristine_exact": true,
+  "master_no_ignores_all_keys_and_skip": true,
+  "master_no_clears_all_startup_options": true,
+  "hotkeys_press_hold_release_toggle_back": [
+    "F1",
+    "F3",
+    "F5",
+    "F7",
+    "C=",
+    "S"
+  ],
+  "foreground_X_Y_SP_C_D_I_V_preserved": true,
+  "arrow_left_runs_original_fullword_goal": true,
+  "arrow_left_hold_debounced": true,
+  "arrow_left_blocked_when_dying": true,
+  "scratch0250_preserved": true,
+  "joystick_ghost_cases": 30,
+  "limits": [
+    "Flat6510 execution with modeled CIA matrix/joystick reads, not physical-hardware certification."
+  ]
+}

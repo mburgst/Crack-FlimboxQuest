@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "date": "2026-10-29",
+  "scope": "Automatic incompatible-device selection in unchanged PAL/NTSC release bytes; emulated device-response fixture, not physical SD2IEC certification.",
+  "tests": [
+    {
+      "video": "pal",
+      "disk": "Dist/FlimbosQuest-Ultimate-Krill-PAL.d64",
+      "sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "report": "Analysis/Native/krill-auto-fallback-pal-probe-02/qualification.json",
+      "report_sha256": "0b2affff916b4a4e0e9e7e64031c2cc107f2e1ad8d6834db2538626b0c37d242",
+      "automatic_status": "DEVICE_INCOMPATIBLE ($fb), carry clear",
+      "space_held": false,
+      "installer_executed": true,
+      "kernal_driver_installed": true,
+      "first_level_and_original_resources_byte_exact": true,
+      "loading_music_calls": 4293
+    },
+    {
+      "video": "ntsc",
+      "disk": "Dist/FlimbosQuest-Ultimate-Krill-NTSC.d64",
+      "sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "report": "Analysis/Native/krill-auto-fallback-ntsc-probe-02/qualification.json",
+      "report_sha256": "63393594bad2283eb7dda3acd91c534cc38c7d9a7b739c22f35f82cafd9f1855",
+      "automatic_status": "DEVICE_INCOMPATIBLE ($fb), carry clear",
+      "space_held": false,
+      "installer_executed": true,
+      "kernal_driver_installed": true,
+      "first_level_and_original_resources_byte_exact": true,
+      "loading_music_calls": 3741
+    }
+  ],
+  "tested_artifacts_unchanged": true,
+  "tester_zip_unchanged": true,
+  "tester_zip_sha256": "8fe9ae510581fe33b00450eb60974e198d961caba5e470a846430e2c67ae9fab",
+  "inputs_sha256": {
+    "Source/krill-boot.asm": "2364e2ae4ef14483d4af56183b7562bbbdf284e61c05218594c9c1eaf8300e7b",
+    "Source/krill-early.asm": "7bc16dc906488b050f42e15127c2c0550a68973ce43a418bbd7dc008e9677d79",
+    "Source/krillconfig-stream.inc": "ca0ff89e1855f058c679993934007b1485523df6f6c12fd574290a064d87b7ea",
+    "Build/KrillPrimary/install-c64.prg": "3ea5e00ac6195d0f87ae2feeb22751be6fdc67f67b3503b3a52a2276064a1d2d",
+    "Build/KrillPrimary/loader-c64.prg": "ca78e9c3a4a562a10708abd3d85e5afdb4e1587f43bae191b30ad5d9a45e777f",
+    "tests/qualify_ultimate_game.py": "1816447fe166f0d55444f4b10a86fdc8d1675a80b623e416c41b48c822c6db2c",
+    "tests/drive_probe_fixture.py": "8389b6a9d29c4c479142f4e1ab4604a24a3913d0d9fe1f6a619c33f3ae7296a5"
+  },
+  "implementation": "Installer probes execution via drive $0300; unchanged response returns $fb. The boot stores this in fallback_mode and the game installs the KERNAL driver.",
+  "fixture": "Full serial 1541 emulation throughout. Restore only drive RAM $0300 before probe RTS, modelling ignored M-E. No C64 code, RAM, registers or PC changed by this response fixture; SPACE never held.",
+  "limits": [
+    "No physical SD2IEC or its exact firmware was tested.",
+    "Firmware implementing native Krill may select the native fast path instead.",
+    "Virtual-drive and mid-session transport-switch diagnostic failures are retained separately; neither is a physical SD2IEC result."
+  ],
+  "primary_references": [
+    "tools/vendor/krill-r194/source/loader/src/install.s:286-293,573-621,1304-1331",
+    "tools/vendor/krill-r194/source/loader/include/loader.inc:15-17",
+    "https://github.com/rkrajnc/sd2iec/blob/master/src/doscmd.c",
+    "https://github.com/thierer/sd2iec/blob/069555f1c5644baeff56cbcc6c85dd0255c3567d/doc/krills-loader.txt"
+  ],
+  "completed_utc": "2026-10-29T19:26:08.499056+00:00"
+}

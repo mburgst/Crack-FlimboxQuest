@@ -1,0 +1,361 @@
+{
+  "status": "qualified_with_limits",
+  "title": "Flimbo's Quest - Krill/Dali successor",
+  "date": "2026-10-28",
+  "artifact_sha256": {
+    "Dist/FlimbosQuest-Ultimate-Krill-PAL.d64": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+    "Dist/FlimbosQuest-Ultimate-Krill-NTSC.d64": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875"
+  },
+  "required_checks": [
+    {
+      "name": "pal native",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-native/qualification.json",
+      "report_sha256": "84b1ca466f2b5d7a15295dd4509e37f0e77c1dd3666f43ee7f56d04b269a972f",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1541,
+        "other_drives": []
+      },
+      "krill_install_status": 0,
+      "loading_music_calls": 502
+    },
+    {
+      "name": "pal fallback",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-fallback/qualification.json",
+      "report_sha256": "3f92fa0602efd354d9cc869d6ac0d27fd04263c805eca1db07945ae713fe2af1",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1541,
+        "other_drives": []
+      },
+      "krill_install_status": 251,
+      "loading_music_calls": 4292
+    },
+    {
+      "name": "pal trainers",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-trainers/qualification.json",
+      "report_sha256": "3d3fbdd33c4fb3def7448baccb4df16e26b92949c5eaeab8b311431e3299b7aa",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "loaded_resources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ]
+    },
+    {
+      "name": "pal fallback-trainers",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-fallback-trainers/qualification.json",
+      "report_sha256": "27c9232d221ab1804575d6371e307268a0367de9ce972baba9e768156dd29961",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "loaded_resources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ]
+    },
+    {
+      "name": "pal master-no",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-master-no/qualification.json",
+      "report_sha256": "eb028d805c9bd4a827b84f2741a3e820b9bc8cfc4ad904a018bff9018db7aa07",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1541,
+        "other_drives": []
+      },
+      "krill_install_status": 0,
+      "loading_music_calls": 521
+    },
+    {
+      "name": "pal disabled-keys",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-disabled-keys/qualification.json",
+      "report_sha256": "7de557ec60900415fb215e188e711991b1b15c39b87f74d58b99cc686c2b3815",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677"
+    },
+    {
+      "name": "pal story",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-story/qualification.json",
+      "report_sha256": "adc54b39ddb57b2300fe5161f6dd2b0611afcf31222d7a36bd89f48837e7d84c",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677"
+    },
+    {
+      "name": "pal header",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-header/qualification.json",
+      "report_sha256": "266a9f9c6907eb8546774dfb9e83b7e408c191b89f418bcd9d0c29fdb0d8eeea",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677"
+    },
+    {
+      "name": "pal cadence",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-cadence/qualification.json",
+      "report_sha256": "593addb38507617c61036efedb8359f2a1ae84d3b2874f0af48454206732d301",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "counter_hits": {
+        "raster16ad": 120,
+        "raster1a89": 120,
+        "music5506": 120,
+        "sfx5104": 120
+      },
+      "logical_increment_fields": 120,
+      "logical_held_fields": 0
+    },
+    {
+      "name": "pal eight-page guide",
+      "status": "pass",
+      "report": "Analysis/Native/krill-final-pal-guide/qualification.json",
+      "report_sha256": "721e2a98f3f469c9cef88a282e9aa9aca41d8227fedbe7e9b5546f93498d1b1d",
+      "guide_page_count": 8,
+      "guide_word_count": 598
+    },
+    {
+      "name": "pal DOS chains/BAM/source audit",
+      "status": "pass",
+      "report": "Analysis/krill-rc2-pal-disk-audit.json",
+      "report_sha256": "2ff4e3f6a5b843152e232525862955b2f742c79e5a4e9a6cade7333fea4d0902",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677"
+    },
+    {
+      "name": "ntsc native",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-native/qualification.json",
+      "report_sha256": "64d262703e5eaa4ffc1adf443a6dec3bc0cc9c0625b4fcc35e720c4dc03e9220",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1541,
+        "other_drives": []
+      },
+      "krill_install_status": 0,
+      "loading_music_calls": 525
+    },
+    {
+      "name": "ntsc fallback",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-fallback/qualification.json",
+      "report_sha256": "6132e153dc3cc19ad004912cd1849547c2ed4c005fbfccc19d163af0de5a92b6",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1541,
+        "other_drives": []
+      },
+      "krill_install_status": 251,
+      "loading_music_calls": 3700
+    },
+    {
+      "name": "ntsc trainers",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-trainers/qualification.json",
+      "report_sha256": "01468fe74f5b3685f97e671c5ee1e2eb408d472c9dcffb992601cf3f306cdd57",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "loaded_resources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ]
+    },
+    {
+      "name": "ntsc fallback-trainers",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-fallback-trainers/qualification.json",
+      "report_sha256": "77507f5424ebc77aec88d7aafd3764bb8b16ec5b0d765d89de00a2e1f0e80a06",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "loaded_resources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ]
+    },
+    {
+      "name": "ntsc master-no",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-master-no/qualification.json",
+      "report_sha256": "7f6c718f3b1caf8e33ae6da2ff8afc7fcb09ff1d5f699b238c46e97f00d2e905",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1541,
+        "other_drives": []
+      },
+      "krill_install_status": 0,
+      "loading_music_calls": 525
+    },
+    {
+      "name": "ntsc disabled-keys",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-disabled-keys/qualification.json",
+      "report_sha256": "9fe89684e6767624cc5c2a40a373746574bb089baa1948c294871aa85f698387",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875"
+    },
+    {
+      "name": "ntsc story",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-story/qualification.json",
+      "report_sha256": "7698e2e84b227083a3cf66765304c768835bb1a788691e80902428353dae176a",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875"
+    },
+    {
+      "name": "ntsc header",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-header/qualification.json",
+      "report_sha256": "401d635ffaad4dd869b0909b31e4abaf3d4a2acb33250d2830b2f1c2e8e05ab9",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875"
+    },
+    {
+      "name": "ntsc cadence",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-cadence/qualification.json",
+      "report_sha256": "6ba686bbb94fb27381306436e17b24d758530a9ee7694c05f8175f239b7608d3",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "counter_hits": {
+        "raster16ad": 120,
+        "raster1a89": 120,
+        "music5506": 100,
+        "sfx5104": 100
+      },
+      "logical_increment_fields": 100,
+      "logical_held_fields": 20
+    },
+    {
+      "name": "ntsc eight-page guide",
+      "status": "pass",
+      "report": "Analysis/Native/krill-final-ntsc-guide/qualification.json",
+      "report_sha256": "c041f72d4f2a0d006489ede7c48fba2af6c2b04c36d86c6b1acff2e0b3d91848",
+      "guide_page_count": 8,
+      "guide_word_count": 598
+    },
+    {
+      "name": "ntsc DOS chains/BAM/source audit",
+      "status": "pass",
+      "report": "Analysis/krill-rc2-ntsc-disk-audit.json",
+      "report_sha256": "fec6e517305c14c99106a4369295d4a50f97b2d80e24931b94e16cfae2120ad8",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875"
+    },
+    {
+      "name": "NTSC music-muted boot",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-muted/qualification.json",
+      "report_sha256": "5522a65b4125e387cb8ead8f14456795924e3e3a30407452f76e420d93257de6",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1541,
+        "other_drives": []
+      },
+      "krill_install_status": 0,
+      "loading_music_calls": 515
+    },
+    {
+      "name": "NTSC music-muted cadence",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-ntsc-muted-cadence/qualification.json",
+      "report_sha256": "4bf582d1748b13a47e45df90a9d7c096c00f0a817a74a6ae113eafe47d5f8a77",
+      "image_sha256": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875",
+      "counter_hits": {
+        "raster16ad": 120,
+        "raster1a89": 120,
+        "music5506": 0,
+        "sfx5104": 100
+      },
+      "logical_increment_fields": 100,
+      "logical_held_fields": 20
+    },
+    {
+      "name": "1571 device9 with passive1541/1581",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-1571-device9/qualification.json",
+      "report_sha256": "d946a14ceffeb309e046c2a1bb646eab7e88b8c3ea518dbaa691728eccd9ab8a",
+      "image_sha256": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+      "drive_configuration": {
+        "device": 9,
+        "type": 1571,
+        "other_drives": [
+          "8:1541",
+          "10:1581"
+        ]
+      },
+      "krill_install_status": 0,
+      "loading_music_calls": 490
+    },
+    {
+      "name": "1581 with passive1541, exact DOS-file repack",
+      "status": "pass",
+      "report": "Analysis/Native/krill-rc2-pal-1581-multidrive/qualification.json",
+      "report_sha256": "1cd603a3982d7599437d88b0a304b6b2c87d5840af2b2a255a62b0a2217d6202",
+      "image_sha256": "5d2af98d3ebdb2f7763a30b7d0e4ac907e7a5a089694221c790698ac728ef520",
+      "drive_configuration": {
+        "device": 8,
+        "type": 1581,
+        "other_drives": [
+          "9:1541"
+        ]
+      },
+      "krill_install_status": 0,
+      "loading_music_calls": 344
+    },
+    {
+      "name": "IRQ ROM/RAM context and sprite-shadow isolation",
+      "status": "pass",
+      "report": "Analysis/krill-rc2-irq-isolation.json",
+      "report_sha256": "57eda0fafc90adefc957f3f10fde0419ef01e6f8e4cf606ba3e664fad51e3d7c"
+    },
+    {
+      "name": "byte-identical regional rebuild",
+      "status": "pass",
+      "report": "Analysis/krill-rc2-reproducibility.json",
+      "report_sha256": "ca36d6f1c72c72d63436eb219c5a06f7b6fc40534d77c14b97bfc8b52dc9f0b9",
+      "image_sha256": {
+        "pal": "8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677",
+        "ntsc": "34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875"
+      }
+    }
+  ],
+  "original_game_source_sha256": "dd2df9fb359d6d2a3aab1ef4de23a7c3f6b855389d76ba0329f572a4f8f38700",
+  "prior_pal_backup_unchanged": true,
+  "loader": "Krill r194 with author fixes, matching bundled Dali v0.3 streaming; independent Dali0.3.5 bootstrap",
+  "video_models": [
+    "PAL312x63 cycles (VICE VICIIModel1)",
+    "NTSC263x65 cycles (VICE VICIIModel4)"
+  ],
+  "compatibility": {
+    "native": "Original IRQ display/music retained",
+    "kernal": "Helper load masks VIC IRQs; sprites hidden during game-file transfer; original music IRQs run",
+    "physical_hardware_verified": false
+  },
+  "limits": [
+    "VICE3.10 evidence is not physical SD2IEC/Ultimate/real-drive certification.",
+    "Old64-cycle NTSC and exact physical SID behavior are unqualified.",
+    "1581 evidence uses an exact ordinary-DOS D81 repack; the buddy package supplies D64 images.",
+    "No independent original flux capture was acquired; preservation provenance remains documented separately."
+  ]
+}

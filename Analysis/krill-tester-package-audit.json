@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "archive": "Dist/FlimbosQuest-Tester-Krill-PAL-NTSC-2026-10-28.zip",
+  "bytes": 273019,
+  "sha256": "8fe9ae510581fe33b00450eb60974e198d961caba5e470a846430e2c67ae9fab",
+  "members": 14,
+  "crc_and_readback_verified": true,
+  "frozen_inputs_unchanged": true,
+  "completed_utc": "2026-10-28T20:24:50.961516+00:00"
+}

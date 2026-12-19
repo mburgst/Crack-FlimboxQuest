@@ -1,0 +1,15 @@
+{
+  "fetched_date": "2026-10-24",
+  "repository": "https://github.com/bboxy/bitfire",
+  "source_commit": "5a3964b533656332c12cc0904f2ce92f44499c6f",
+  "source_commit_date": "2026-09-10T10:32:29Z",
+  "upstream_url": "https://codeload.github.com/bboxy/bitfire/zip/5a3964b533656332c12cc0904f2ce92f44499c6f",
+  "upstream_sha256": "39b9aa9a92d901d73bc4f377e70f289b9891693b6108df7e58ed751732c19c9e",
+  "unmodified_source_files_verified": 119,
+  "source_modifications": [],
+  "latest_tag": "v1.2",
+  "tag_commit": "6ef6a540f4932df8589f098c7030af73a6d4714b",
+  "commits_ahead_of_tag": 42,
+  "selection_reason": "Author recommends updated GitHub source in CSDb V1.1 comments; user explicitly prefers Bitfire streaming",
+  "scope": "Generic utility source and build only"
+}

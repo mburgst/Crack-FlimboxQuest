@@ -1,0 +1,26 @@
+{
+  "source_sha256": "dd2df9fb359d6d2a3aab1ef4de23a7c3f6b855389d76ba0329f572a4f8f38700",
+  "scope": "Original boot read-only capture at first loader call; no CPU RAM/register writes",
+  "registers": {
+    "PC": 1024,
+    "A": 55,
+    "X": 17,
+    "Y": 0,
+    "SP": 30,
+    "00": 47,
+    "01": 55,
+    "FL": 37,
+    "LIN": 0,
+    "CYC": 58
+  },
+  "ram_sha256": "4cf73c91ef1f202f10fae83ea4b7709d48beabb514565170f43294923318c82f",
+  "closure": {
+    "owned_pid": 38984,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "source_unchanged": true
+}

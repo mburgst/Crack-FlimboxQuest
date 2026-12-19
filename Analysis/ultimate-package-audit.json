@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "archive": "Dist/FlimbosQuest-Ultimate-Bitfire-Dali-2026-10-25.zip",
+  "bytes": 68145527,
+  "sha256": "b0e187171444fe8ea2184e66992ea5c96eb97a86367d39f389517508e783d7ea",
+  "members": 2773,
+  "every_member_hash_verified": true,
+  "crc_verified": true,
+  "every_recorded_build_input_included": true,
+  "manifest_sha256": "99161bbd76876d051506c570eff8baa83098df6cf190f30b78a92a4a8ada246a"
+}

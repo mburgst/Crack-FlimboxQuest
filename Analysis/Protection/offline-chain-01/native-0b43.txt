@@ -1,0 +1,41 @@
+0b43  2c11d0  BIT $d011
+0b46  10fb    BPL $0b43
+0b48  a200    LDX #$00
+0b4a  8e20d0  STX $d020
+0b4d  8e21d0  STX $d021
+0b50  8e11d0  STX $d011
+0b53  8e18d4  STX $d418
+0b56  bdab0b  LDA $0bab,X
+0b59  9d0004  STA $0400,X
+0b5c  bdab0c  LDA $0cab,X
+0b5f  9d0005  STA $0500,X
+0b62  bdab0d  LDA $0dab,X
+0b65  9d0006  STA $0600,X
+0b68  e8      INX
+0b69  d0eb    BNE $0b56
+0b6b  a205    LDX #$05
+0b6d  bda50b  LDA $0ba5,X
+0b70  a003    LDY #$03
+0b72  2c11d0  BIT $d011
+0b75  10fb    BPL $0b72
+0b77  2c11d0  BIT $d011
+0b7a  30fb    BMI $0b77
+0b7c  88      DEY
+0b7d  10f3    BPL $0b72
+0b7f  8d20d0  STA $d020
+0b82  ca      DEX
+0b83  10e8    BPL $0b6d
+0b85  a933    LDA #$33
+0b87  8501    STA $01
+0b89  b900d0  LDA $d000,Y
+0b8c  9900a0  STA $a000,Y
+0b8f  b900d1  LDA $d100,Y
+0b92  9900a1  STA $a100,Y
+0b95  c8      INY
+0b96  d0f1    BNE $0b89
+0b98  a937    LDA #$37
+0b9a  8501    STA $01
+0b9c  a211    LDX #$11
+0b9e  200004  JSR $0400
+0ba1  58      CLI
+0ba2  4c0060  JMP $6000

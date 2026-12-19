@@ -1,0 +1,49 @@
+01c0  00      BRK
+01c1  10ff    BPL $01c2
+01c3  ff      ???
+01c4  ff      ???
+01c5  ff      ???
+01c6  00      BRK
+01c7  00      BRK
+01c8  00      BRK
+01c9  00      BRK
+01ca  ff      ???
+01cb  ff      ???
+01cc  ff      ???
+01cd  ff      ???
+01ce  00      BRK
+01cf  00      BRK
+01d0  00      BRK
+01d1  00      BRK
+01d2  ff      ???
+01d3  ff      ???
+01d4  ff      ???
+01d5  ff      ???
+01d6  00      BRK
+01d7  00      BRK
+01d8  00      BRK
+01d9  00      BRK
+01da  ff      ???
+01db  ff      ???
+01dc  ff      ???
+01dd  ff      ???
+01de  00      BRK
+01df  00      BRK
+01e0  00      BRK
+01e1  00      BRK
+01e2  ff      ???
+01e3  ff      ???
+01e4  ff      ???
+01e5  7d7dea  ADC $ea7d,X
+01e8  07      ???
+01e9  0ed9b8  ASL $b8d9
+01ec  1ea06c  ASL $6ca0,X
+01ef  04      ???
+01f0  34      ???
+01f1  d8      CLD
+01f2  00      BRK
+01f3  34      ???
+01f4  34      ???
+01f5  0101    ORA ($01,X)
+01f7  2464    BIT $64
+01f9  cc0624  CPY $2406

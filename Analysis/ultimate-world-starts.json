@@ -1,0 +1,275 @@
+{
+  "status": "pass",
+  "checked_utc": "2026-10-25T21:45:28.339646+00:00",
+  "disk": "Dist/FlimbosQuest-Ultimate-Bitfire-Dali.d64",
+  "disk_sha256": "25e95bb663294d56dbc0b7c1ad273e11211c73ec4890b9c7ba00b2cfaff9aeab",
+  "scope": "Cold PAL VICE3.10 true1541 menu selection and native startup into each world, all trainers off",
+  "tested_worlds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "all_seven_pass": true,
+  "all_original_resource_payloads_exact": true,
+  "all_menu_and_installed_options_exact": true,
+  "all_working_media_unchanged": true,
+  "current_test_driver": "tests/qualify_ultimate_game.py",
+  "current_test_driver_sha256": "f54b250c953c016a33df16595cc75c98019eacb1afe5a43954611913dfffa2a7",
+  "input_fixture": "Native KEYBOARD snapshot matrix plus emulated joystick; no C64 RAM input edits",
+  "cases": [
+    {
+      "start_world": 1,
+      "resource_id": 0,
+      "current_world": 0,
+      "next_resource": 1,
+      "report": "Analysis/Native/ultimate-game-04/qualification.json",
+      "report_sha256": "e6f2fdf295a4888529bd87a7b998953d23d135b4358a18beac651769ca052bbc",
+      "default_trainers": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "menu_and_installed_options_exact": true,
+      "loaded_original_payload_bytes": 19840,
+      "loaded_original_payload_exact": true,
+      "original_resource_sha256": "0dbd43ae0a6f62ffa784189dcc32ff373f30b4b55a383a15c9464948809da581",
+      "loading_music_irq_calls": 270,
+      "initial_load_irq_enabled": false,
+      "selector_sp": 32,
+      "selector_sp_evidence": "Native driver asserts SP=$20 at original selector entry PC=$6000",
+      "sampled_gameplay_stack_pointers": [
+        29,
+        30,
+        32
+      ],
+      "cia1_ddr": [
+        255,
+        0
+      ],
+      "working_media_unchanged": true,
+      "owned_process_closed": true
+    },
+    {
+      "start_world": 2,
+      "resource_id": 1,
+      "current_world": 1,
+      "next_resource": 2,
+      "report": "Analysis/Native/ultimate-start-world2-01/qualification.json",
+      "report_sha256": "55935a26cd0cb39bc48fb53de84b3b1336f485702ae5fda22c17bf6cf69ce5aa",
+      "default_trainers": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "menu_and_installed_options_exact": true,
+      "loaded_original_payload_bytes": 19840,
+      "loaded_original_payload_exact": true,
+      "original_resource_sha256": "b71dadbfc4908f0bfebc7a6d073d92db5e8bc88f5732bff54efb8beb14761201",
+      "loading_music_irq_calls": 270,
+      "initial_load_irq_enabled": false,
+      "selector_sp": 32,
+      "selector_sp_evidence": "Native driver asserts SP=$20 at original selector entry PC=$6000",
+      "sampled_gameplay_stack_pointers": [
+        32,
+        32,
+        30
+      ],
+      "cia1_ddr": [
+        255,
+        0
+      ],
+      "working_media_unchanged": true,
+      "owned_process_closed": true
+    },
+    {
+      "start_world": 3,
+      "resource_id": 2,
+      "current_world": 2,
+      "next_resource": 3,
+      "report": "Analysis/Native/ultimate-start-world3-01/qualification.json",
+      "report_sha256": "a0aa92a7360bf655eed04a472855ba9963cd46d3b3284feba9f16d3258b2e18f",
+      "default_trainers": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "menu_and_installed_options_exact": true,
+      "loaded_original_payload_bytes": 19840,
+      "loaded_original_payload_exact": true,
+      "original_resource_sha256": "41a7c9f0232762822fcabb54fb39f43438e4afdc88dac50572290371fe163dd0",
+      "loading_music_irq_calls": 270,
+      "initial_load_irq_enabled": false,
+      "selector_sp": 32,
+      "selector_sp_evidence": "Native driver asserts SP=$20 at original selector entry PC=$6000",
+      "sampled_gameplay_stack_pointers": [
+        29,
+        30,
+        32
+      ],
+      "cia1_ddr": [
+        255,
+        0
+      ],
+      "working_media_unchanged": true,
+      "owned_process_closed": true
+    },
+    {
+      "start_world": 4,
+      "resource_id": 3,
+      "current_world": 3,
+      "next_resource": 4,
+      "report": "Analysis/Native/ultimate-start-world4-01/qualification.json",
+      "report_sha256": "d83480a5989aa923d7bda1ed177e31de76e6d285d6f02601b93400d2dc99dcf9",
+      "default_trainers": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "menu_and_installed_options_exact": true,
+      "loaded_original_payload_bytes": 19840,
+      "loaded_original_payload_exact": true,
+      "original_resource_sha256": "0bc7becd08887b58cde3f2ecd56d717ba09a8e2612692a2c1ed7a700151f8263",
+      "loading_music_irq_calls": 270,
+      "initial_load_irq_enabled": false,
+      "selector_sp": 32,
+      "selector_sp_evidence": "Native driver asserts SP=$20 at original selector entry PC=$6000",
+      "sampled_gameplay_stack_pointers": [
+        32,
+        32,
+        32
+      ],
+      "cia1_ddr": [
+        255,
+        0
+      ],
+      "working_media_unchanged": true,
+      "owned_process_closed": true
+    },
+    {
+      "start_world": 5,
+      "resource_id": 4,
+      "current_world": 4,
+      "next_resource": 5,
+      "report": "Analysis/Native/ultimate-start-world5-01/qualification.json",
+      "report_sha256": "e8a9c09f14a77a27331a110007f363f1e72b27054c536245fab054609410a88f",
+      "default_trainers": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "menu_and_installed_options_exact": true,
+      "loaded_original_payload_bytes": 19840,
+      "loaded_original_payload_exact": true,
+      "original_resource_sha256": "27ce2d8cbc815dec5b4cd380471061dc304dc536b53bf42a18f67ec0e2d310b0",
+      "loading_music_irq_calls": 270,
+      "initial_load_irq_enabled": false,
+      "selector_sp": 32,
+      "selector_sp_evidence": "Native driver asserts SP=$20 at original selector entry PC=$6000",
+      "sampled_gameplay_stack_pointers": [
+        29,
+        32,
+        29
+      ],
+      "cia1_ddr": [
+        255,
+        0
+      ],
+      "working_media_unchanged": true,
+      "owned_process_closed": true
+    },
+    {
+      "start_world": 6,
+      "resource_id": 5,
+      "current_world": 5,
+      "next_resource": 6,
+      "report": "Analysis/Native/ultimate-start-world6-01/qualification.json",
+      "report_sha256": "a2527e03d5c0f0ccd39e64c2db16d84eda0eef8e6bfc903eac80c8eaeedccbaa",
+      "default_trainers": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "menu_and_installed_options_exact": true,
+      "loaded_original_payload_bytes": 19840,
+      "loaded_original_payload_exact": true,
+      "original_resource_sha256": "e7ab9efba8a06a3abde3aff8b3ea86bd48514695771eb6403f336a459cd935a6",
+      "loading_music_irq_calls": 270,
+      "initial_load_irq_enabled": false,
+      "selector_sp": 32,
+      "selector_sp_evidence": "Native driver asserts SP=$20 at original selector entry PC=$6000",
+      "sampled_gameplay_stack_pointers": [
+        31,
+        32,
+        32
+      ],
+      "cia1_ddr": [
+        255,
+        0
+      ],
+      "working_media_unchanged": true,
+      "owned_process_closed": true
+    },
+    {
+      "start_world": 7,
+      "resource_id": 6,
+      "current_world": 6,
+      "next_resource": 7,
+      "report": "Analysis/Native/ultimate-start-world7-01/qualification.json",
+      "report_sha256": "917d2773cb68f596b7ee18ec44baa4916245cf0087468df3998adc1a68fb7a10",
+      "default_trainers": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "menu_and_installed_options_exact": true,
+      "loaded_original_payload_bytes": 19840,
+      "loaded_original_payload_exact": true,
+      "original_resource_sha256": "5a1d069f9e43ee7bf2f0d66e85b85dc0d84aff84fac2096d3966a1d721686b98",
+      "loading_music_irq_calls": 270,
+      "initial_load_irq_enabled": false,
+      "selector_sp": 32,
+      "selector_sp_evidence": "Native driver asserts SP=$20 at original selector entry PC=$6000",
+      "sampled_gameplay_stack_pointers": [
+        32,
+        29,
+        32
+      ],
+      "cia1_ddr": [
+        255,
+        0
+      ],
+      "working_media_unchanged": true,
+      "owned_process_closed": true
+    }
+  ],
+  "limits": [
+    "Not a manual playthrough of all worlds or physical hardware certification.",
+    "SP=$20 at selector entry is a passed driver assertion; gameplay samples can stop inside calls or IRQs with lower SP.",
+    "The initial resource load retains the original intentional IRQ-off state; title/main loading has active measured music IRQs."
+  ]
+}

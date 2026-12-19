@@ -1,0 +1,94 @@
+# Flimbo's Quest – Ultimate Edition (C64 crack)
+
+A from-scratch crack and conversion of **Flimbo's Quest** (System 3, 1990) for the
+Commodore 64. The game is rebuilt from a preserved original disk capture, the
+TIMEX-SYSTEM 3.0 protected loader is replaced by a modern IRQ loader, and a
+trainer menu, game guide and an NTSC adaptation are added.
+
+No other group's crack, patch, trainer or asset was used. All game code, graphics,
+sound, story and levels come from the unchanged original.
+
+## Releases
+
+| Disk | Description |
+|------|-------------|
+| `Dist/FlimbosQuest-Ultimate-PAL.d64` | Ultimate edition for PAL machines (Bitfire + Dali) |
+| `Dist/FlimbosQuest-Ultimate-NTSC.d64` | NTSC adaptation (Bitfire + Dali) |
+| `Dist/FlimbosQuest-Ultimate-Krill-PAL.d64` / `-Krill-NTSC.d64` | Successor build using Krill's loader r194 (see `Docs/KRILL-INTEGRATION-2026-10-28.md`) |
+| `Dist/FlimbosQuest-Bitfire-Dali.d64` | Untrained PAL conversion |
+| `Dist/FlimbosQuest-Extracted-Dali.d64` | Data archive with the 17 decoded resources (not runnable) |
+| `Dist/Backup-PAL-2026-10-25/` | Previous PAL release, kept byte for byte |
+| `Dist/FlimbosQuest-Tester-*.zip` | Tester packs |
+
+Checksums are in `Dist/*SHA256SUMS.txt`.
+
+**Start:** `LOAD"*",8,1` and `RUN`, joystick in port 2. The disks need a 1541 or
+true-drive emulation (no KERNAL fallback in the Bitfire builds).
+
+## Features
+
+- Trainer menu: master switch plus six separate options (infinite lives, infinite
+  time, free purchases, invulnerability, longer shooting range, rapid fire),
+  starting world 1–7.
+- In-game hotkeys: F1 lives, F3 time, F5 free purchases, F7 invulnerability,
+  C= range, S rapid fire, ← next world.
+- Original animated story and a three-page game guide in the frontend.
+- NTSC adaptation: fixes the PAL title deadlock on NTSC and runs game logic,
+  timer and music on five of six fields; note tables are scaled for the NTSC clock.
+
+Full player documentation: [`README.txt`](README.txt) and `Docs/GAME-GUIDE.txt`.
+
+## Protection
+
+The original uses TIMEX-SYSTEM 3.0 (Ivo Herzeg), whose initializer decrypts with
+raster/CIA timing. The preserved original was run natively in VICE, its loader and
+depacker were captured and the resource streams reconstructed and checked against
+native RAM. The new startup loads the decoded resources directly, so the protected
+initializer is never executed. Details: `Analysis/protection-analysis.md`.
+
+## Building
+
+Requirements: Windows, Python 3.9+, py65, Pillow, ACME, MSYS2 GCC, VICE 3.10
+(`c1541`, `x64sc`). Tool paths are set explicitly in the scripts (see
+`tools/TOOLING.md`).
+
+```bat
+Build.cmd
+```
+
+`Build.cmd` audits the original NIB/G64, reconstructs the resource streams with the
+original depacker, builds both Bitfire profiles, the regional disks and verifies
+each disk. Native VICE qualification (`tests/`) runs separately.
+
+**The original disk images are not part of this repository.** To rebuild, place
+your own copy of the preservation capture in `Original/` with the file names and
+hashes listed in `Original/provenance.json` (C64 Preservation Project, UK PAL).
+
+The cc65 snapshot used by the Krill builds is not included either; download it
+from <https://cc65.github.io/> and adjust the path in `tools/`.
+
+## Repository layout
+
+| Path | Contents |
+|------|----------|
+| `Source/` | 6502 sources: boot, loader wrappers, trainer engine/menu, NTSC support, Krill adapters |
+| `tools/` | Python build, packaging, audit and qualification tools |
+| `tools/vendor/` | Pinned third-party tools: Bitfire, Dali 0.3.5, Krill r194, nibtools |
+| `tests/` | VICE-driven qualification and probe scripts |
+| `Docs/` | Game guide, development notes, Krill integration notes |
+| `research/` | Preservation audit, trainer catalogue, loader research |
+| `Analysis/` | Analysis reports and qualification summaries (bulk VICE captures are kept locally only) |
+| `Build/Regional-*/manifest.json` | Build manifests of the regional releases |
+| `Dist/` | Release disk images, tester packs and checksums |
+| `Original/` | Provenance metadata of the original capture (images not included) |
+
+## Credits
+
+- Original game: System 3 / Euphoria and its credited authors.
+- Loader: Bitfire by Tobias Bindhammer (Bitbreaker) and contributors, commit `5a3964b5`.
+- Loader: Krill's loader r194 by Gunnar Ruthenberg.
+- Packer: Dali 0.3.5 by Tobias Bindhammer, based on Salvador by Emmanuel Marty.
+- Third-party tools keep their own licenses under `tools/vendor/`.
+
+This repository contains no license grant for the original game. It is a
+preservation and hobby project.

@@ -1,0 +1,885 @@
+{
+  "status": "built; native qualification pending",
+  "original_only": true,
+  "video_standard": "ntsc",
+  "baseline_disk": "Dist\\FlimbosQuest-Bitfire-Dali.d64",
+  "baseline_disk_sha256": "fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63",
+  "disk": "Dist\\FlimbosQuest-Ultimate-NTSC.d64",
+  "disk_bytes": 174848,
+  "disk_sha256": "dc7a8031205f59fae42e369e8c7d37a11d10afbbcba668864a461eda6af7c9bf",
+  "files": [
+    {
+      "index": 0,
+      "resource_id": 0,
+      "source": "00-7a80-c7ff.prg",
+      "source_sha256": "0dbd43ae0a6f62ffa784189dcc32ff373f30b4b55a383a15c9464948809da581",
+      "baseline_sha256": "0dbd43ae0a6f62ffa784189dcc32ff373f30b4b55a383a15c9464948809da581",
+      "patched_sha256": "0dbd43ae0a6f62ffa784189dcc32ff373f30b4b55a383a15c9464948809da581",
+      "packed_file": "00-7a80-c7ff.lz",
+      "packed_bytes": 7564,
+      "packed_sha256": "96d6531cc7b40b5adedf33365aa1203fe559c5cf6d94f1d67e1b5618ac5e6f71"
+    },
+    {
+      "index": 1,
+      "resource_id": 1,
+      "source": "01-7a80-c7ff.prg",
+      "source_sha256": "b71dadbfc4908f0bfebc7a6d073d92db5e8bc88f5732bff54efb8beb14761201",
+      "baseline_sha256": "b71dadbfc4908f0bfebc7a6d073d92db5e8bc88f5732bff54efb8beb14761201",
+      "patched_sha256": "b71dadbfc4908f0bfebc7a6d073d92db5e8bc88f5732bff54efb8beb14761201",
+      "packed_file": "01-7a80-c7ff.lz",
+      "packed_bytes": 7262,
+      "packed_sha256": "ed063bc1964d1abf45b4d338cb93c00d7185f09db6a4074062b67d6459f9f175"
+    },
+    {
+      "index": 2,
+      "resource_id": 2,
+      "source": "02-7a80-c7ff.prg",
+      "source_sha256": "41a7c9f0232762822fcabb54fb39f43438e4afdc88dac50572290371fe163dd0",
+      "baseline_sha256": "41a7c9f0232762822fcabb54fb39f43438e4afdc88dac50572290371fe163dd0",
+      "patched_sha256": "41a7c9f0232762822fcabb54fb39f43438e4afdc88dac50572290371fe163dd0",
+      "packed_file": "02-7a80-c7ff.lz",
+      "packed_bytes": 8680,
+      "packed_sha256": "ad3f78a42b43223ce0f48bbf85c411070f471b6d8ac94e3e303e5154cfd45b81"
+    },
+    {
+      "index": 3,
+      "resource_id": 3,
+      "source": "03-7a80-c7ff.prg",
+      "source_sha256": "0bc7becd08887b58cde3f2ecd56d717ba09a8e2612692a2c1ed7a700151f8263",
+      "baseline_sha256": "0bc7becd08887b58cde3f2ecd56d717ba09a8e2612692a2c1ed7a700151f8263",
+      "patched_sha256": "0bc7becd08887b58cde3f2ecd56d717ba09a8e2612692a2c1ed7a700151f8263",
+      "packed_file": "03-7a80-c7ff.lz",
+      "packed_bytes": 7254,
+      "packed_sha256": "678eba0d22e969760dba950b2d2dc717e61359d4634a2f48ea588a6ae69fb967"
+    },
+    {
+      "index": 4,
+      "resource_id": 4,
+      "source": "04-7a80-c7ff.prg",
+      "source_sha256": "27ce2d8cbc815dec5b4cd380471061dc304dc536b53bf42a18f67ec0e2d310b0",
+      "baseline_sha256": "27ce2d8cbc815dec5b4cd380471061dc304dc536b53bf42a18f67ec0e2d310b0",
+      "patched_sha256": "27ce2d8cbc815dec5b4cd380471061dc304dc536b53bf42a18f67ec0e2d310b0",
+      "packed_file": "04-7a80-c7ff.lz",
+      "packed_bytes": 7326,
+      "packed_sha256": "69b3d4f95a00d436477727f328ed42987e56f91771cc652c689728122ffe4388"
+    },
+    {
+      "index": 5,
+      "resource_id": 5,
+      "source": "05-7a80-c7ff.prg",
+      "source_sha256": "e7ab9efba8a06a3abde3aff8b3ea86bd48514695771eb6403f336a459cd935a6",
+      "baseline_sha256": "e7ab9efba8a06a3abde3aff8b3ea86bd48514695771eb6403f336a459cd935a6",
+      "patched_sha256": "e7ab9efba8a06a3abde3aff8b3ea86bd48514695771eb6403f336a459cd935a6",
+      "packed_file": "05-7a80-c7ff.lz",
+      "packed_bytes": 6633,
+      "packed_sha256": "04b9046ebe728ef82026bdc024902a36c9791bec0465be782b4303b829d89f67"
+    },
+    {
+      "index": 6,
+      "resource_id": 6,
+      "source": "06-7a80-c7ff.prg",
+      "source_sha256": "5a1d069f9e43ee7bf2f0d66e85b85dc0d84aff84fac2096d3966a1d721686b98",
+      "baseline_sha256": "5a1d069f9e43ee7bf2f0d66e85b85dc0d84aff84fac2096d3966a1d721686b98",
+      "patched_sha256": "5a1d069f9e43ee7bf2f0d66e85b85dc0d84aff84fac2096d3966a1d721686b98",
+      "packed_file": "06-7a80-c7ff.lz",
+      "packed_bytes": 7643,
+      "packed_sha256": "bf2e78d0c2e34cd3f2f1b58d12076aa0078ed8c8f7b52f83224912ae09129ddf"
+    },
+    {
+      "index": 7,
+      "resource_id": 7,
+      "source": "07-7a80-c7ff.prg",
+      "source_sha256": "8123a61af6c81573821d01110a190be07dc6ae92395dcec5e5670e287204ca5f",
+      "baseline_sha256": "8123a61af6c81573821d01110a190be07dc6ae92395dcec5e5670e287204ca5f",
+      "patched_sha256": "5758f85c1f4c79773ec620e80903ff855af447fa5d9c59bcb17d9785c3cce617",
+      "packed_file": "07-7a80-c7ff.lz",
+      "packed_bytes": 8306,
+      "packed_sha256": "3f7a9164cb17e0a61c4ee13c0e5ce6bf9055dd460f8b77468826ac459ad92600"
+    },
+    {
+      "index": 8,
+      "resource_id": 16,
+      "source": "10-ac00-aff8.prg",
+      "source_sha256": "e08570f206b8f3d20e289bd8064ed1fb51dda6303d0229d34b2b1d4d4aad0702",
+      "baseline_sha256": "e08570f206b8f3d20e289bd8064ed1fb51dda6303d0229d34b2b1d4d4aad0702",
+      "patched_sha256": "ffeb49fcd6909b2dc87208cd9f83861334402e9d82e4c869dd4b62add2f84ca4",
+      "packed_file": "10-ac00-aff8.lz",
+      "packed_bytes": 786,
+      "packed_sha256": "4d6b8eb66828329ac66b30e9de7fba91bf9278c97b1ad1bc42e5fabed055b69e"
+    },
+    {
+      "index": 9,
+      "resource_id": 16,
+      "source": "10-b000-c7ff.prg",
+      "source_sha256": "c8ff9bb7d015522bc4af1a071ba85de0d02a32f362b95cfa68c1f5a85a0af1d1",
+      "baseline_sha256": "c8ff9bb7d015522bc4af1a071ba85de0d02a32f362b95cfa68c1f5a85a0af1d1",
+      "patched_sha256": "11a13a94b67706ca1a0c5daa500f6356662b7c4f16e21a9ef14667aafbaedb36",
+      "packed_file": "10-b000-c7ff.lz",
+      "packed_bytes": 3930,
+      "packed_sha256": "69c2bf6ff74756660f50de78753a7d71fa897b71fb71d7e6071b423f0b22133e"
+    },
+    {
+      "index": 10,
+      "resource_id": 16,
+      "source": "10-ce00-cfef.prg",
+      "source_sha256": "ff1cc5000e0213afe844cc841af3c28b32e61fa59b3d1df06cd162377100f1bc",
+      "baseline_sha256": "ff1cc5000e0213afe844cc841af3c28b32e61fa59b3d1df06cd162377100f1bc",
+      "patched_sha256": "ff1cc5000e0213afe844cc841af3c28b32e61fa59b3d1df06cd162377100f1bc",
+      "packed_file": "10-ce00-cfef.lz",
+      "packed_bytes": 287,
+      "packed_sha256": "1e587d1a606b39422b4a0e18c61b41a5fdd602dd5f52b9ba4e6a18f1afd7fba7"
+    },
+    {
+      "index": 11,
+      "resource_id": 16,
+      "source": "10-e000-ff3f.prg",
+      "source_sha256": "861577cac11b93c82a0f80dcfc1580064a36994720d0e6ff618bd144cd5fb9ae",
+      "baseline_sha256": "861577cac11b93c82a0f80dcfc1580064a36994720d0e6ff618bd144cd5fb9ae",
+      "patched_sha256": "861577cac11b93c82a0f80dcfc1580064a36994720d0e6ff618bd144cd5fb9ae",
+      "packed_file": "10-e000-ff3f.lz",
+      "packed_bytes": 5217,
+      "packed_sha256": "e8916969bedf3f6785185487e08663d01ab60954f312b32b39ec5be70cfcd1fb"
+    },
+    {
+      "index": 12,
+      "resource_id": 17,
+      "source": "11-6000-6bff.prg",
+      "source_sha256": "cc27aca30e57552310105423704094f6f96743ad0451bb56b2159040dad82a92",
+      "baseline_sha256": "cc27aca30e57552310105423704094f6f96743ad0451bb56b2159040dad82a92",
+      "patched_sha256": "09b196fde247fc38709b182f81ed1594664fa45f21bb0ee1b6ab63c557806147",
+      "packed_file": "11-6000-6bff.lz",
+      "packed_bytes": 665,
+      "packed_sha256": "8f9cbe86f3a059b0f534eea68a97a82a2f43ea2118cd5c21d97e7deef52b8f33"
+    },
+    {
+      "index": 13,
+      "resource_id": 18,
+      "source": "12-0800-cfff.prg",
+      "source_sha256": "8ab53a50d5243e80cc511534fd6b6eef01302ff12afb1cdaa5af31502f3f3f05",
+      "baseline_sha256": "8ab53a50d5243e80cc511534fd6b6eef01302ff12afb1cdaa5af31502f3f3f05",
+      "patched_sha256": "383a0d5fad4ec9b0037955a319ab59658545cc76f611d13399c46dbe02164852",
+      "packed_file": "12-0800-cfff.lz",
+      "packed_bytes": 14333,
+      "packed_sha256": "7c495a2766410034a1045f9ab7579a992685c417569b754ad2c7f32dbaf4fa70"
+    },
+    {
+      "index": 14,
+      "resource_id": 19,
+      "source": "13-0803-9a7f.prg",
+      "source_sha256": "5b32f0d44394d172162577f7fd13c30beaa629957073e22df5d59f80675b0c31",
+      "baseline_sha256": "86eddf0fb63d084934666965edc0ee3c4091f3544800696aaf31c08845cfd547",
+      "patched_sha256": "b41f73e7aa20c9c283d3303cc3b823cf9c74dbbf82d415ec826197b06499076d",
+      "packed_file": "13-0803-9a7f.lz",
+      "packed_bytes": 24719,
+      "packed_sha256": "7b0de1bd2c0cdb7a6cba8df2fc9a6d1af552afbf534f0111af0c080bad099506"
+    },
+    {
+      "index": 15,
+      "resource_id": null,
+      "source": "frontend.prg",
+      "role": "frontend",
+      "source_sha256": "d521fd490a14089d7a2f75f9bcfc15742f70708379b99855683ccc5e533d44bc",
+      "patched_sha256": "d521fd490a14089d7a2f75f9bcfc15742f70708379b99855683ccc5e533d44bc",
+      "packed_file": "frontend.lz",
+      "packed_bytes": 2368,
+      "packed_sha256": "2020ec85c5242368d5b15389f7e444fcabc7bbb161c1843656a7b70b46e78d12"
+    },
+    {
+      "index": 16,
+      "resource_id": null,
+      "source": "trainer-low.prg",
+      "role": "trainer runtime",
+      "source_sha256": "6dc50c6f4abb079c904eb6debd75346ffbd92cc51d73dfa1adfa25472d8ea8c7",
+      "patched_sha256": "6dc50c6f4abb079c904eb6debd75346ffbd92cc51d73dfa1adfa25472d8ea8c7",
+      "packed_file": "trainer-low.lz",
+      "packed_bytes": 188,
+      "packed_sha256": "6eb684aa3259f6b8b37048807fe70e198a712b9ea1f1ca98e005c2ac12172bb3"
+    },
+    {
+      "index": 17,
+      "resource_id": null,
+      "source": "adapter-restore.prg",
+      "role": "story return adapter",
+      "source_sha256": "257fdf8a464bbbb72830e9ce4592972cfc0c7a135646e0cbc0f3a66fe3f029c7",
+      "patched_sha256": "257fdf8a464bbbb72830e9ce4592972cfc0c7a135646e0cbc0f3a66fe3f029c7",
+      "packed_file": "adapter-restore.lz",
+      "packed_bytes": 179,
+      "packed_sha256": "a4dab6d872ecb86c19e63cf5f201ce13edce14038b20ff93c68f030be0e39274"
+    },
+    {
+      "index": 18,
+      "resource_id": null,
+      "source": "story-exit.prg",
+      "role": "story return probe",
+      "source_sha256": "2ce45e00021a5ed3a4fabb36ddaa2063726b92202bd8b4361b787cfed6b36c3b",
+      "patched_sha256": "2ce45e00021a5ed3a4fabb36ddaa2063726b92202bd8b4361b787cfed6b36c3b",
+      "packed_file": "story-exit.lz",
+      "packed_bytes": 138,
+      "packed_sha256": "30ca75c94a6f836f9cbb9dc7c5ec7ac15d7f4a85cfb2ec4be7f031584925c349"
+    },
+    {
+      "index": 19,
+      "resource_id": null,
+      "source": "ntsc-high.prg",
+      "role": "NTSC logic/ending timing",
+      "packing": "raw",
+      "source_sha256": "7e7f0483c162549ec34aa115cc68ad49c537f9132fd8a408815db033ab3e8c94",
+      "patched_sha256": "7e7f0483c162549ec34aa115cc68ad49c537f9132fd8a408815db033ab3e8c94",
+      "packed_file": "ntsc-high.prg",
+      "packed_bytes": 66,
+      "packed_sha256": "7e7f0483c162549ec34aa115cc68ad49c537f9132fd8a408815db033ab3e8c94"
+    },
+    {
+      "index": 20,
+      "resource_id": null,
+      "source": "ntsc-low.prg",
+      "role": "NTSC title/main music timing",
+      "packing": "raw",
+      "source_sha256": "f1ccc43a35d94fcc1ea1033550ce33f5c8a5d69cb4ca2c4e65f4288b5caf03f2",
+      "patched_sha256": "f1ccc43a35d94fcc1ea1033550ce33f5c8a5d69cb4ca2c4e65f4288b5caf03f2",
+      "packed_file": "ntsc-low.prg",
+      "packed_bytes": 32,
+      "packed_sha256": "f1ccc43a35d94fcc1ea1033550ce33f5c8a5d69cb4ca2c4e65f4288b5caf03f2"
+    }
+  ],
+  "patches": [
+    {
+      "source": "07-7a80-c7ff.prg",
+      "address": "91e5",
+      "before": "200655",
+      "after": "202903",
+      "reason": "Keep ending music at the original approximate50Hz tick rate"
+    },
+    {
+      "source": "07-7a80-c7ff.prg",
+      "address": "9196",
+      "before": "85038604",
+      "after": "200003ea",
+      "reason": "Advance the ending logical clock while retaining every native raster field"
+    },
+    {
+      "source": "07-7a80-c7ff.prg",
+      "address": "96bb",
+      "before": "85038604",
+      "after": "200003ea",
+      "reason": "Advance the ending logical clock while retaining every native raster field"
+    },
+    {
+      "source": "07-7a80-c7ff.prg",
+      "address": "9209",
+      "before": "a9008559",
+      "after": "203403ea",
+      "reason": "Clock ending foreground waits from the logical music tick, with all raster IRQs retained"
+    },
+    {
+      "source": "07-7a80-c7ff.prg",
+      "address": "96e7",
+      "before": "a9008559200655",
+      "after": "202903203403ea",
+      "reason": "Use the same post-music logical ending tick in the alternate ending IRQ"
+    },
+    {
+      "source": "10-ac00-aff8.prg",
+      "address": "acdd",
+      "before": "2c11d010fb",
+      "after": "ad12d030fb",
+      "reason": "NTSC foreground cannot observe D011 high while bottom IRQ owns lines256-262"
+    },
+    {
+      "source": "10-ac00-aff8.prg",
+      "address": "acf6",
+      "before": "2c11d010fb",
+      "after": "ad12d030fb",
+      "reason": "NTSC foreground cannot observe D011 high while bottom IRQ owns lines256-262"
+    },
+    {
+      "source": "10-ac00-aff8.prg",
+      "address": "ad88",
+      "before": "2000b0",
+      "after": "202101",
+      "reason": "Run the original title SID player on five of six NTSC fields"
+    },
+    {
+      "source": "10-b000-c7ff.prg",
+      "address": "b0f3",
+      "before": "1cff0052667b92aac3defa18385a7ea3ccf6235386bbf43070b4fb4797ec47a60b77e860e067f68e2fd98d4c17edd0c1c0ceec1c5db21a982ddaa082809cd938ba6334315ab441040039b26f74c66961b5688208007264dee98cd1c269d10401fcc40101010101010101020202020202020303030303040404040505050606070707080809090a0b0b0c0d0e0e0f10111213151617191a1c1d1f212325272a2c2f3235383b3f43474b4f54595e646a70777e868e969fa8b2bdc8d4e1eefd",
+      "after": "12b9d146596d839ab2cce7042344678ab2da06346598cf094688cc1563b40c68c9319e118d0f992bc66a17cf93613c24191e31568bd42e9e25c27748333b63ac16a65d3e4984f08f6677c6572d4dbb7b9408df1fccef8dae5a9a75f62610be01f3bc0101010101010101020202020202020303030303040404040505050606060707080809090a0a0b0c0c0d0e0f1011121314151618191b1c1e20222426282b2d303336393c4044484c51565b60666c737981889099a2acb6c1ccd9e6f3",
+      "reason": "Scale original nominal SID note frequencies for the PAL/NTSC clock ratio985248/1022730"
+    },
+    {
+      "source": "11-6000-6bff.prg",
+      "address": "60b4",
+      "before": "20a3fd",
+      "after": "207e02",
+      "reason": "Set up story keyboard without KERNAL IOINIT resetting the installed Bitfire IEC state"
+    },
+    {
+      "source": "12-0800-cfff.prg",
+      "address": "10dc",
+      "before": "2000c0",
+      "after": "202101",
+      "reason": "Use the story-selected title music gate for the original C000 player"
+    },
+    {
+      "source": "12-0800-cfff.prg",
+      "address": "c0f3",
+      "before": "1cff0052667b92aac3defa18385a7ea3ccf6235386bbf43070b4fb4797ec47a60b77e860e067f68e2fd98d4c17edd0c1c0ceec1c5db21a982ddaa082809cd938ba6334315ab441040039b26f74c66961b5688208007264dee98cd1c269d10401fcc40101010101010101020202020202020303030303040404040505050606070707080809090a0b0b0c0d0e0e0f10111213151617191a1c1d1f212325272a2c2f3235383b3f43474b4f54595e646a70777e868e969fa8b2bdc8d4e1eefd",
+      "after": "12b9d146596d839ab2cce7042344678ab2da06346598cf094688cc1563b40c68c9319e118d0f992bc66a17cf93613c24191e31568bd42e9e25c27748333b63ac16a65d3e4984f08f6677c6572d4dbb7b9408df1fccef8dae5a9a75f62610be01f3bc0101010101010101020202020202020303030303040404040505050606060707080809090a0a0b0c0c0d0e0f1011121314151618191b1c1e20222426282b2d303336393c4044484c51565b60666c737981889099a2acb6c1ccd9e6f3",
+      "reason": "Scale original nominal SID note frequencies for the PAL/NTSC clock ratio985248/1022730"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "15c4",
+      "before": "a531d0",
+      "after": "4cc001",
+      "reason": "Poll independently written trainer hotkeys in the original gameplay foreground"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "7879",
+      "before": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after": "208302ad3302c9079002a9008d8479aaf004a900f002a9168d82790878a209bd51028db678bd5b028db778bc7902b92d02f006bd6f024cb578bd65028dffffca10dda9008d3b02ae3202f0038df42428600878a9ff8d00dcad01dc49ff8d9502a002b992028d00dcad01dc0d9502aa49ff393502488a993502689938028810e22860",
+      "reason": "Use padding after the late Bitfire adapter; preserve its full reserved bound"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "16ad",
+      "before": "85038604",
+      "after": "200003ea",
+      "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "1d7a",
+      "before": "85038604",
+      "after": "200003ea",
+      "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "7cb7",
+      "before": "85038604",
+      "after": "200003ea",
+      "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "7efb",
+      "before": "85038604",
+      "after": "200003ea",
+      "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "21a3",
+      "before": "850384058604",
+      "after": "2000038405ea",
+      "reason": "Clock transition audio independently of music enable while preserving its original register saves"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "1b64",
+      "before": "a432",
+      "after": "a000",
+      "reason": "Display only the genuine user-pause bit cached by the regional frame gate"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "16fe",
+      "before": "a53af05c",
+      "after": "202f01ea",
+      "reason": "Hold the original death countdown on the same one-in-six logical fields"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "767e",
+      "before": "ee6577d003ee66774c0308",
+      "after": "243230034c045160eaeaea",
+      "reason": "Reclaim inactive converted Bitfire music hook for a temporary-pause-bit SFX gate"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "2a6f",
+      "before": "4c0451",
+      "after": "4c7e76",
+      "reason": "Clock the original SFX sequencer on five of six fields; retain original tone commands"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "22c3",
+      "before": "200655",
+      "after": "202903",
+      "reason": "Call the original main SID player on five of six NTSC fields"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "2a5d",
+      "before": "200655",
+      "after": "202903",
+      "reason": "Call the original main SID player on five of six NTSC fields"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "7ce3",
+      "before": "200655",
+      "after": "202903",
+      "reason": "Call the original main SID player on five of six NTSC fields"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "7f90",
+      "before": "200655",
+      "after": "202903",
+      "reason": "Call the original main SID player on five of six NTSC fields"
+    },
+    {
+      "source": "13-0803-9a7f.prg",
+      "address": "5b57",
+      "before": "0027394c5f748aa2bbd5f10f2e4f7298bfe9154476abe31e5c9fe5307fd22b89ed56c63cb93ecb60fea55713daac8c79737d96c1fd4bae26b45918f2e7fa2d82fa975c4c68b331e4cff55b04f42fb998d06762c89eebb709e85e7331a1cfc5ff0001010101010101010101020202020202020303030303040404040505050606060707080809090a0a0b0c0d0d0e0f10111213141517181a1b1d1f20222427292b2e3134373a3e4145494e53575d62686e757c838b939ca6afbac5d1ddeaf8ff",
+      "after": "001c2e4052667c93abc4dffc1a395b80a5cef8255689bff73374b7ff4b9bf14cac117def67e76fff9738e3985822fadecfd0defe2f70c631b046f4bda09fbdfd5de28d61608cea7a403f7cf9bbc51bc3c01ad3f4807ff9f3768937868234a79d000101010101010101010101020202020202020303030303040404040505050606070707080809090a0b0b0c0d0e0e0f10111213151617191a1c1d1f212325272a2c2f3235383b3f43474b4f54595f646a71777e868e969fa9b3bec9d5e2eff6",
+      "reason": "Scale original nominal SID note frequencies for the PAL/NTSC clock ratio985248/1022730"
+    }
+  ],
+  "trainer_symbols": {
+    "trainer_start_valid": 30853,
+    "trainer_previous_frame": 572,
+    "trainer_resume_alive": 554,
+    "trainer_patch_flag": 633,
+    "trainer_patch_done": 30920,
+    "trainer_clear_options": 651,
+    "trainer_ghost_mask": 661,
+    "trainer_toggle_loop": 473,
+    "trainer_helper_end": 30971,
+    "trainer_patch_hi": 603,
+    "trainer_previous0": 567,
+    "trainer_previous1": 566,
+    "trainer_sanitize_master": 643,
+    "trainer_previous7": 565,
+    "trainer_patch_lo": 593,
+    "trainer_next_toggle": 506,
+    "trainer_start_zero": 30863,
+    "trainer_options_runtime": 557,
+    "trainer_scan_keys": 30922,
+    "trainer_resume_game": 542,
+    "trainer_key_masks": 573,
+    "trainer_scan_row": 30939,
+    "trainer_patch_loop": 30872,
+    "trainer_initialize": 30841,
+    "trainer_start_branch": 30865,
+    "trainer_helper_start": 30841,
+    "trainer_patch_store": 30901,
+    "trainer_skip_key": 517,
+    "trainer_patch_off": 613,
+    "trainer_apply_patches": 30868,
+    "trainer_patch_on": 623,
+    "trainer_low_end": 679,
+    "trainer_dirty": 571,
+    "trainer_key_selected": 490,
+    "trainer_sanitize_done": 657,
+    "trainer_row_values": 658,
+    "trainer_hook": 448,
+    "trainer_patch_disabled": 30898,
+    "trainer_edge1": 569,
+    "trainer_edge0": 570,
+    "trainer_edge7": 568
+  },
+  "runtime_patch_sites": [
+    {
+      "address": "15d5",
+      "option": 0,
+      "off": 206,
+      "on": 44
+    },
+    {
+      "address": "1c65",
+      "option": 1,
+      "off": 32,
+      "on": 44
+    },
+    {
+      "address": "2284",
+      "option": 2,
+      "off": 43,
+      "on": 0
+    },
+    {
+      "address": "229f",
+      "option": 2,
+      "off": 141,
+      "on": 44
+    },
+    {
+      "address": "22a4",
+      "option": 2,
+      "off": 141,
+      "on": 44
+    },
+    {
+      "address": "22a7",
+      "option": 2,
+      "off": 140,
+      "on": 44
+    },
+    {
+      "address": "42ce",
+      "option": 3,
+      "off": 41,
+      "on": 169
+    },
+    {
+      "address": "18e2",
+      "option": 4,
+      "off": 41,
+      "on": 169
+    },
+    {
+      "address": "2519",
+      "option": 5,
+      "off": 141,
+      "on": 44
+    },
+    {
+      "address": "2522",
+      "option": 5,
+      "off": 15,
+      "on": 1
+    }
+  ],
+  "runtime_start_world_sites": [
+    "7982",
+    "7984"
+  ],
+  "runtime_story_hook": {
+    "address": "104e",
+    "before": "ad7910",
+    "after": "4c0002"
+  },
+  "runtime_story_bank_sites": [
+    {
+      "address": "109f",
+      "before": 150,
+      "after": 2
+    },
+    {
+      "address": "11b7",
+      "before": 151,
+      "after": 3
+    }
+  ],
+  "source_inputs": {
+    "Source/bitfire-state-copy-compact.asm": "03133c998ffe49a3ff66487f118da099f7aae7a7e4bab8213b5517388292d015",
+    "Source/bitfire-state-copy.asm": "064d4a1893cf41ef3f7f88989e5897295db41158c430858e522e35e5e78cc66d",
+    "Source/bitfireconfig-game.inc": "ee6112d673141524a9604e57af1a2bf2b89398afeb70056271bb3629e1a6a99d",
+    "Source/bitfireconfig.inc": "d13bbe5077112e85c5bcae397bedce78c86d64019ac1afc6cb1f844608e44fb5",
+    "Source/boot.asm": "d4283824ed255b530e007e8d86427b067954e78a0456d2e411be775165865f48",
+    "Source/game-docs.asm": "e15fdfe7e3f66cbdb3ae35f4ce3d9741c637e2b23fa4492495643e521e294c9d",
+    "Source/game-loader.asm": "f4db2ca557323f93ee832a51e7f7327fb4fda8f6b413bc0408cd5ef860d30651",
+    "Source/loader-wrapper.asm": "89815b24a4427db5e6c62c8db32617bd10ed808e5828bc48dbb9f6d60938b23a",
+    "Source/loaderconfig.inc": "04894411b4900b26ccf73cce12013f53417dbf2e2814495c199a530da39a6157",
+    "Source/ntsc-support.asm": "adb057486a444c9fca64d8f7056baa6035ae4c408d9f41a5cb07a801bbc820e4",
+    "Source/story-exit.asm": "2a6ff82fbf87fc1a2f1b8153ce0b81ff6dd9709d992a1b5658455935f7af4c51",
+    "Source/trainer-engine.asm": "971fbe12d6ce1562bf27779e36a43262aefc907d83e7b1e1919097c96329c70c",
+    "Source/trainer-menu.asm": "f9496d901d957d009767a9b646fdbe909f475c6a81b66e1af45b9db4887e41b5",
+    "Source/ultimate-boot.asm": "04448ddf1805e3cce6d65073bfd35b1258a09df5cfc5301bc19c3ef97ba485d7",
+    "Source/ultimate-loader-wrapper.asm": "616dce0815d7de7331fd9b881f8b8e5eabfa0c083ef6ef3e35c6cf10dd38178d",
+    "tools/build_ultimate.py": "952dff6ae59cf39eab16b91a39a3d319aeb07ce29a5b6ad38a3bf3ae764a2495",
+    "tools/build_game.py": "bf7469913519674232e8797808bea699c8d24b138a60c2b28e0c3485ba450f22",
+    "tools/vendor/dali035/bin/dali035.exe": "7845c0809abd05193f1dffab6e7ba665a39355a2946846571f955e20ac1bac4a",
+    "tools/ntsc_patches.py": "e97e0da5e9af1ad8c46afbfb26ab424155c1928381f1e5736e047ac071b5b8b2"
+  },
+  "regional_support": {
+    "files": [
+      {
+        "name": "ntsc-high",
+        "role": "NTSC logic/ending timing",
+        "packing": "raw"
+      },
+      {
+        "name": "ntsc-low",
+        "role": "NTSC title/main music timing",
+        "packing": "raw"
+      }
+    ],
+    "patches": [
+      {
+        "resource_id": 16,
+        "address": 44253,
+        "before": "2c11d010fb",
+        "after": "ad12d030fb",
+        "reason": "NTSC foreground cannot observe D011 high while bottom IRQ owns lines256-262"
+      },
+      {
+        "resource_id": 16,
+        "address": 44278,
+        "before": "2c11d010fb",
+        "after": "ad12d030fb",
+        "reason": "NTSC foreground cannot observe D011 high while bottom IRQ owns lines256-262"
+      },
+      {
+        "resource_id": 16,
+        "address": 44424,
+        "before": "2000b0",
+        "after": "202101",
+        "reason": "Run the original title SID player on five of six NTSC fields"
+      },
+      {
+        "resource_id": 18,
+        "address": 4316,
+        "before": "2000c0",
+        "after": "202101",
+        "reason": "Use the story-selected title music gate for the original C000 player"
+      },
+      {
+        "resource_id": 19,
+        "address": 5805,
+        "before": "85038604",
+        "after": "200003ea",
+        "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+      },
+      {
+        "resource_id": 19,
+        "address": 7546,
+        "before": "85038604",
+        "after": "200003ea",
+        "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+      },
+      {
+        "resource_id": 19,
+        "address": 31927,
+        "before": "85038604",
+        "after": "200003ea",
+        "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+      },
+      {
+        "resource_id": 19,
+        "address": 32507,
+        "before": "85038604",
+        "after": "200003ea",
+        "reason": "Preserve all raster IRQ rendering while holding original logic one field in six"
+      },
+      {
+        "resource_id": 19,
+        "address": 8611,
+        "before": "850384058604",
+        "after": "2000038405ea",
+        "reason": "Clock transition audio independently of music enable while preserving its original register saves"
+      },
+      {
+        "resource_id": 19,
+        "address": 7012,
+        "before": "a432",
+        "after": "a000",
+        "reason": "Display only the genuine user-pause bit cached by the regional frame gate"
+      },
+      {
+        "resource_id": 19,
+        "address": 5886,
+        "before": "a53af05c",
+        "after": "202f01ea",
+        "reason": "Hold the original death countdown on the same one-in-six logical fields"
+      },
+      {
+        "resource_id": 19,
+        "address": 30334,
+        "before": "ee6577d003ee66774c0308",
+        "after": "243230034c045160eaeaea",
+        "reason": "Reclaim inactive converted Bitfire music hook for a temporary-pause-bit SFX gate"
+      },
+      {
+        "resource_id": 19,
+        "address": 10863,
+        "before": "4c0451",
+        "after": "4c7e76",
+        "reason": "Clock the original SFX sequencer on five of six fields; retain original tone commands"
+      },
+      {
+        "resource_id": 19,
+        "address": 8899,
+        "before": "200655",
+        "after": "202903",
+        "reason": "Call the original main SID player on five of six NTSC fields"
+      },
+      {
+        "resource_id": 19,
+        "address": 10845,
+        "before": "200655",
+        "after": "202903",
+        "reason": "Call the original main SID player on five of six NTSC fields"
+      },
+      {
+        "resource_id": 19,
+        "address": 31971,
+        "before": "200655",
+        "after": "202903",
+        "reason": "Call the original main SID player on five of six NTSC fields"
+      },
+      {
+        "resource_id": 19,
+        "address": 32656,
+        "before": "200655",
+        "after": "202903",
+        "reason": "Call the original main SID player on five of six NTSC fields"
+      },
+      {
+        "resource_id": 7,
+        "address": 37349,
+        "before": "200655",
+        "after": "202903",
+        "reason": "Keep ending music at the original approximate50Hz tick rate"
+      },
+      {
+        "resource_id": 7,
+        "address": 37270,
+        "before": "85038604",
+        "after": "200003ea",
+        "reason": "Advance the ending logical clock while retaining every native raster field"
+      },
+      {
+        "resource_id": 7,
+        "address": 38587,
+        "before": "85038604",
+        "after": "200003ea",
+        "reason": "Advance the ending logical clock while retaining every native raster field"
+      },
+      {
+        "resource_id": 7,
+        "address": 37385,
+        "before": "a9008559",
+        "after": "203403ea",
+        "reason": "Clock ending foreground waits from the logical music tick, with all raster IRQs retained"
+      },
+      {
+        "resource_id": 7,
+        "address": 38631,
+        "before": "a9008559200655",
+        "after": "202903203403ea",
+        "reason": "Use the same post-music logical ending tick in the alternate ending IRQ"
+      },
+      {
+        "resource_id": 19,
+        "address": 23383,
+        "before": "0027394c5f748aa2bbd5f10f2e4f7298bfe9154476abe31e5c9fe5307fd22b89ed56c63cb93ecb60fea55713daac8c79737d96c1fd4bae26b45918f2e7fa2d82fa975c4c68b331e4cff55b04f42fb998d06762c89eebb709e85e7331a1cfc5ff0001010101010101010101020202020202020303030303040404040505050606060707080809090a0a0b0c0d0d0e0f10111213141517181a1b1d1f20222427292b2e3134373a3e4145494e53575d62686e757c838b939ca6afbac5d1ddeaf8ff",
+        "after": "001c2e4052667c93abc4dffc1a395b80a5cef8255689bff73374b7ff4b9bf14cac117def67e76fff9738e3985822fadecfd0defe2f70c631b046f4bda09fbdfd5de28d61608cea7a403f7cf9bbc51bc3c01ad3f4807ff9f3768937868234a79d000101010101010101010101020202020202020303030303040404040505050606070707080809090a0b0b0c0d0e0e0f10111213151617191a1c1d1f212325272a2c2f3235383b3f43474b4f54595f646a71777e868e969fa9b3bec9d5e2eff6",
+        "reason": "Scale original nominal SID note frequencies for the PAL/NTSC clock ratio985248/1022730"
+      },
+      {
+        "resource_id": 16,
+        "address": 45299,
+        "before": "1cff0052667b92aac3defa18385a7ea3ccf6235386bbf43070b4fb4797ec47a60b77e860e067f68e2fd98d4c17edd0c1c0ceec1c5db21a982ddaa082809cd938ba6334315ab441040039b26f74c66961b5688208007264dee98cd1c269d10401fcc40101010101010101020202020202020303030303040404040505050606070707080809090a0b0b0c0d0e0e0f10111213151617191a1c1d1f212325272a2c2f3235383b3f43474b4f54595e646a70777e868e969fa8b2bdc8d4e1eefd",
+        "after": "12b9d146596d839ab2cce7042344678ab2da06346598cf094688cc1563b40c68c9319e118d0f992bc66a17cf93613c24191e31568bd42e9e25c27748333b63ac16a65d3e4984f08f6677c6572d4dbb7b9408df1fccef8dae5a9a75f62610be01f3bc0101010101010101020202020202020303030303040404040505050606060707080809090a0a0b0c0c0d0e0f1011121314151618191b1c1e20222426282b2d303336393c4044484c51565b60666c737981889099a2acb6c1ccd9e6f3",
+        "reason": "Scale original nominal SID note frequencies for the PAL/NTSC clock ratio985248/1022730"
+      },
+      {
+        "resource_id": 18,
+        "address": 49395,
+        "before": "1cff0052667b92aac3defa18385a7ea3ccf6235386bbf43070b4fb4797ec47a60b77e860e067f68e2fd98d4c17edd0c1c0ceec1c5db21a982ddaa082809cd938ba6334315ab441040039b26f74c66961b5688208007264dee98cd1c269d10401fcc40101010101010101020202020202020303030303040404040505050606070707080809090a0b0b0c0d0e0e0f10111213151617191a1c1d1f212325272a2c2f3235383b3f43474b4f54595e646a70777e868e969fa8b2bdc8d4e1eefd",
+        "after": "12b9d146596d839ab2cce7042344678ab2da06346598cf094688cc1563b40c68c9319e118d0f992bc66a17cf93613c24191e31568bd42e9e25c27748333b63ac16a65d3e4984f08f6677c6572d4dbb7b9408df1fccef8dae5a9a75f62610be01f3bc0101010101010101020202020202020303030303040404040505050606060707080809090a0a0b0c0c0d0e0f1011121314151618191b1c1e20222426282b2d303336393c4044484c51565b60666c737981889099a2acb6c1ccd9e6f3",
+        "reason": "Scale original nominal SID note frequencies for the PAL/NTSC clock ratio985248/1022730"
+      }
+    ],
+    "symbols": {
+      "ntsc_low_start": 289,
+      "ntsc_title_music": 289,
+      "ntsc_main_phase": 318,
+      "ntsc_death_held": 312,
+      "ntsc_high_end": 832,
+      "ntsc_death_gate": 303,
+      "ntsc_frame_gate": 768,
+      "ntsc_title_play": 300,
+      "ntsc_main_music": 809,
+      "ntsc_frame_ready": 801,
+      "ntsc_main_held": 819,
+      "ntsc_title_phase": 317,
+      "ntsc_title_music_jump": 300,
+      "ntsc_ending_held": 831,
+      "ntsc_low_end": 319,
+      "ntsc_ending_tick": 820,
+      "ntsc_high_start": 768
+    },
+    "install": {
+      "indices": [
+        19,
+        20
+      ],
+      "original_resource": 17,
+      "title_jump_high_address": 302,
+      "story_jump_high_value": 192
+    },
+    "mutable_state": [
+      317,
+      318
+    ],
+    "owned_pause_mask": 128,
+    "converted_utility_slots": [
+      {
+        "address": 30334,
+        "length": 11,
+        "source": "pinned original-derived PAL Bitfire conversion",
+        "original_bitfire_symbol": "link_music_play",
+        "inactive_reason": "CONFIG_GAPS=1 generic link_player is not installed"
+      }
+    ],
+    "nominal_pitch_tables": [
+      {
+        "resource_id": 19,
+        "low_address": 23383,
+        "high_address": 23479,
+        "words": 96,
+        "original_split_sha256": "8154c6bce45e204e7ca430b18481de79277815513b8cfd089c2466443ec07d52",
+        "ntsc_split_sha256": "32256f56853ac9d3e7b8c241c2845506d4968368a3b038f32af5f40f584a4f8a"
+      },
+      {
+        "resource_id": 16,
+        "low_address": 45299,
+        "high_address": 45394,
+        "words": 95,
+        "original_split_sha256": "3a92503b13daeeca5edbf9a64ce6ba231646c1a704d28a78142653d44bc559ed",
+        "ntsc_split_sha256": "79d2349afa72c01a0859d857c2e553eabfc3625e7b689327d5f4e0e52615b683"
+      },
+      {
+        "resource_id": 18,
+        "low_address": 49395,
+        "high_address": 49490,
+        "words": 95,
+        "original_split_sha256": "3a92503b13daeeca5edbf9a64ce6ba231646c1a704d28a78142653d44bc559ed",
+        "ntsc_split_sha256": "79d2349afa72c01a0859d857c2e553eabfc3625e7b689327d5f4e0e52615b683"
+      }
+    ],
+    "clock_scale": {
+      "pal": 985248,
+      "ntsc": 1022730,
+      "rounding": "nearest integer"
+    },
+    "counter_domains": {
+      "raster_irqs": "native NTSC every field",
+      "gameplay_phase_1e": "five fields of six",
+      "main_music": "five fields of six",
+      "timer": "original49 logical calls per decrement",
+      "ending_wait": "five fields of six",
+      "sound_effect_player": "five fields of six; original unscaled tone commands"
+    }
+  },
+  "default_trainers": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "default_start_world": 0,
+  "default_master_available": false,
+  "frontend_option_bytes": 8,
+  "trainer_hotkeys": [
+    "F1",
+    "F3",
+    "F5",
+    "F7",
+    "C=",
+    "S"
+  ],
+  "boot_packed_bytes": 2762,
+  "reserved_scratch_address": "0250",
+  "trainers_derived_from_original": true,
+  "other_crack_code_or_patch_bytes_used": false
+}

@@ -1,0 +1,17 @@
+	ntsc_low_start	= $121	; unused
+	ntsc_title_music	= $121	; unused
+	ntsc_main_phase	= $13e	; ?
+	ntsc_death_held	= $33a	; ?
+	ntsc_high_end	= $33f	; unused
+	ntsc_main_play	= $13a	; ?
+	ntsc_death_gate	= $330	; unused
+	ntsc_frame_gate	= $300	; unused
+	ntsc_title_play	= $12c	; ?
+	ntsc_main_music	= $12f	; unused
+	ntsc_frame_ready	= $31c	; ?
+	ntsc_title_phase	= $13d	; ?
+	ntsc_title_music_jump	= $12c	; unused
+	ntsc_ending_held	= $32f	; ?
+	ntsc_low_end	= $13f	; unused
+	ntsc_ending_tick	= $324	; unused
+	ntsc_high_start	= $300	; unused

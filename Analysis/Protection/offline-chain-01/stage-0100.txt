@@ -1,0 +1,67 @@
+0100  a000    LDY #$00
+0102  b12d    LDA ($2d),Y
+0104  c9cb    CMP #$cb
+0106  d049    BNE $0151
+0108  c8      INY
+0109  b12d    LDA ($2d),Y
+010b  f024    BEQ $0131
+010d  aa      TAX
+010e  c8      INY
+010f  b12d    LDA ($2d),Y
+0111  48      PHA
+0112  8a      TXA
+0113  a8      TAY
+0114  68      PLA
+0115  88      DEY
+0116  91ae    STA ($ae),Y
+0118  d0fb    BNE $0115
+011a  a903    LDA #$03
+011c  18      CLC
+011d  652d    ADC $2d
+011f  852d    STA $2d
+0121  9002    BCC $0125
+0123  e62e    INC $2e
+0125  8a      TXA
+0126  18      CLC
+0127  65ae    ADC $ae
+0129  85ae    STA $ae
+012b  90d3    BCC $0100
+012d  e6af    INC $af
+012f  d0cf    BNE $0100
+0131  c8      INY
+0132  b12d    LDA ($2d),Y
+0134  aa      TAX
+0135  c8      INY
+0136  112d    ORA ($2d),Y
+0138  f027    BEQ $0161
+013a  86ae    STX $ae
+013c  b12d    LDA ($2d),Y
+013e  85af    STA $af
+0140  c8      INY
+0141  b12d    LDA ($2d),Y
+0143  8501    STA $01
+0145  c8      INY
+0146  b12d    LDA ($2d),Y
+0148  8d0501  STA $0105
+014b  a906    LDA #$06
+014d  a200    LDX #$00
+014f  f0cb    BEQ $011c
+0151  91ae    STA ($ae),Y
+0153  e62d    INC $2d
+0155  d002    BNE $0159
+0157  e62e    INC $2e
+0159  e6ae    INC $ae
+015b  d0a5    BNE $0102
+015d  e6af    INC $af
+015f  d0a1    BNE $0102
+0161  a937    LDA #$37
+0163  8501    STA $01
+0165  a903    LDA #$03
+0167  852d    STA $2d
+0169  a908    LDA #$08
+016b  852e    STA $2e
+016d  58      CLI
+016e  4cd51e  JMP $1ed5
+0171  2033a5  JSR $a533
+0174  4caea7  JMP $a7ae
+0177  14      ???

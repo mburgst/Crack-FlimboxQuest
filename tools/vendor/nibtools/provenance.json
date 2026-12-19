@@ -1,0 +1,18 @@
+{
+  "release": "20241120",
+  "release_url": "https://github.com/rittwage/nibtools/releases/tag/20241120",
+  "download_url": "https://github.com/rittwage/nibtools/releases/download/20241120/nibtools-msvc-opencbm5-amd64-r112924.zip",
+  "source_commit": "7bd20898c325a0e0036167f5a8b2fa66319154d3",
+  "source_url": "https://github.com/rittwage/nibtools/tree/7bd20898c325a0e0036167f5a8b2fa66319154d3",
+  "files": {
+    "fileio.c": "799e8b8d2a00c9dbaffdebe6976a001b5d2457a539bb8cc37e0201a05cfddbd0",
+    "lz.c": "543f1725608a9a8a36e804096051ce2cb04229bd8ad0fe4621f8a193d7f0b253",
+    "nibconv.c": "a20f2a9e8c0084b9e0594b22a0acacee3c8b9e47b222040a6df03bea77da6f46",
+    "bin\\nibconv.exe": "fba8b5cb386ec371e736487ac31247f73b8cdec910eafd87236026a5b364ccbb",
+    "bin\\nibread.exe": "af0a8228207a50a7661e2d764574bb09f30f59309264f481e44df2866f83f36f",
+    "bin\\nibrepair.exe": "0e013427db59901dd31987018bee52fb45644d73ba0caa6f49a1c70256f6d492",
+    "bin\\nibscan.exe": "0778617de764620217ee56d142a9976f205e0fa71b6521c8985dedaea66ef389",
+    "bin\\nibwrite.exe": "fdd36d12217c5e17e26e258e9c88ad412fd5ef820f6fcbfccca21a1dd73af0bc",
+    "nibtools-msvc-opencbm5-amd64-r112924.zip": "1a647096a5727edd15887ede6879d5307f514e89ee9326a4e48e4b50888e95f0"
+  }
+}

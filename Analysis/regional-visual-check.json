@@ -1,0 +1,185 @@
+{
+  "status": "pass",
+  "pal_sha256": "ee43607699c057e3314f0e8a530106772668153aa84942bb51a3b2f7047cb493",
+  "ntsc_sha256": "dc7a8031205f59fae42e369e8c7d37a11d10afbbcba668864a461eda6af7c9bf",
+  "screenshot_sha256": {
+    "Analysis/Native/regional-pal-scanout-02/field-0-late.png": "df51f5b0b2f9fc5f024d3f762fcd8d512051e7cdf899b9630b344a6d96fcea27",
+    "Analysis/Native/regional-pal-scanout-02/field-1-late.png": "a7f99ed4d1212f17ab023cd9266107b974cb9b5815dc78cfa91f5fa897e9a89f",
+    "Analysis/Native/regional-pal-scanout-02/field-2-late.png": "dab3e2ca1a12147372feae1a20dd9178956b68fc038d54fc37424f499f66e615",
+    "Analysis/Native/regional-pal-scanout-02/field-3-late.png": "dab3e2ca1a12147372feae1a20dd9178956b68fc038d54fc37424f499f66e615",
+    "Analysis/Native/regional-pal-scanout-02/field-4-late.png": "dab3e2ca1a12147372feae1a20dd9178956b68fc038d54fc37424f499f66e615",
+    "Analysis/Native/regional-pal-scanout-02/field-5-late.png": "dab3e2ca1a12147372feae1a20dd9178956b68fc038d54fc37424f499f66e615",
+    "Analysis/Native/regional-ntsc-scanout-05/field-0-late.png": "02e364606ca34898e6ca96b6527bb08a694492e73495fd64f81220c544d5669c",
+    "Analysis/Native/regional-ntsc-scanout-05/field-1-late.png": "02e364606ca34898e6ca96b6527bb08a694492e73495fd64f81220c544d5669c",
+    "Analysis/Native/regional-ntsc-scanout-05/field-2-late.png": "02e364606ca34898e6ca96b6527bb08a694492e73495fd64f81220c544d5669c",
+    "Analysis/Native/regional-ntsc-scanout-05/field-3-late.png": "02e364606ca34898e6ca96b6527bb08a694492e73495fd64f81220c544d5669c",
+    "Analysis/Native/regional-ntsc-scanout-05/field-4-late.png": "02e364606ca34898e6ca96b6527bb08a694492e73495fd64f81220c544d5669c",
+    "Analysis/Native/regional-ntsc-scanout-05/field-5-late.png": "02e364606ca34898e6ca96b6527bb08a694492e73495fd64f81220c544d5669c",
+    "Analysis/Native/regional-pal-frontend-01/wizard-trainer-0-prompt.png": "5914ccb8baf12c7ed895a22cb155ee9451caf941974b7e766f5208b4ddf0dc5a",
+    "Analysis/Native/regional-pal-frontend-01/wizard-trainer-1-prompt.png": "6aaeb415671a7ac61579723aefc90e92ce7f88138cf9fa5e39e1a3728bdeba52",
+    "Analysis/Native/regional-pal-frontend-01/wizard-trainer-2-prompt.png": "9684339b34a1404fd209953d5068dc37be39c682eb2f54b047b32b51f548d118",
+    "Analysis/Native/regional-pal-frontend-01/wizard-trainer-3-prompt.png": "8b0225d1dff1474d766db476fbd8b59782575e4ce2c54ffb667f02f3a66e5a24",
+    "Analysis/Native/regional-pal-frontend-01/wizard-trainer-4-prompt.png": "cc57c85789ceaede2e2100fd9a838a0d54e32f654718553a2ceb0733d6aaf15d",
+    "Analysis/Native/regional-pal-frontend-01/wizard-trainer-5-prompt.png": "bef1a1d15d48df307f4c7beb0533314726be400473626fc3b9b8411fa6964b35",
+    "Analysis/Native/regional-ntsc-frontend-01/wizard-trainer-0-prompt.png": "5cb0d6093358be6df49d18da3ca1741defe9095a7a1ac9f836c39232f640c41a",
+    "Analysis/Native/regional-ntsc-frontend-01/wizard-trainer-1-prompt.png": "5da616b4870bcb37549cc1a8a069428907d9a27ba68b6e74ebad943848c0b9e2",
+    "Analysis/Native/regional-ntsc-frontend-01/wizard-trainer-2-prompt.png": "b27780fa8406dbe0a75838af99860e3fb6f854343cd8685aeaa475ee5315f24b",
+    "Analysis/Native/regional-ntsc-frontend-01/wizard-trainer-3-prompt.png": "e860c9b37ffaf66941a7a8bb9fcb2541537c6c7c985fc0223ebe3c6cb69adefa",
+    "Analysis/Native/regional-ntsc-frontend-01/wizard-trainer-4-prompt.png": "fc4c324a0a139a0b7c7cd9151ce9502e447f9f274e68654e89d10f69c1af5e8b",
+    "Analysis/Native/regional-ntsc-frontend-01/wizard-trainer-5-prompt.png": "694eb9710df799b87d8b1013a985479bbdfd33a27494438d6ce9ce2934f81898"
+  },
+  "regions": {
+    "pal": {
+      "scanout_report": "Analysis/Native/regional-pal-scanout-02/qualification.json",
+      "scanout_report_sha256": "8597eea0eed09f10c2005e398d11e6f9b867659245dc782d9f3118abd3b3270a",
+      "snapshot": "Analysis/Native/regional-pal-master-yes-01/gameplay-2.vsf",
+      "snapshot_sha256": "3273872e36717261a0eed0b8259ec37313d3380bbfdb49b21567df861f991cef",
+      "fields": [
+        {
+          "field": 0,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34510,
+          "crop": [
+            151,
+            50,
+            455,
+            188
+          ]
+        },
+        {
+          "field": 1,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34510,
+          "crop": [
+            151,
+            50,
+            455,
+            188
+          ]
+        },
+        {
+          "field": 2,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34510,
+          "crop": [
+            151,
+            50,
+            455,
+            188
+          ]
+        },
+        {
+          "field": 3,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34510,
+          "crop": [
+            151,
+            50,
+            455,
+            188
+          ]
+        },
+        {
+          "field": 4,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34510,
+          "crop": [
+            151,
+            50,
+            455,
+            188
+          ]
+        },
+        {
+          "field": 5,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34510,
+          "crop": [
+            151,
+            50,
+            455,
+            188
+          ]
+        }
+      ]
+    },
+    "ntsc": {
+      "scanout_report": "Analysis/Native/regional-ntsc-scanout-05/qualification.json",
+      "scanout_report_sha256": "1a193856a55bdff6e73e698cd89097c07cce724a725f07b2b92039452790ffd1",
+      "snapshot": "Analysis/Native/regional-ntsc-master-no-01/gameplay-2.vsf",
+      "snapshot_sha256": "533f8d62b2ab66595d9a2d7d2570ea7c08fc6a58236ba244338039232f24f249",
+      "fields": [
+        {
+          "field": 0,
+          "opcode": 36,
+          "playfield_nonblack_pixels": 34919,
+          "crop": [
+            151,
+            35,
+            455,
+            175
+          ]
+        },
+        {
+          "field": 1,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34919,
+          "crop": [
+            151,
+            35,
+            455,
+            175
+          ]
+        },
+        {
+          "field": 2,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34919,
+          "crop": [
+            151,
+            35,
+            455,
+            175
+          ]
+        },
+        {
+          "field": 3,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34919,
+          "crop": [
+            151,
+            35,
+            455,
+            175
+          ]
+        },
+        {
+          "field": 4,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34919,
+          "crop": [
+            151,
+            35,
+            455,
+            175
+          ]
+        },
+        {
+          "field": 5,
+          "opcode": 230,
+          "playfield_nonblack_pixels": 34919,
+          "crop": [
+            151,
+            35,
+            455,
+            175
+          ]
+        }
+      ]
+    }
+  },
+  "method": "Inspected exact PNG byte streams emitted as inline original-resolution images; checked all six consecutive late-raster fields with correct RGB nonblack counts.",
+  "observation": "Complete playfield and HUD in both regions; NTSC held field remains visible. Separate trainer prompts visually confirmed.",
+  "capture_scope": "DisplayGet returns the VICE renderer buffer. Controlled speed/initial-warp/cache settings and warmup are recorded. This is emulator presentation evidence, not physical hardware.",
+  "preview_limitation": "The local view_image preview displayed unrelated cached blank previews for some repeated basenames. Direct original PNG byte streams and file hashes were used for acceptance; no game bytes were changed to address those previews."
+}

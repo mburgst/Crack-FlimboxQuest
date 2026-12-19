@@ -1,0 +1,113 @@
+{
+  "source_page": "https://preservation64.de/index.php?title=Flimbo%27s_Quest&oldid=51667",
+  "description": "Archive-labeled original retail UK PAL disk, System 3/Euphoria, C64 Preservation Project, working yes, verified by enigma. Uploads 2020-06-25. Unmodified input downloads.",
+  "year_note": "Source page says 1991; filenames say 1990. Keep discrepancy recorded.",
+  "protection_claim": "RADWAR; separate RADWAR page describes track 36 signature and bad GCR track 18 sector 18. Game-specific runtime checks need independent verification.",
+  "protection_source": "https://preservation64.de/index.php?title=RADWAR&oldid=61256",
+  "caveats": [
+    "Archive metadata is provenance evidence, not proof that every track or protection check is intact.",
+    "G64/NBZ are lower-level than D64 but do not preserve every flux timing property.",
+    "A 2026 VICE request reports another no-intro.PP Flimbo Quest NIB fails automatic nibconv G64 conversion."
+  ],
+  "files": [
+    {
+      "file": "c64pp_flimbos_quest_original_g64.zip",
+      "source_url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection_G64.zip/c64pp-g64-zip%2Ff%2Fflimbos_quest%5Bsystem3_1990%5D.zip",
+      "kind": "downloaded original image container",
+      "size_bytes": 149142,
+      "sha256": "c5dc61bbf4d362efe94a9401954d363110b47aab17eee30cb0ab7b6feb5953c6",
+      "sha1": "3c34bcff1ba9b254b5df6e7b6cf22a7c046d970c",
+      "retrieved_utc": "2026-10-24T19:02:00.820973Z"
+    },
+    {
+      "file": "flimbos_quest[system3_1990].g64",
+      "source_url": "extracted from c64pp_flimbos_quest_original_g64.zip",
+      "kind": "original G64 input",
+      "size_bytes": 278234,
+      "sha256": "dd2df9fb359d6d2a3aab1ef4de23a7c3f6b855389d76ba0329f572a4f8f38700",
+      "sha1": "f8ebb8d19478a69c49e80f8511477df2f89f975e",
+      "retrieved_utc": "2026-10-24T19:02:00.8668275Z"
+    },
+    {
+      "file": "flimbos_quest[system3_1990].nbz",
+      "source_url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection.zip/c64pp%2Fweak_bits%2Fflimbos_quest%5Bsystem3_1990%5D.nbz",
+      "kind": "original compressed NIB input",
+      "size_bytes": 176484,
+      "sha256": "d1c0d48978d86f10d5af774663ca43348b1c6972f0297d49b008f181eb6f9a41",
+      "sha1": "5dfd8f56b67854bac2e1e7e30ff2a7132c4e2a82",
+      "retrieved_utc": "2026-10-24T19:02:00.8763337Z"
+    },
+    {
+      "file": "flimbos_quest[system3_1990].nib",
+      "source_url": "losslessly decompressed from flimbos_quest[system3_1990].nbz; same original capture",
+      "kind": "lossless decompression of original NIB capture; not an independent dump",
+      "size_bytes": 327936,
+      "sha256": "54d6ddf06e0525699a5afa3be62adfded1a4e248744d95b8f5283c16122db41e",
+      "sha1": "9636ddaccc5f5e19d7c265d4ce0717b915841528",
+      "created_utc": "2026-10-24T19:52:38.809974+00:00",
+      "capture_tracks": "40 full-track positions1-40; no half-track captures",
+      "transformation": "NBZ LZ unpack only; original NIB header and track bytes retained without normalization/repair"
+    }
+  ],
+  "selected_source": "Internet Archive mirror of C64 Preservation Project 10th Anniversary Collection, posted 2015; selected exact game members in G64 and weak_bits NBZ collections.",
+  "archive_item": "https://archive.org/details/C64_Preservation_Project_10th_Anniversary_Collection",
+  "original_archive_db": {
+    "url": "https://rittwage.github.io/disks.json",
+    "id": 1778,
+    "title": "Flimbo's Quest (PAL)",
+    "publisher": "System 3",
+    "year": 1990,
+    "protection": "weak bits on t18",
+    "contributor": "mad ][",
+    "notes": "cifo - might be missing side2 - from System 3 compilation pack",
+    "verified": 0,
+    "timestamp": "2025-10-16 16:30:08",
+    "added": "2006-11-06 17:09:26"
+  },
+  "download_status": "Preservation64 direct image URLs require HTTP authentication (401), so files were downloaded from the public C64 Preservation Project archive mirror. Public preservation64 MediaWiki imageinfo SHA1 and size match both downloaded game files exactly, establishing binary identity to the preservation64 originals.",
+  "preservation64_binary_verification": {
+    "api_url": "https://preservation64.de/api.php?action=query&format=json&prop=imageinfo&iiprop=size%7Csha1%7Ctimestamp%7Curl&titles=File%3AFlimbos_quest-system3_1990-(weak_bits).g64%7CFile%3AFlimbos_quest-system3_1990-(weak_bits).nbz",
+    "local_evidence": "preservation64-imageinfo.json",
+    "g64_sha1_match": true,
+    "g64_size_match": true,
+    "nbz_sha1_match": true,
+    "nbz_size_match": true,
+    "checked_utc": "2026-10-24T19:02:37.1420626Z"
+  },
+  "expanded_preservation_audit": {
+    "status": "Source program and all668 checksum-valid sector payloads verified against original NIB capture; all physical protection integrity not certified",
+    "report": "research/original-preservation-audit.md",
+    "machine_report": "research/nib-audit.json",
+    "nib_same_capture_as_nbz": true,
+    "independent_capture_obtained": false,
+    "genuine_c64_flux_obtained": false,
+    "valid_sector_payload_matches": 668,
+    "valid_sector_payload_differences": 0,
+    "source_media_repaired_or_remastered_by_this_work": false,
+    "uncompressed_nib_is_lossless": true,
+    "remaining_requirements": [
+      "Obtain an independently captured original C64 raw-flux dump with provenance/capture logs.",
+      "Verify actual physical-check read locations, key regions and failure behavior.",
+      "Compare protected track geometry, timing, weak-bit behavior and any extra/half-track checks against that raw capture."
+    ]
+  },
+  "canonical_source": {
+    "compressed_capture": "flimbos_quest[system3_1990].nbz",
+    "lossless_uncompressed_capture": "flimbos_quest[system3_1990].nib",
+    "relationship": "Same original40trackcapture, NBZ container losslessly unpacked; not independent captures",
+    "working_emulator_derivative": "flimbos_quest[system3_1990].g64",
+    "derivative_limitations": "Published G64 includes tracks1-35 and approximates badGCR/weak regions; canonical NIB retains no-sync tracks36-40 and observed capture bytes.",
+    "game_payload_equivalence": "All668 checksum-valid sector payloads decoded from the working G64 are byte-identical to canonical NIB payloads."
+  },
+  "protection_verification_status": {
+    "status": "program/data original-source equivalence verified; all physical protection integrity remains uncertified",
+    "all_physical_protection_intact": "unknown: independent raw-flux evidence and actual physical-check mapping not available",
+    "canonical_capture_preserved_without_repair": true,
+    "independent_original_capture_obtained": false,
+    "genuine_c64_flux_obtained": false,
+    "flux_or_physical_all_intact_claim": false,
+    "source_program_and_resource_bytes_bound_to_original_nib": true,
+    "report": "research/original-preservation-audit.md",
+    "reproducible_audit_command": "python tools/audit_nib.py"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "scope": "Original-only CPU bootstrap derivation; stops before TIMEX IRQ timing",
+  "boot_source": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Analysis\\Extracted\\flimbos_quest-trailer-audit\\files\\00--FLIMBO_S_QUEST-.prg",
+  "boot_sha256": "faf06ecb17e0ccc9b621b3806431408a22cdb393c53d85e4ba988b6a33738eac",
+  "secondary_source": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Analysis\\Extracted\\flimbos_quest-trailer-audit\\files\\01-COPYRIGHT_1990.prg",
+  "secondary_sha256": "e007626638d8ebf43aabcd3eb57725510e8440b5fc6b6a6351a38f5067117bbc",
+  "tool_sha256": "a864eb5e496dfb520b694ec9e936427cbb76c9bf0be8f60430b59c673c34c1ad",
+  "stages": [
+    {
+      "pc": 2073,
+      "instructions": 18011,
+      "ram_sha256": "1068da63c30440f7df054962321670c11073e40557ce3279fb791325e3cab12d",
+      "stack_pointer": 246
+    },
+    {
+      "pc": 256,
+      "instructions": 37995,
+      "ram_sha256": "8a57679e7a69ef267146d1a34d7526adc7a0a2bee15001f2cd242c10f69939ab",
+      "stack_pointer": 246
+    },
+    {
+      "pc": 7893,
+      "instructions": 63946,
+      "ram_sha256": "72ce22e220bed3eef172ad30d343465e971e5a7f6054fbf53928d179c000c3cc",
+      "stack_pointer": 246
+    },
+    {
+      "pc": 683,
+      "instructions": 85952,
+      "ram_sha256": "ecb9a061e3e1e6250e9cdb3409eba627bf12030273feab964ae65b3ca20f0c34",
+      "stack_pointer": 255
+    }
+  ],
+  "stack_entry_checks": [
+    {
+      "initial_sp": 246,
+      "entry": 2073,
+      "decoded_secondary_equal": true
+    },
+    {
+      "initial_sp": 248,
+      "entry": 2073,
+      "decoded_secondary_equal": true
+    },
+    {
+      "initial_sp": 250,
+      "entry": 2073,
+      "decoded_secondary_equal": true
+    },
+    {
+      "initial_sp": 252,
+      "entry": 2073,
+      "decoded_secondary_equal": true
+    },
+    {
+      "initial_sp": 254,
+      "entry": 2073,
+      "decoded_secondary_equal": true
+    }
+  ],
+  "native_setup_comparison": {
+    "source": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Analysis\\Protection\\native-before-menu-01\\ram.bin",
+    "sha256": "4cf73c91ef1f202f10fae83ea4b7709d48beabb514565170f43294923318c82f",
+    "start": 683,
+    "end_exclusive": 767,
+    "equal": true
+  },
+  "native_instruction_windows": [
+    [
+      2883,
+      2980
+    ],
+    [
+      1024,
+      1068
+    ],
+    [
+      448,
+      507
+    ]
+  ],
+  "source_files_unchanged": true
+}

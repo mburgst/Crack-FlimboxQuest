@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "completed_utc": "2026-10-26T16:56:28.344579+00:00",
+  "archive": "Dist/FlimbosQuest-Tester-PAL-NTSC-2026-10-26.zip",
+  "bytes": 238293,
+  "sha256": "957790d21613f620afde60f67f467c82d35e378d2840756d7e4e27b682c694ed",
+  "members": 12,
+  "qualified_disks_unchanged": true,
+  "crc_verified": true,
+  "every_member_readback_verified": true,
+  "frozen_inputs_unchanged": true,
+  "disk_sha256": {
+    "FlimbosQuest-Ultimate-PAL.d64": "ee43607699c057e3314f0e8a530106772668153aa84942bb51a3b2f7047cb493",
+    "FlimbosQuest-Ultimate-NTSC.d64": "dc7a8031205f59fae42e369e8c7d37a11d10afbbcba668864a461eda6af7c9bf"
+  }
+}

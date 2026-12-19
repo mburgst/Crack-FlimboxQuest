@@ -1,0 +1,53 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "normalized": [
+      {
+        "from": "File:Flimbos_quest-system3_1990-(weak_bits).g64",
+        "to": "File:Flimbos quest-system3 1990-(weak bits).g64"
+      },
+      {
+        "from": "File:Flimbos_quest-system3_1990-(weak_bits).nbz",
+        "to": "File:Flimbos quest-system3 1990-(weak bits).nbz"
+      }
+    ],
+    "pages": {
+      "7369": {
+        "pageid": 7369,
+        "ns": 6,
+        "title": "File:Flimbos quest-system3 1990-(weak bits).g64",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-06-25T20:24:17Z",
+            "size": 278234,
+            "width": 0,
+            "height": 0,
+            "url": "https://preservation64.de/images/7/7f/Flimbos_quest-system3_1990-%28weak_bits%29.g64",
+            "descriptionurl": "https://preservation64.de/index.php?title=File:Flimbos_quest-system3_1990-(weak_bits).g64",
+            "descriptionshorturl": "https://preservation64.de/index.php?curid=7369",
+            "sha1": "f8ebb8d19478a69c49e80f8511477df2f89f975e"
+          }
+        ]
+      },
+      "7370": {
+        "pageid": 7370,
+        "ns": 6,
+        "title": "File:Flimbos quest-system3 1990-(weak bits).nbz",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "timestamp": "2020-06-25T20:24:18Z",
+            "size": 176484,
+            "width": 0,
+            "height": 0,
+            "url": "https://preservation64.de/images/a/a7/Flimbos_quest-system3_1990-%28weak_bits%29.nbz",
+            "descriptionurl": "https://preservation64.de/index.php?title=File:Flimbos_quest-system3_1990-(weak_bits).nbz",
+            "descriptionshorturl": "https://preservation64.de/index.php?curid=7370",
+            "sha1": "5dfd8f56b67854bac2e1e7e30ff2a7132c4e2a82"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "pass",
+  "scope": "Stable native PAL VICE controlled-progression presentation comparison; animation timing not synchronized; not a physical-hardware or manual-playthrough certification",
+  "bitfire_result": "Analysis\\Native\\bitfire-transitions-stable-01\\qualification.json",
+  "original_result": "Analysis\\Native\\original-transitions-fresh-05\\qualification.json",
+  "captures": [
+    {
+      "capture": "initial-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 0,
+      "difference_bounds": null,
+      "bitfire_sha256": "ac71274cda55f9cc3b9c7b813a87c02ebbbcb54f7e5e32d03c7db3340e5c47d4",
+      "original_sha256": "ac71274cda55f9cc3b9c7b813a87c02ebbbcb54f7e5e32d03c7db3340e5c47d4"
+    },
+    {
+      "capture": "level-01-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 256,
+      "difference_bounds": [
+        294,
+        203,
+        365,
+        230
+      ],
+      "bitfire_sha256": "1b995c53b57b7b20ccff8761bc8c4fd79420a29e531bd11df0dbaf161ed6599f",
+      "original_sha256": "15467ec9aba3a90246e85252692f82ba85576048b4574e70cee15df3b5504d47"
+    },
+    {
+      "capture": "level-02-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 168,
+      "difference_bounds": [
+        296,
+        207,
+        312,
+        222
+      ],
+      "bitfire_sha256": "4b9558b7a7301124d59d814a263a68f90b61c2c19dc9335c7cac0654c98c2224",
+      "original_sha256": "e6963c85f5dbcfdb3328587ed7a2390bcf984baebc91be89987766bbc5d83af6"
+    },
+    {
+      "capture": "level-03-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 0,
+      "difference_bounds": null,
+      "bitfire_sha256": "cb0b8401075750a3255350e072b5b4d017e391634388002971b6200f617f92fb",
+      "original_sha256": "cb0b8401075750a3255350e072b5b4d017e391634388002971b6200f617f92fb"
+    },
+    {
+      "capture": "level-04-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 250,
+      "difference_bounds": [
+        292,
+        202,
+        365,
+        230
+      ],
+      "bitfire_sha256": "7ffe7fce10e4ba7b7c616c0c0170e8b80fcd07b8eb9e18ddc1691a8bd50bdfc0",
+      "original_sha256": "9bc845034b4599f7e3225b389045965f26fde611f9d3b222287bf77055808e85"
+    },
+    {
+      "capture": "level-05-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 4,
+      "difference_bounds": [
+        363,
+        226,
+        365,
+        230
+      ],
+      "bitfire_sha256": "f704d309646ed5873891e113266a16b6a0ea96b18b3ccedb01046bfbf0afad6e",
+      "original_sha256": "50434b4f4df1bc7fc299fb036f2d6012d065726ce8b9181e487492a3d5fe11ef"
+    },
+    {
+      "capture": "level-06-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 174,
+      "difference_bounds": [
+        292,
+        204,
+        365,
+        230
+      ],
+      "bitfire_sha256": "6662cf59f4e3b3dd1ed52cde0b27f3e9fe4ff3690e843147e47a420eca6e34ea",
+      "original_sha256": "659709b78bd1cd88545f996cb5be0171dc1880087b77a9f8a3b5ced5dd837bf8"
+    },
+    {
+      "capture": "wrapped-level-00-gameplay",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 0,
+      "difference_bounds": null,
+      "bitfire_sha256": "eb24aab53046168bf702f731176b70911ed6e1a1c86be249a13c5a9d3de04316",
+      "original_sha256": "eb24aab53046168bf702f731176b70911ed6e1a1c86be249a13c5a9d3de04316"
+    },
+    {
+      "capture": "ending-fire-prompt",
+      "dimensions": [
+        504,
+        312
+      ],
+      "different_pixels": 0,
+      "difference_bounds": null,
+      "bitfire_sha256": "8c796048eec5ae7cd7f5f42e5c5b0a9a88bd2d42a030fba295518d988b43bda1",
+      "original_sha256": "8c796048eec5ae7cd7f5f42e5c5b0a9a88bd2d42a030fba295518d988b43bda1"
+    }
+  ],
+  "media_immutability": [
+    {
+      "source": "Dist\\FlimbosQuest-Bitfire-Dali.d64",
+      "working_copy": "Analysis\\Native\\bitfire-transitions-stable-01\\working-copy.d64",
+      "sha256": "fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63",
+      "unchanged": true
+    },
+    {
+      "source": "Original\\flimbos_quest[system3_1990].g64",
+      "working_copy": "Analysis\\Native\\original-transitions-fresh-05\\working-copy.g64",
+      "sha256": "dd2df9fb359d6d2a3aab1ef4de23a7c3f6b855389d76ba0329f572a4f8f38700",
+      "unchanged": true
+    }
+  ]
+}

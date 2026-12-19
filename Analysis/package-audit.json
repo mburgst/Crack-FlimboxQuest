@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "archive": "Dist\\FlimbosQuest-Original-Bitfire-Dali-2026-10-25.zip",
+  "bytes": 16953224,
+  "sha256": "70b21933020b4f6666d63ff699eb60d09849e8fe383942fcfa3efcda536939da",
+  "members": 998,
+  "every_member_hash_verified": true,
+  "crc_verified": true,
+  "manifest_sha256": "4d7301830a752abee2bfef37b826b10633cb12bc66199232eae2817aec378687",
+  "qualification": "qualified_with_limits"
+}

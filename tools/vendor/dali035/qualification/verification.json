@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "scope": "synthetic utility compatibility only",
+  "source_sha256": "35f1951faea2f5a1c86daeb89930273a69514199d02e84f411647a3aa865562c",
+  "packer_sha256": "7845c0809abd05193f1dffab6e7ba665a39355a2946846571f955e20ac1bac4a",
+  "depacker_origin": "c000",
+  "depacker_bytes": 273,
+  "zp": "f0-f5",
+  "source_load": "8000",
+  "destination": "2000",
+  "configuration": "pinned upstream defaults INPLACE=1; explicitly terminated buffered files",
+  "cases": [
+    {
+      "name": "small-repeat",
+      "original_bytes": 64,
+      "packed_file_bytes": 9,
+      "steps": 431,
+      "lax_instructions": 1,
+      "original_sha256": "4a7fd67eb680afee896516739d88afc3652b99a8b62009de27b482a47cd009cf",
+      "packed_sha256": "fb201543d9dc4151e1739d9ad700ee6451b7dd677da65b9498dc0924f6a516d1",
+      "byte_exact": true
+    },
+    {
+      "name": "all-byte-values",
+      "original_bytes": 512,
+      "packed_file_bytes": 268,
+      "steps": 3371,
+      "lax_instructions": 1,
+      "original_sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+      "packed_sha256": "d15505cb1e90f3112834293b3c9587a6786170b0502309267dc071a2049526fc",
+      "byte_exact": true
+    },
+    {
+      "name": "one-byte-repeat",
+      "original_bytes": 8192,
+      "packed_file_bytes": 11,
+      "steps": 33676,
+      "lax_instructions": 32,
+      "original_sha256": "2ef1444bc950050c92f373cd2f5442022af98aa900aefd82c749cff93d4c0037",
+      "packed_sha256": "b7511e815126868a9ab29326f86f8743ad1008af6fda3e23a4b4a356af232f86",
+      "byte_exact": true
+    },
+    {
+      "name": "repeat-pages",
+      "original_bytes": 8192,
+      "packed_file_bytes": 269,
+      "steps": 34785,
+      "lax_instructions": 31,
+      "original_sha256": "dc404a613fedaeb54034514bc6505f56b933caa5250299ba7d094377a51caa46",
+      "packed_sha256": "94106335fe8d38177a9021a1df522c79f7d103f6f862e6d194dd12fe373c6359",
+      "byte_exact": true
+    },
+    {
+      "name": "seeded-random-repeat",
+      "original_bytes": 8192,
+      "packed_file_bytes": 4111,
+      "steps": 50033,
+      "lax_instructions": 16,
+      "original_sha256": "214efaf2bb2a8c800d850a759958fd39ab62df8f503609aa05e19c1617b2bda4",
+      "packed_sha256": "cfd1141aa0e060e892a956fa69c0f01072e9994c90f1c0150469cda59ff058dc",
+      "byte_exact": true
+    },
+    {
+      "name": "mixed",
+      "original_bytes": 6946,
+      "packed_file_bytes": 2346,
+      "steps": 38300,
+      "lax_instructions": 20,
+      "original_sha256": "394694c7497808e2721fb2f82c8acaa7df6aff824fefabe866a86b33da0752f1",
+      "packed_sha256": "90d33a7775a0a1f7c1a2ac264254d82f5b30e3b567595937a57b6d866fdd3b22",
+      "byte_exact": true
+    }
+  ],
+  "expected_packer_rejections": [
+    {
+      "name": "one-byte",
+      "original_bytes": 1,
+      "expected_rejection": "Packed file larger than original",
+      "integration_action": "store/load raw or pad payload before packing"
+    },
+    {
+      "name": "incompressible",
+      "original_bytes": 1024,
+      "expected_rejection": "Packed file larger than original",
+      "integration_action": "store/load raw or pad payload before packing"
+    }
+  ]
+}

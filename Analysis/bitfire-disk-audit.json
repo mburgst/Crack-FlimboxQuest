@@ -1,0 +1,616 @@
+{
+  "status": "pass",
+  "scope": "Read-only disk structure and exact packed-byte verification; native execution is separate",
+  "disk": "Dist\\FlimbosQuest-Bitfire-Dali.d64",
+  "disk_bytes": 174848,
+  "disk_sha256": "fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63",
+  "writer_source": "tools/vendor/bitfire/source/d64write/d64write.c",
+  "writer_source_sha256": "78f3200efc32fdc4f92670bf7ac84a0dc016b4310b46396c0ab16fc720c8b5c1",
+  "build_manifest_sha256": "6ae54aac227481bc699ccaf2f72b201971f4babf28af2babccbd4d219f87f844",
+  "standard_35_track": true,
+  "bam_track_checks": [
+    {
+      "track": 1,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 2,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 3,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 4,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 5,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 6,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 7,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 8,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 9,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 10,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 11,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 12,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 13,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 14,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 15,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 16,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 17,
+      "sectors": 21,
+      "allocated": 21,
+      "free": 0
+    },
+    {
+      "track": 18,
+      "sectors": 19,
+      "allocated": 14,
+      "free": 5
+    },
+    {
+      "track": 19,
+      "sectors": 19,
+      "allocated": 19,
+      "free": 0
+    },
+    {
+      "track": 20,
+      "sectors": 19,
+      "allocated": 19,
+      "free": 0
+    },
+    {
+      "track": 21,
+      "sectors": 19,
+      "allocated": 19,
+      "free": 0
+    },
+    {
+      "track": 22,
+      "sectors": 19,
+      "allocated": 18,
+      "free": 1
+    },
+    {
+      "track": 23,
+      "sectors": 19,
+      "allocated": 0,
+      "free": 19
+    },
+    {
+      "track": 24,
+      "sectors": 19,
+      "allocated": 0,
+      "free": 19
+    },
+    {
+      "track": 25,
+      "sectors": 18,
+      "allocated": 0,
+      "free": 18
+    },
+    {
+      "track": 26,
+      "sectors": 18,
+      "allocated": 0,
+      "free": 18
+    },
+    {
+      "track": 27,
+      "sectors": 18,
+      "allocated": 0,
+      "free": 18
+    },
+    {
+      "track": 28,
+      "sectors": 18,
+      "allocated": 0,
+      "free": 18
+    },
+    {
+      "track": 29,
+      "sectors": 18,
+      "allocated": 0,
+      "free": 18
+    },
+    {
+      "track": 30,
+      "sectors": 18,
+      "allocated": 0,
+      "free": 18
+    },
+    {
+      "track": 31,
+      "sectors": 17,
+      "allocated": 0,
+      "free": 17
+    },
+    {
+      "track": 32,
+      "sectors": 17,
+      "allocated": 0,
+      "free": 17
+    },
+    {
+      "track": 33,
+      "sectors": 17,
+      "allocated": 0,
+      "free": 17
+    },
+    {
+      "track": 34,
+      "sectors": 17,
+      "allocated": 0,
+      "free": 17
+    },
+    {
+      "track": 35,
+      "sectors": 17,
+      "allocated": 0,
+      "free": 17
+    }
+  ],
+  "allocated_sectors": 446,
+  "free_sectors_total": 237,
+  "dos_directory_sectors": [
+    [
+      18,
+      1
+    ]
+  ],
+  "dos_files": [
+    {
+      "name": "BOOT-PACKED.PRG",
+      "petscii_name_hex": "424f4f542d5041434b45442e505247",
+      "type": 130,
+      "bytes": 2686,
+      "sha256": "29d83b79baee4c3d189c7db909572b317aa8e2c57105100fdbb4151b38f4ed1b",
+      "byte_exact_host_boot": true,
+      "sectors": [
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          18,
+          7
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          18,
+          12
+        ]
+      ]
+    }
+  ],
+  "bitfire_metadata": {
+    "track": 18,
+    "sector": 18,
+    "first_track": 1,
+    "initial_ordinal": 0,
+    "initial_byte_offset": 0,
+    "side_encoded_byte": 240,
+    "side_number": 1
+  },
+  "bitfire_files": [
+    {
+      "index": 0,
+      "file": "00-7a80-c7ff.lz",
+      "load_address": 43638,
+      "length": 7562,
+      "stream_offset": 0,
+      "first_sector": [
+        1,
+        0
+      ],
+      "first_byte_offset": 0,
+      "last_sector": [
+        2,
+        9
+      ],
+      "touched_sector_count": 30,
+      "sha256": "96d6531cc7b40b5adedf33365aa1203fe559c5cf6d94f1d67e1b5618ac5e6f71",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 1,
+      "file": "01-7a80-c7ff.lz",
+      "load_address": 43940,
+      "length": 7260,
+      "stream_offset": 7562,
+      "first_sector": [
+        2,
+        9
+      ],
+      "first_byte_offset": 138,
+      "last_sector": [
+        3,
+        18
+      ],
+      "touched_sector_count": 29,
+      "sha256": "ed063bc1964d1abf45b4d338cb93c00d7185f09db6a4074062b67d6459f9f175",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 2,
+      "file": "02-7a80-c7ff.lz",
+      "load_address": 42522,
+      "length": 8678,
+      "stream_offset": 14822,
+      "first_sector": [
+        3,
+        18
+      ],
+      "first_byte_offset": 230,
+      "last_sector": [
+        5,
+        5
+      ],
+      "touched_sector_count": 35,
+      "sha256": "ad3f78a42b43223ce0f48bbf85c411070f471b6d8ac94e3e303e5154cfd45b81",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 3,
+      "file": "03-7a80-c7ff.lz",
+      "load_address": 43948,
+      "length": 7252,
+      "stream_offset": 23500,
+      "first_sector": [
+        5,
+        5
+      ],
+      "first_byte_offset": 204,
+      "last_sector": [
+        6,
+        18
+      ],
+      "touched_sector_count": 30,
+      "sha256": "678eba0d22e969760dba950b2d2dc717e61359d4634a2f48ea588a6ae69fb967",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 4,
+      "file": "04-7a80-c7ff.lz",
+      "load_address": 43876,
+      "length": 7324,
+      "stream_offset": 30752,
+      "first_sector": [
+        6,
+        18
+      ],
+      "first_byte_offset": 32,
+      "last_sector": [
+        8,
+        4
+      ],
+      "touched_sector_count": 29,
+      "sha256": "69b3d4f95a00d436477727f328ed42987e56f91771cc652c689728122ffe4388",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 5,
+      "file": "05-7a80-c7ff.lz",
+      "load_address": 44569,
+      "length": 6631,
+      "stream_offset": 38076,
+      "first_sector": [
+        8,
+        4
+      ],
+      "first_byte_offset": 188,
+      "last_sector": [
+        9,
+        1
+      ],
+      "touched_sector_count": 27,
+      "sha256": "04b9046ebe728ef82026bdc024902a36c9791bec0465be782b4303b829d89f67",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 6,
+      "file": "06-7a80-c7ff.lz",
+      "load_address": 43559,
+      "length": 7641,
+      "stream_offset": 44707,
+      "first_sector": [
+        9,
+        1
+      ],
+      "first_byte_offset": 163,
+      "last_sector": [
+        10,
+        18
+      ],
+      "touched_sector_count": 31,
+      "sha256": "bf2e78d0c2e34cd3f2f1b58d12076aa0078ed8c8f7b52f83224912ae09129ddf",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 7,
+      "file": "07-7a80-c7ff.lz",
+      "load_address": 42902,
+      "length": 8298,
+      "stream_offset": 52348,
+      "first_sector": [
+        10,
+        18
+      ],
+      "first_byte_offset": 124,
+      "last_sector": [
+        12,
+        20
+      ],
+      "touched_sector_count": 33,
+      "sha256": "433893006a6b4e7824069ecb1bd2d5fbdf436dad2ed7c5ed3aca4933516e28d9",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 8,
+      "file": "10-ac00-aff8.lz",
+      "load_address": 44265,
+      "length": 784,
+      "stream_offset": 60646,
+      "first_sector": [
+        12,
+        20
+      ],
+      "first_byte_offset": 230,
+      "last_sector": [
+        12,
+        9
+      ],
+      "touched_sector_count": 4,
+      "sha256": "76b3836112e5ead87a8afb0d0583a9903f104c330e910d1c217665fb04335d25",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 9,
+      "file": "10-b000-c7ff.lz",
+      "load_address": 47272,
+      "length": 3928,
+      "stream_offset": 61430,
+      "first_sector": [
+        12,
+        9
+      ],
+      "first_byte_offset": 246,
+      "last_sector": [
+        13,
+        12
+      ],
+      "touched_sector_count": 17,
+      "sha256": "8a9f86b3ad2251f07a43ea8eb80e2c9b00144a24f8b5be498d8df0f35547f13c",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 10,
+      "file": "10-ce00-cfef.lz",
+      "load_address": 52947,
+      "length": 285,
+      "stream_offset": 65358,
+      "first_sector": [
+        13,
+        12
+      ],
+      "first_byte_offset": 78,
+      "last_sector": [
+        13,
+        16
+      ],
+      "touched_sector_count": 2,
+      "sha256": "1e587d1a606b39422b4a0e18c61b41a5fdd602dd5f52b9ba4e6a18f1afd7fba7",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 11,
+      "file": "10-e000-ff3f.lz",
+      "load_address": 60129,
+      "length": 5215,
+      "stream_offset": 65643,
+      "first_sector": [
+        13,
+        16
+      ],
+      "first_byte_offset": 107,
+      "last_sector": [
+        14,
+        12
+      ],
+      "touched_sector_count": 21,
+      "sha256": "e8916969bedf3f6785185487e08663d01ab60954f312b32b39ec5be70cfcd1fb",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 12,
+      "file": "11-6000-6bff.lz",
+      "load_address": 26985,
+      "length": 663,
+      "stream_offset": 70858,
+      "first_sector": [
+        14,
+        12
+      ],
+      "first_byte_offset": 202,
+      "last_sector": [
+        14,
+        1
+      ],
+      "touched_sector_count": 4,
+      "sha256": "90d81cbc59d2a1c164b39b2775d6efe3eadb19fa84247aefc6991dd192915f7b",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 13,
+      "file": "12-0800-cfff.lz",
+      "load_address": 38918,
+      "length": 14330,
+      "stream_offset": 71521,
+      "first_sector": [
+        14,
+        1
+      ],
+      "first_byte_offset": 97,
+      "last_sector": [
+        16,
+        19
+      ],
+      "touched_sector_count": 57,
+      "sha256": "5c795ce41b229b58f54a1cdbe7b5b67a9d3d9e15d4239edcac9ceecf8b6e6b11",
+      "byte_exact_host_file": true
+    },
+    {
+      "index": 14,
+      "file": "13-0803-9a7f.lz",
+      "load_address": 14950,
+      "length": 24602,
+      "stream_offset": 85851,
+      "first_sector": [
+        16,
+        19
+      ],
+      "first_byte_offset": 91,
+      "last_sector": [
+        22,
+        14
+      ],
+      "touched_sector_count": 97,
+      "sha256": "6c7e4600fdc2517c485c330466629f258df009c2a3ca7645bd49d176f2895f50",
+      "byte_exact_host_file": true
+    }
+  ],
+  "bitfire_data_sectors": 432,
+  "all_bitfire_files_byte_exact": true,
+  "no_dos_bitfire_sector_overlap": true,
+  "no_bam_count_errors": true,
+  "no_unaccounted_allocations": true,
+  "original_inputs": [
+    {
+      "file": "c64pp_flimbos_quest_original_g64.zip",
+      "size": 149142,
+      "sha256": "c5dc61bbf4d362efe94a9401954d363110b47aab17eee30cb0ab7b6feb5953c6",
+      "unchanged": true
+    },
+    {
+      "file": "flimbos_quest[system3_1990].g64",
+      "size": 278234,
+      "sha256": "dd2df9fb359d6d2a3aab1ef4de23a7c3f6b855389d76ba0329f572a4f8f38700",
+      "unchanged": true
+    },
+    {
+      "file": "flimbos_quest[system3_1990].nbz",
+      "size": 176484,
+      "sha256": "d1c0d48978d86f10d5af774663ca43348b1c6972f0297d49b008f181eb6f9a41",
+      "unchanged": true
+    },
+    {
+      "file": "flimbos_quest[system3_1990].nib",
+      "size": 327936,
+      "sha256": "54d6ddf06e0525699a5afa3be62adfded1a4e248744d95b8f5283c16122db41e",
+      "unchanged": true
+    }
+  ],
+  "original_inputs_unchanged": true,
+  "disk_unchanged_by_audit": true
+}

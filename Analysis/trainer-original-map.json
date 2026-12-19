@@ -1,0 +1,98 @@
+{
+  "status": "original-derived; emitted6510 and final native trainer qualification pass",
+  "original_resource_sha256": "5b32f0d44394d172162577f7fd13c30beaa629957073e22df5d59f80675b0c31",
+  "hook": {
+    "address": 5572,
+    "original_prefix": "a531d0034c5c16",
+    "target_label": "trainer_hook"
+  },
+  "low_start": 448,
+  "low_end_exclusive": 679,
+  "original_scratch_hole": 592,
+  "helper_start": 30841,
+  "helper_end_exclusive": 30965,
+  "options_label": "trainer_options_runtime",
+  "option_count": 7,
+  "patches": [
+    {
+      "address": 5589,
+      "off": 206,
+      "on": 44,
+      "option": 0
+    },
+    {
+      "address": 7269,
+      "off": 32,
+      "on": 44,
+      "option": 1
+    },
+    {
+      "address": 8836,
+      "off": 43,
+      "on": 0,
+      "option": 2
+    },
+    {
+      "address": 8863,
+      "off": 141,
+      "on": 44,
+      "option": 2
+    },
+    {
+      "address": 8868,
+      "off": 141,
+      "on": 44,
+      "option": 2
+    },
+    {
+      "address": 8871,
+      "off": 140,
+      "on": 44,
+      "option": 2
+    },
+    {
+      "address": 17102,
+      "off": 41,
+      "on": 169,
+      "option": 3
+    },
+    {
+      "address": 6370,
+      "off": 41,
+      "on": 169,
+      "option": 4
+    },
+    {
+      "address": 9497,
+      "off": 141,
+      "on": 44,
+      "option": 5
+    },
+    {
+      "address": 9506,
+      "off": 15,
+      "on": 1,
+      "option": 5
+    }
+  ],
+  "starting_world_patches": [
+    {
+      "address": 31108,
+      "off": 0,
+      "enabled": "selected world0..6"
+    },
+    {
+      "address": 31106,
+      "off": 22,
+      "enabled": "0 for nonzero starting world;16hex for world0"
+    }
+  ],
+  "native_lowram_watch": "Analysis/Native/trainer-lowram-proof-01/proof.json",
+  "emitted_cpu_proof": "Analysis/trainer-engine-cpu-proof.json",
+  "source_engine_sha256": "e6c96503e1e441b9d21fe4d290722f01432a8e661bc4d5b8ba06860ccf7beea2",
+  "runtime_options_address": 548,
+  "native_qualification": "Analysis/Native/ultimate-trainers-03/qualification.json",
+  "native_qualification_sha256": "14157b1701b4ca495c4dc6f04fbcce4cdffda4a8cb9ddb7671a50e42d0c66049",
+  "qualified_delivery_sha256": "25e95bb663294d56dbc0b7c1ad273e11211c73ec4890b9c7ba00b2cfaff9aeab",
+  "input_fixture_limit": "Device37disabled duringKEYBOARDmatrix, enabledonlyduringlowerfivepinfirephases"
+}

@@ -1,0 +1,20 @@
+--- a/loader/src/drives/drivecode1541.s
++++ b/loader/src/drives/drivecode1541.s
+@@ -52,7 +52,7 @@
+ 
+ LINKTRACK41            = .lobyte(decode2 + 1)
+ LINKSECTOR41           = .lobyte(decode6 + 1); LINKSECTOR41 = TEMP = BLOCKSIZE
+-TEMP                   = LINKSECTOR41
++TEMP                   = .lobyte(checksum + 1)
+ BLOCKSIZE              = TEMP
+ GENSPECLIMIT           = .lobyte(decode1 + 1)
+ CURRSTEPSPEEDLOW       = .lobyte(decode4 + 1)
+@@ -417,7 +417,7 @@
+            ;clc
+             jsr exectrseek
+             cpx #($80 | SINGLESTEPSPEED) - 1
+-            beq nostepwait; stepping to adjacent track: branch when second half-track step has been issued
++            beq initlinktb; stepping to adjacent track: branch when second half-track step has been issued
+ 
+             stx TIMER; reset track-step timer
+             txa

@@ -1,0 +1,3 @@
+70b21933020b4f6666d63ff699eb60d09849e8fe383942fcfa3efcda536939da  FlimbosQuest-Original-Bitfire-Dali-2026-10-25.zip
+fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63  FlimbosQuest-Bitfire-Dali.d64
+7c53deb5595a01a7b23b18e3757c2963c237d0ab359f46281736bf492325fbee  FlimbosQuest-Extracted-Dali.d64

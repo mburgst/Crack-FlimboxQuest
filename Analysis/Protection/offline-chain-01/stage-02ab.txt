@@ -1,0 +1,36 @@
+02ab  a200    LDX #$00
+02ad  bdd50d  LDA $0dd5,X
+02b0  9500    STA $00,X
+02b2  e8      INX
+02b3  d0f8    BNE $02ad
+02b5  a9ca    LDA #$ca
+02b7  8dfeff  STA $fffe
+02ba  a902    LDA #$02
+02bc  8dffff  STA $ffff
+02bf  a981    LDA #$81
+02c1  8d1ad0  STA $d01a
+02c4  ce19d0  DEC $d019
+02c7  58      CLI
+02c8  d0fe    BNE $02c8
+02ca  ce19d0  DEC $d019
+02cd  58      CLI
+02ce  a9a3    LDA #$a3
+02d0  8d04dc  STA $dc04
+02d3  a200    LDX #$00
+02d5  8e05dc  STX $dc05
+02d8  a969    LDA #$69
+02da  8d04dd  STA $dd04
+02dd  a926    LDA #$26
+02df  8d05dd  STA $dd05
+02e2  a942    LDA #$42
+02e4  8d06dd  STA $dd06
+02e7  a90c    LDA #$0c
+02e9  8d07dd  STA $dd07
+02ec  a901    LDA #$01
+02ee  8d42d3  STA $d342
+02f1  a95b    LDA #$5b
+02f3  8d80d1  STA $d180
+02f6  a93d    LDA #$3d
+02f8  8dfeff  STA $fffe
+02fb  8effff  STX $ffff
+02fe  d0fe    BNE $02fe

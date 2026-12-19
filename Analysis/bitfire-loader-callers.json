@@ -1,0 +1,21 @@
+{
+  "resource": "C:\\C64\\Source\\Crack_Flimbos_Quest\\Analysis\\Resources\\13-0803-9a7f.prg",
+  "resource_file_sha256": "5b32f0d44394d172162577f7fd13c30beaa629957073e22df5d59f80675b0c31",
+  "method": "Exhaustive literal absolute JSR/JMP opcode pattern scan of original decompressed resource13, excluding instructions originating inside replacement range. Context disassembled with py65.",
+  "replacement_range": "7660-78ff",
+  "external_direct_calls": [
+    {
+      "source": "7635",
+      "opcode": "JSR",
+      "target": "7660"
+    }
+  ],
+  "verified_context": {
+    "762f": "LDX $02a7",
+    "7632": "INC $02a7",
+    "7635": "JSR $7660",
+    "7638": "LDY #$00; begins original C000/E000 bank swap"
+  },
+  "other_abs_operands": "Raw potential STY $7878 patterns at 7463/74a7 are inside repeated data tables, not continuous valid code. Other raw matches occur in graphics/data.",
+  "limits": "Does not prove absence of computed/indirect calls or runtime self-modification; native level-transition qualification remains required."
+}

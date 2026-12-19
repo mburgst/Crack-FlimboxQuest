@@ -1,0 +1,27 @@
+0819  78      SEI
+081a  a930    LDA #$30
+081c  8501    STA $01
+081e  a277    LDX #$77
+0820  bd5308  LDA $0853,X
+0823  5d0308  EOR $0803,X
+0826  9d0001  STA $0100,X
+0829  ca      DEX
+082a  10f4    BPL $0820
+082c  a20d    LDX #$0d
+082e  f018    BEQ $0848
+0830  a093    LDY #$93
+0832  b9ca14  LDA $14ca,Y
+0835  49aa    EOR #$aa
+0837  99bb1e  STA $1ebb,Y
+083a  88      DEY
+083b  c0ff    CPY #$ff
+083d  d0f3    BNE $0832
+083f  ce3408  DEC $0834
+0842  ce3908  DEC $0839
+0845  ca      DEX
+0846  d0ea    BNE $0832
+0848  a2bb    LDX #$bb
+084a  a012    LDY #$12
+084c  862d    STX $2d
+084e  842e    STY $2e
+0850  4c0001  JMP $0100

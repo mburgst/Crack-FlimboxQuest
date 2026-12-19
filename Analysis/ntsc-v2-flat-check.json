@@ -1,0 +1,307 @@
+{
+  "status": "pass",
+  "scope": "Execute emitted regional helpers and original retuned SID players in flat6502.\n\nThis complements native qualification; it does not emulate VIC, CIA or SID sound.\n",
+  "helper_cases": [
+    {
+      "pause": 0,
+      "music_muted": false,
+      "logical_ticks": 10,
+      "physical_fields": 12,
+      "music_calls": 10,
+      "sfx_calls": 10,
+      "ticks": [
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        },
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        }
+      ]
+    },
+    {
+      "pause": 0,
+      "music_muted": true,
+      "logical_ticks": 10,
+      "physical_fields": 12,
+      "music_calls": 0,
+      "sfx_calls": 10,
+      "ticks": [
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        },
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        }
+      ]
+    },
+    {
+      "pause": 1,
+      "music_muted": false,
+      "logical_ticks": 10,
+      "physical_fields": 12,
+      "music_calls": 10,
+      "sfx_calls": 10,
+      "ticks": [
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        },
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        }
+      ]
+    },
+    {
+      "pause": 1,
+      "music_muted": true,
+      "logical_ticks": 10,
+      "physical_fields": 12,
+      "music_calls": 0,
+      "sfx_calls": 10,
+      "ticks": [
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        },
+        {
+          "phase": 4,
+          "held": false
+        },
+        {
+          "phase": 3,
+          "held": false
+        },
+        {
+          "phase": 2,
+          "held": false
+        },
+        {
+          "phase": 1,
+          "held": false
+        },
+        {
+          "phase": 0,
+          "held": false
+        },
+        {
+          "phase": 5,
+          "held": true
+        }
+      ]
+    }
+  ],
+  "retuned_original_players": [
+    {
+      "player": "main",
+      "tune": 0,
+      "calls": 600,
+      "max_instructions_per_call": 567,
+      "final_sid_registers": "de12000b410a992e0e600c40aa8abd1fa0fe1008b80079f11f"
+    },
+    {
+      "player": "main",
+      "tune": 1,
+      "calls": 600,
+      "max_instructions_per_call": 510,
+      "final_sid_registers": "4c06000c410a990000900c4100008c38e00d4107890051f11f"
+    },
+    {
+      "player": "main",
+      "tune": 2,
+      "calls": 600,
+      "max_instructions_per_call": 355,
+      "final_sid_registers": "980cc807410649bd1f900f1106b8000000000000000000000f"
+    },
+    {
+      "player": "main",
+      "tune": 3,
+      "calls": 600,
+      "max_instructions_per_call": 353,
+      "final_sid_registers": "ef07c807410649461c4006100879000000000000000000000f"
+    },
+    {
+      "player": "main",
+      "tune": 4,
+      "calls": 600,
+      "max_instructions_per_call": 566,
+      "final_sid_registers": "a502c008000a99de0fe807000649f51a400100078900c9f11f"
+    },
+    {
+      "player": "main",
+      "tune": 5,
+      "calls": 600,
+      "max_instructions_per_call": 543,
+      "final_sid_registers": "7a3f00080000794c06200e000a99ee12780800006a00c9f21f"
+    },
+    {
+      "player": "main",
+      "tune": 6,
+      "calls": 600,
+      "max_instructions_per_call": 534,
+      "final_sid_registers": "76a90008000067ef07c8074106496f23200c400a690040f41f"
+    },
+    {
+      "player": "title",
+      "tune": 0,
+      "calls": 600,
+      "max_instructions_per_call": 660,
+      "final_sid_registers": "bc20b00b4001143322f00a40001b8632f00941013400fff11f"
+    },
+    {
+      "player": "story",
+      "tune": 0,
+      "calls": 600,
+      "max_instructions_per_call": 522,
+      "final_sid_registers": "8307b0084001763113380e400086e0e000000000000013f11f"
+    }
+  ],
+  "helper_sha256": {
+    "ntsc-high": "7e7f0483c162549ec34aa115cc68ad49c537f9132fd8a408815db033ab3e8c94",
+    "ntsc-low": "f1ccc43a35d94fcc1ea1033550ce33f5c8a5d69cb4ca2c4e65f4288b5caf03f2"
+  }
+}

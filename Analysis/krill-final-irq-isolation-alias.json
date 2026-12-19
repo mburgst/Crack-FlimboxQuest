@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "scope": "Exercise emitted fallback bridges with distinct KERNAL and music state.",
+  "cases": [
+    {
+      "bank": "0x35",
+      "interrupt": 1,
+      "registers_flags_stack_restored": true,
+      "kernal_work_unchanged": true,
+      "music_state_advanced": true,
+      "next_vector_preserved": true
+    },
+    {
+      "bank": "0x35",
+      "interrupt": 2,
+      "registers_flags_stack_restored": true,
+      "kernal_work_unchanged": true,
+      "music_state_advanced": true,
+      "next_vector_preserved": true
+    },
+    {
+      "bank": "0x37",
+      "interrupt": 1,
+      "registers_flags_stack_restored": true,
+      "kernal_work_unchanged": true,
+      "music_state_advanced": true,
+      "next_vector_preserved": true
+    },
+    {
+      "bank": "0x37",
+      "interrupt": 2,
+      "registers_flags_stack_restored": true,
+      "kernal_work_unchanged": true,
+      "music_state_advanced": true,
+      "next_vector_preserved": true
+    }
+  ],
+  "inputs": {
+    "fallback-irq.prg": "7b6b2d65d5276af7d9c014ba34e9e74ddec4a3f5bd23412820738bc4d24f8f7f",
+    "fallback-ram-irq.prg": "bca8b9836274f245e436699692073d00c3e3e0ccc0ce2b46e051efdf06daea89"
+  }
+}

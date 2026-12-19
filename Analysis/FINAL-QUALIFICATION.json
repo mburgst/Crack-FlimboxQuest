@@ -1,0 +1,82 @@
+{
+  "status": "qualified_with_limits",
+  "completed_utc": "2026-10-25T20:51:14.280256+00:00",
+  "scope": "Original-derived playable Bitfire/Dali conversion and standard DOS extraction archive",
+  "artifact_sha256": {
+    "Dist/FlimbosQuest-Bitfire-Dali.d64": "fd2bc736bb502a04de391b35659bd24f59d2d6b3aaed6f6943c422d464bb2f63",
+    "Dist/FlimbosQuest-Extracted-Dali.d64": "7c53deb5595a01a7b23b18e3757c2963c237d0ab359f46281736bf492325fbee"
+  },
+  "original_only_game_inputs": true,
+  "original_inputs_unchanged": true,
+  "canonical_nib_g64_valid_sector_payload_matches": 668,
+  "physical_preservation_gate": "open: independent original raw-flux and physical-check mapping unavailable",
+  "native_transition_resources_exact": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "native_title_music_calls": 262,
+  "active_drive_cases": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "standard_dos_named_files": 17,
+  "both_disks_byte_reproducible": true,
+  "evidence_reports": {
+    "research/nib-audit.json": "f9b7144b609abf18b1628aaaf99916f58c1b0120720b0012fdfad8cd6457364c",
+    "Analysis/bitfire-disk-audit.json": "58fcf6447dbe58221631fa347e6048c620aea1d975af77d5a6c8c8cb77fddba9",
+    "Build/Extracted/manifest.json": "5e244759b7ca8524e7b956db3a2969129722d3e0c03842593bd682f9811f653c",
+    "Analysis/Native/bitfire-game-qualified-05/qualification.json": "4de8a88fe8b77bbcc8d07e945d41e39bde44bf9bc1658f862d4fbefee81878a8",
+    "Analysis/Native/bitfire-transitions-stable-01/qualification.json": "69e29e806044ed421e3eb7ef2e8e6069f5d60db21fb755481ecc4306f5b879a4",
+    "Analysis/Native/original-transitions-fresh-05/qualification.json": "67d88e6625c1ed718425eb96be4901bf5e114f9c178602da3b7d11b5328c186d",
+    "Analysis/Native/compat-summary.json": "ee14e796b7ac7a3f3ad7a2bb646e42888943863eac5ad3c8ea53c2de0608ee2b",
+    "Analysis/Native/compat-story-active8-passive9-03/qualification.json": "1c9e8ae9c9be8f6ea33aec82366a013b1fe3c7c5fec79bd5d36e3f4bdbbd04cb",
+    "Analysis/Native/compat-story-active9-passive8-03/qualification.json": "a2fb2a7baccf9afd14cb1466c1dc3f2de841555b4fc651a7691e8eeb21a38eb7",
+    "Analysis/Native/compat-story-active10-passive8-9-11-03/qualification.json": "8c66b6c36a88eca6ce691181d2baf66cd853c45b478e700adc91f0664a8989ea",
+    "Analysis/Native/compat-story-active11-passive8-9-10-03/qualification.json": "c746da70fc8bf52a766d8f0d84dd38478072cd3807c5bdca35f67ed2da28df8d",
+    "Analysis/reproducibility.json": "23c171f3606a697f0577bc9880036bb825ee8ff210f26297f9b262e0e812f852"
+  },
+  "evidence_directories": [
+    "Analysis/Native/original-pal-01",
+    "Analysis/Native/original-game-pal-05",
+    "Analysis/Native/original-game-qualified-01",
+    "Analysis/Native/bitfire-game-qualified-05",
+    "Analysis/Native/bitfire-transitions-stable-01",
+    "Analysis/Native/original-transitions-fresh-05",
+    "Analysis/Native/compat-story-active8-passive9-03",
+    "Analysis/Native/compat-story-active9-passive8-03",
+    "Analysis/Native/compat-story-active10-passive8-9-11-03",
+    "Analysis/Native/compat-story-active11-passive8-9-10-03"
+  ],
+  "evidence_files": [
+    "Analysis/Native/compat-summary.json",
+    "Analysis/Native/original-game-pal-03/ram-entry.bin",
+    "Analysis/Native/original-game-pal-04/ram-entry.bin",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/00-original-resource-reextraction.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/01-bitfire-startup-profile.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/02-bitfire-game-profile.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/03-playable-game-disk.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/04-independent-game-disk-audit.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/05-standard-dos-extraction-disk.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/06-refreshed-playable-game-disk.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/07-refreshed-independent-game-disk-audit.log",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/generation-00-report.json",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/generation-refresh-request.json",
+    "Build/Reproducibility-20261024T200439Z-f8e12cf0/report.json"
+  ],
+  "limits": [
+    "Independent original C64 raw-flux capture not obtained; all physical protection integrity remains uncertified.",
+    "NBZ and lossless NIB are the same capture; published G64 is an emulator derivative.",
+    "PAL VICE 3.10 true-1541 execution; no physical-drive, Ultimate firmware, SD2IEC, 1581 or NTSC gameplay certification.",
+    "Original-code progression fixtures cover resource transitions, ending and restart; not a manual playthrough of every game interaction.",
+    "Playable D64 has a custom numeric Bitfire resource directory; separate 17-file DOS archive is data, not a runnable game.",
+    "CSDb feature research is documented; optional trainers, high-score saving and NTSC game fixes are not implemented."
+  ]
+}
