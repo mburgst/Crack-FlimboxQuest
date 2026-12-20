@@ -1,0 +1,4 @@
+8702d01bf2dd9eeb7ef6d8106f17984a2d523db9657e77dd8ff209f347e93677  FlimbosQuest-Ultimate-Krill-PAL.d64
+34233bef884ec8989f0e9ec5a8fcb5a5371e05f39e15c96b191c021ca42bf875  FlimbosQuest-Ultimate-Krill-NTSC.d64
+5d2af98d3ebdb2f7763a30b7d0e4ac907e7a5a089694221c790698ac728ef520  FlimbosQuest-Ultimate-Krill-PAL.d81
+1e83986676b09649e03c9e0f16f743cd44a1fc2aa7d860eb84d93ec8849309c4  FlimbosQuest-Ultimate-Krill-NTSC.d81

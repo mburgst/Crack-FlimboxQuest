@@ -12,18 +12,25 @@ sound, story and levels come from the unchanged original.
 
 | Disk | Description |
 |------|-------------|
-| `Dist/FlimbosQuest-Ultimate-PAL.d64` | Ultimate edition for PAL machines (Bitfire + Dali) |
-| `Dist/FlimbosQuest-Ultimate-NTSC.d64` | NTSC adaptation (Bitfire + Dali) |
-| `Dist/FlimbosQuest-Ultimate-Krill-PAL.d64` / `-Krill-NTSC.d64` | Successor build using Krill's loader r194 (see `Docs/KRILL-INTEGRATION-2026-10-28.md`) |
+| `Dist/FlimbosQuest-Ultimate-Krill-PAL.d64` / `.d81` | **Recommended.** Ultimate edition for PAL, Krill's loader r194 with KERNAL fallback (see `Docs/KRILL-INTEGRATION-2026-10-28.md`) |
+| `Dist/FlimbosQuest-Ultimate-Krill-NTSC.d64` / `.d81` | Recommended NTSC adaptation with the same loader |
+| `Dist/FlimbosQuest-Ultimate-PAL.d64` / `-NTSC.d64` | Earlier Ultimate edition with Bitfire + Dali (1541 or true-drive emulation only) |
 | `Dist/FlimbosQuest-Bitfire-Dali.d64` | Untrained PAL conversion |
 | `Dist/FlimbosQuest-Extracted-Dali.d64` | Data archive with the 17 decoded resources (not runnable) |
-| `Dist/Backup-PAL-2026-10-25/` | Previous PAL release, kept byte for byte |
+| `Dist/Backup-PAL-2026-10-25/` | Previous PAL release, kept byte for byte (`FlimbosQuest-Ultimate-Bitfire-Dali.d64` is the same image) |
 | `Dist/FlimbosQuest-Tester-*.zip` | Tester packs |
+
+The `.d81` images are exact DOS-file repacks of the Krill D64s for 1581 drives; both
+passed a native VICE 1581 boot into the first level (PAL and NTSC).
+`*-r2.d64` is a later Bitfire revision (2026-10-27, structure audit in
+`Analysis/r2-*-disk-audit.json`); `FlimbosQuest-Krill-PAL.d64` is an early Krill
+development snapshot. Neither is the recommended release.
 
 Checksums are in `Dist/*SHA256SUMS.txt`.
 
-**Start:** `LOAD"*",8,1` and `RUN`, joystick in port 2. The disks need a 1541 or
-true-drive emulation (no KERNAL fallback in the Bitfire builds).
+**Start:** `LOAD"*",8,1` and `RUN`, joystick in port 2. The Krill disks use the
+native loader on 1541/1571/1581 and fall back to KERNAL loading on other devices
+(for example SD2IEC). The Bitfire disks need a 1541 or true-drive emulation.
 
 ## Features
 
