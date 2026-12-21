@@ -32,6 +32,24 @@ Checksums are in `Dist/*SHA256SUMS.txt`.
 native loader on 1541/1571/1581 and fall back to KERNAL loading on other devices
 (for example SD2IEC). The Bitfire disks need a 1541 or true-drive emulation.
 
+### New trainer menu (`-NewMenu` disks)
+
+`Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu.d64` / `.d81` and the NTSC pair are
+the Krill releases above with only the frontend file (`FP`) exchanged for the shared
+[TrainerMenuKit](../TrainerMenuKit/README.md) menu. The question wizard is gone: one
+page with master switch (T), the six trainers (1–6), start world (7), story (F3),
+guide (D) and start (F1), usable by keyboard or joystick. The screen is built once
+and afterwards only changed lines are redrawn. All other DOS files are byte-identical
+to the qualified Krill builds; the frontend keeps the old ABI and the `$2000-$3fff`
+allocation.
+
+Build with `python TrainerMenu/build_newmenu.py` (it first proves that the disk step
+reproduces the released images exactly). Headless VICE checks via
+`TrainerMenu/qualify_newmenu.py`, which runs the existing game and story
+qualifications with the new menu: PAL/NTSC with and without trainers, story and
+return, 1581 (PAL/NTSC) and the KERNAL fallback all passed
+(`TrainerMenu/qualification-summary.json`). Checksums: `Dist/NEWMENU-SHA256SUMS.txt`.
+
 ## Features
 
 - Trainer menu: master switch plus six separate options (infinite lives, infinite
