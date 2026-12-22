@@ -40,6 +40,9 @@ trainer_next_toggle
         jsr trainer_apply_patches
 trainer_skip_key
         lda trainer_edge7
+!ifdef WORD_KEY {
+        ora trainer_edge1       ; W is bit 1 of its row, like left arrow.
+}
         and #2
         beq trainer_resume_game
         lda $31
@@ -48,8 +51,12 @@ trainer_skip_key
         ora $15
         ora $30
         bne trainer_resume_game
+!ifdef WORD_KEY {
+        jmp trainer_word        ; Same length as before: no address moves.
+} else {
         jsr $2a2b
         jsr $25de
+}
 trainer_resume_game
         pla
         tay
@@ -73,6 +80,14 @@ trainer_edge0 !byte 0
 trainer_dirty !byte 0
 trainer_previous_frame !byte $ff
 trainer_key_masks !byte $10,$20,$40,$08,$20,$20 ; F1,F3,F5,F7,C=,S
+!ifdef WORD_KEY {
+trainer_word                    ; W: word only. Left arrow: word and world exit.
+        jsr $2a2b
+        lda trainer_edge7
+        and #2
+        beq trainer_resume_game
+        jmp trainer_leave_world
+}
 !if * > TRAINER_BASE+$90 { !error "Trainer low code overlaps original scratch $0250" }
 !fill TRAINER_BASE+$90-*,0
         !byte $20
@@ -94,6 +109,14 @@ trainer_sanitize_done
         rts
 trainer_row_values !byte $7f,$fd,$fe
 trainer_ghost_mask !byte 0
+!ifdef WORD_KEY {
+trainer_leave_world
+        jsr $25de
+        jmp trainer_resume_game
+; $02a1 is the KERNAL RS-232 flag: anything but 0 there hangs serial loading
+; in the fallback driver.
+!if * > $02a1 { !error "Trainer code reaches the KERNAL RS-232 flag" }
+}
 !if * > TRAINER_BASE+$e7 { !error "Trainer low data overlaps original game variables" }
 !fill TRAINER_BASE+$e7-*,0
 trainer_low_end = *

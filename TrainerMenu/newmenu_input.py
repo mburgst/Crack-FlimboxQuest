@@ -5,6 +5,7 @@ Only emulator input is changed (KEYBOARD snapshot matrix, joystick through
 the monitor). No C64 RAM is written.
 """
 from pathlib import Path
+import os
 import re
 import struct
 import sys
@@ -14,7 +15,8 @@ ROOT = HERE.parent
 sys.path.append(str(ROOT.parent / 'TrainerMenuKit/tests'))
 from keyboard_matrix import set_keys  # noqa: E402
 
-KIT = ROOT / 'Build/TrainerMenu/kit'
+MENU = ROOT / os.environ.get('FLIMBO_MENU_BUILD', 'Build/TrainerMenu')
+KIT = MENU / 'kit'
 
 
 def _labels(path):
@@ -23,7 +25,7 @@ def _labels(path):
 
 def frontend_labels(build_folder):
     tag = Path(build_folder).name.split('-')[-1].upper()
-    labels = _labels(ROOT / 'Build/TrainerMenu' / tag / 'frontend-labels.txt')
+    labels = _labels(MENU / tag / 'frontend-labels.txt')
     kit = _labels(KIT / 'trainer-menu.labels')
     labels.update({'kit_' + k: v for k, v in kit.items()})
     labels['wizard_master_wait'] = kit['tm_frame']

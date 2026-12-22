@@ -50,13 +50,28 @@ qualifications with the new menu: PAL/NTSC with and without trainers, story and
 return, 1581 (PAL/NTSC) and the KERNAL fallback all passed
 (`TrainerMenu/qualification-summary.json`). Checksums: `Dist/NEWMENU-SHA256SUMS.txt`.
 
+### W key: finish the spell word (`-NewMenu-r2` disks)
+
+`Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r2.d64` / `.d81` and the NTSC pair add one
+trainer key to the new-menu disks: **W** completes the current spell word at once. The
+world goes on; walk to Dazz's door as usual to finish it. Left arrow still skips the world
+directly. W needs TRAINERS AVAILABLE = YES, like the other keys.
+
+Only two files differ from the `-NewMenu` disks: the menu (`FP`, help texts) and the low
+trainer (`FQ`). Build: `python TrainerMenu/build_newmenu.py --word-key` (output
+`Build/WordKey`). Test: `bash TrainerMenu/run_wordkey.sh`. Passed in hidden VICE: boot, menu,
+story and game start on PAL and NTSC with 1541 and 1581, the KERNAL fallback (PAL), and W
+itself (PAL world 3 and 4, NTSC world 6 and 7, and no effect with trainers off). The walk to
+the door is replaced by a call of the game's own door routine. Not tested: real hardware, a
+complete run with W. Checksums: `Dist/NEWMENU-R2-SHA256SUMS.txt`.
+
 ## Features
 
 - Trainer menu: master switch plus six separate options (infinite lives, infinite
   time, free purchases, invulnerability, longer shooting range, rapid fire),
   starting world 1–7.
 - In-game hotkeys: F1 lives, F3 time, F5 free purchases, F7 invulnerability,
-  C= range, S rapid fire, ← next world.
+  C= range, S rapid fire, ← next world, W finishes the word (`-NewMenu-r2` disks).
 - Original animated story and a three-page game guide in the frontend.
 - NTSC adaptation: fixes the PAL title deadlock on NTSC and runs game logic,
   timer and music on five of six fields; note tables are scaled for the NTSC clock.
