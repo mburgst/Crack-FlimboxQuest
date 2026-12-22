@@ -36,7 +36,7 @@ native loader on 1541/1571/1581 and fall back to KERNAL loading on other devices
 
 `Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu.d64` / `.d81` and the NTSC pair are
 the Krill releases above with only the frontend file (`FP`) exchanged for the shared
-[TrainerMenuKit](../TrainerMenuKit/README.md) menu. The question wizard is gone: one
+[TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) menu. The question wizard is gone: one
 page with master switch (T), the six trainers (1–6), start world (7), story (F3),
 guide (D) and start (F1), usable by keyboard or joystick. The screen is built once
 and afterwards only changed lines are redrawn. All other DOS files are byte-identical
