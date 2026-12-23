@@ -1,4 +1,4 @@
-"""Native check of the W key (complete the spell word) in the NewMenu-r2 disks.
+"""Native check of the W key (complete the spell word) in the NewMenu-r3 disks.
 
 python TrainerMenu/test_wordkey.py pal|ntsc
 Starts from the gameplay snapshots that run_wordkey.sh leaves behind (real boot and menu).
@@ -14,7 +14,7 @@ from hidden_vice import HiddenViceBinary  # noqa: E402
 from keyboard_matrix import set_keys, KEYCODE  # noqa: E402
 KEYCODE['LEFTARROW'] = 57
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
-QUAL = ROOT / 'Build/WordKey/qual'
+QUAL = ROOT / 'Build/Guide/qual'
 FIELD, HOOK, COUNT, WORLD, LENGTHS, PANEL = 0x1c8a, 0x15c4, 0x2709, 0x998c, 0x73f9, 0x2d54
 
 

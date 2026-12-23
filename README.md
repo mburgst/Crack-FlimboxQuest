@@ -8,10 +8,14 @@ trainer menu, game guide and an NTSC adaptation are added.
 No other group's crack, patch, trainer or asset was used. All game code, graphics,
 sound, story and levels come from the unchanged original.
 
+![Trainer menu of the Flimbo's Quest crack with some trainers switched on](Docs/trainer-menu.png)
+
 ## Releases
 
 | Disk | Description |
 |------|-------------|
+| `Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r3.d64` / `.d81` | **Newest PAL disk:** the Krill edition with the new trainer menu, W key and updated guide |
+| `Dist/FlimbosQuest-Ultimate-Krill-NTSC-NewMenu-r3.d64` / `.d81` | The same for NTSC |
 | `Dist/FlimbosQuest-Ultimate-Krill-PAL.d64` / `.d81` | **Recommended.** Ultimate edition for PAL, Krill's loader r194 with KERNAL fallback (see `Docs/KRILL-INTEGRATION-2026-10-28.md`) |
 | `Dist/FlimbosQuest-Ultimate-Krill-NTSC.d64` / `.d81` | Recommended NTSC adaptation with the same loader |
 | `Dist/FlimbosQuest-Ultimate-PAL.d64` / `-NTSC.d64` | Earlier Ultimate edition with Bitfire + Dali (1541 or true-drive emulation only) |
@@ -50,7 +54,7 @@ qualifications with the new menu: PAL/NTSC with and without trainers, story and
 return, 1581 (PAL/NTSC) and the KERNAL fallback all passed
 (`TrainerMenu/qualification-summary.json`). Checksums: `Dist/NEWMENU-SHA256SUMS.txt`.
 
-### W key: finish the spell word (`-NewMenu-r2` disks)
+### W key: finish the spell word (`-NewMenu-r2` and `-r3` disks)
 
 `Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r2.d64` / `.d81` and the NTSC pair add one
 trainer key to the new-menu disks: **W** completes the current spell word at once. The
@@ -58,12 +62,25 @@ world goes on; walk to Dazz's door as usual to finish it. Left arrow still skips
 directly. W needs TRAINERS AVAILABLE = YES, like the other keys.
 
 Only two files differ from the `-NewMenu` disks: the menu (`FP`, help texts) and the low
-trainer (`FQ`). Build: `python TrainerMenu/build_newmenu.py --word-key` (output
-`Build/WordKey`). Test: `bash TrainerMenu/run_wordkey.sh`. Passed in hidden VICE: boot, menu,
+trainer (`FQ`). Passed in hidden VICE: boot, menu,
 story and game start on PAL and NTSC with 1541 and 1581, the KERNAL fallback (PAL), and W
 itself (PAL world 3 and 4, NTSC world 6 and 7, and no effect with trainers off). The walk to
 the door is replaced by a call of the game's own door routine. Not tested: real hardware, a
 complete run with W. Checksums: `Dist/NEWMENU-R2-SHA256SUMS.txt`.
+
+### Updated game guide (`-NewMenu-r3` disks)
+
+The eight-page guide on menu key **D** now describes the current trainer menu and every
+trainer key including W. Only the menu file (`FP`) differs from `-r2`. The menu frontend,
+the guide (`TrainerMenu/game-docs.asm`) and the in-game trainer (`TrainerMenu/trainer-engine.asm`)
+are now KickAssembler sources; before the text changes they gave exactly the `-r2` disks.
+
+Build: `python TrainerMenu/build_newmenu.py` (output `Build/Guide`, needs the Krill builds in
+`Build/`, Java and KickAssembler 5; set `KICKASS` to the path of `KickAss.jar` if needed).
+Tests, all passed in hidden VICE: `bash TrainerMenu/run_wordkey.sh` (PAL/NTSC, 1541/1581, story,
+game start with and without trainers, KERNAL fallback, W key) and
+`python TrainerMenu/test_guide.py pal|ntsc` (every page, stick control, choices kept). Not
+tested: real hardware. Checksums: `Dist/NEWMENU-R3-SHA256SUMS.txt`.
 
 ## Features
 
@@ -71,8 +88,8 @@ complete run with W. Checksums: `Dist/NEWMENU-R2-SHA256SUMS.txt`.
   time, free purchases, invulnerability, longer shooting range, rapid fire),
   starting world 1–7.
 - In-game hotkeys: F1 lives, F3 time, F5 free purchases, F7 invulnerability,
-  C= range, S rapid fire, ← next world, W finishes the word (`-NewMenu-r2` disks).
-- Original animated story and a three-page game guide in the frontend.
+  C= range, S rapid fire, ← next world, W finishes the word (`-NewMenu-r2` and `-r3` disks).
+- Original animated story and an eight-page game guide in the frontend.
 - NTSC adaptation: fixes the PAL title deadlock on NTSC and runs game logic,
   timer and music on five of six fields; note tables are scaled for the NTSC clock.
 
@@ -88,7 +105,7 @@ initializer is never executed. Details: `Analysis/protection-analysis.md`.
 
 ## Building
 
-Requirements: Windows, Python 3.9+, py65, Pillow, ACME, MSYS2 GCC, VICE 3.10
+Requirements: Windows, Python 3.9+, py65, Pillow, ACME (loader and older editions), Java with KickAssembler 5 (trainer, menu, guide), MSYS2 GCC, VICE 3.10
 (`c1541`, `x64sc`). Tool paths are set explicitly in the scripts (see
 `tools/TOOLING.md`).
 

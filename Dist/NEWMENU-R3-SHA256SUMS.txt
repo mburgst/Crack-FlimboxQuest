@@ -1,0 +1,4 @@
+47b1b8a23bc8c59180566fb6956fc07328a11001ff46c0e06cb10a08697d23de *FlimbosQuest-Ultimate-Krill-NTSC-NewMenu-r3.d64
+d1f6b651dc9ab71dab4171e0b38acec64734b454f2f97f9d3ee38edabe8800b3 *FlimbosQuest-Ultimate-Krill-NTSC-NewMenu-r3.d81
+8da4d5a65566cbf4b1b7401f0d7e36cef2b8b31132b2cdfd3be7fd152b712a25 *FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r3.d64
+11ff48bb7795e92155f2f68c794c2d07729e4a929f8c60b306ad9406b2cc08f7 *FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r3.d81

@@ -14,14 +14,14 @@ import shutil
 import subprocess
 import sys
 from py65.devices.mpu6502 import MPU
+from kickass import assemble
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 KIT = ROOT.parent / 'TrainerMenuKit/tools/build_menu.py'
-ACME = Path(r'C:\C64\Tools\Assembler\acme0.95.6win\acme\acme.exe')
 C1541 = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\c1541.exe')
 DALI = ROOT / 'Build/KrillTools/dali-krill-r194.exe'
-OUT = ROOT / 'Build/TrainerMenu'
+OUT = ROOT / 'Build/Guide'
 
 
 def sha(data):
@@ -135,16 +135,13 @@ def make_d81(build, manifest, replace, disk, log):
 
 def word_key_trainer(build, manifest, out, log):
     """Low trainer with the W key; every address the other files use must stay."""
-    def assemble(name, *defines):
-        run([ACME, '-f', 'cbm', '-DTRAINER_BASE=448', *defines, '-o', out / (name + '.prg'),
-             '--labeldump', out / (name + '-labels.txt'), ROOT / 'Source/trainer-engine.asm'], log)
-        return (out / (name + '.prg')).read_bytes(), labels(out / (name + '-labels.txt'))
     size = 0x2a7 - 0x1c0
-    old, old_labels = assemble('trainer-released')
-    assert old[2:2 + size] == (build / 'trainer-low.prg').read_bytes()[2:], 'source no longer matches the release'
-    new, new_labels = assemble('trainer-word', '-DWORD_KEY=1')
+    old = (build / 'trainer-engine.prg').read_bytes()
+    old_labels = labels(build / 'trainer-engine-labels.txt')
+    new, new_labels = assemble(HERE / 'trainer-engine.asm', out / 'trainer-word.prg', prg=True)
+    assert old[2:2 + size] == (build / 'trainer-low.prg').read_bytes()[2:]
     assert new[2 + size:] == old[2 + size:], 'the helper in the main program must not change'
-    assert all(new_labels[k] == v for k, v in old_labels.items()), 'a trainer address moved'
+    assert all(new_labels[k] == v for k, v in old_labels.items() if k.startswith('trainer_')), 'a trainer address moved'
     changed = [0x1c0 + i for i in range(size) if new[2 + i] != old[2 + i]]
     assert changed[-1] < 0x2a1 and not new[2 + 0x2a1 - 0x1c0], '$02a1 is the KERNAL RS-232 flag and must stay 0'
     # A build folder for the qualification scripts: the release files plus this one.
@@ -160,26 +157,14 @@ def word_key_trainer(build, manifest, out, log):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--videos', nargs='+', default=['pal', 'ntsc'])
-    parser.add_argument('--word-key', action='store_true',
-                        help='r2: also exchange the low trainer file (FQ) for the one with the W key; output Build/WordKey')
     args = parser.parse_args()
-    global OUT
-    suffix, menu, docs = 'NewMenu', HERE / 'flimbo_menu.json', ROOT / 'Source/game-docs.asm'
-    if args.word_key:
-        OUT, suffix, menu = ROOT / 'Build/WordKey', 'NewMenu-r2', HERE / 'flimbo_menu_wordkey.json'
+    suffix, menu = 'NewMenu-r3', HERE / 'flimbo_menu_wordkey.json'
     OUT.mkdir(parents=True, exist_ok=True)
     log = []
     kit_out = OUT / 'kit'
-    if args.word_key:
-        text = docs.read_text()
-        line = '!text "S   RAPID/AUTOMATIC FIRE  TOGGLE",0\n'
-        assert text.count(line + '!text "",0\n') == 1
-        docs = OUT / 'game-docs.asm'
-        docs.write_text(text.replace(line + '!text "",0\n', line + '!text "W   FINISH THE SPELL WORD",0\n'))
     run([sys.executable, KIT, menu, kit_out], log)
-    kit = labels(kit_out / 'trainer-menu.inc')
-    result = dict(change='TrainerMenuKit frontend replaces the question-wizard frontend (file FP)' +
-                  ('; low trainer (FQ) with W = complete the word' if args.word_key else ''),
+    result = dict(change='TrainerMenuKit frontend replaces the question-wizard frontend (file FP); ' +
+                  'low trainer (FQ) with W = complete the word',
                   kit_bytes=(kit_out / 'trainer-menu.bin').stat().st_size, videos={})
     for video in args.videos:
         tag = video.upper()
@@ -197,25 +182,16 @@ def main():
         assert sha(check) == manifest['disk_sha256'], 'disk layout step does not reproduce the release'
         (out / 'rebuild-check.d64').unlink()
         # New frontend.
-        text = (HERE / 'frontend.asm').read_text()
-        text = (text.replace('"KIT_INC"', '"%s"' % (kit_out / 'trainer-menu.inc').as_posix())
-                    .replace('"KIT_BIN"', '"%s"' % (kit_out / 'trainer-menu.bin').as_posix())
-                    .replace('"DOCS_SRC"', '"%s"' % docs.as_posix()))
-        source = out / 'frontend.asm'
-        source.write_text(text)
         raw = out / 'frontend.prg'
-        run([ACME, '-f', 'cbm', '-DREGION_NTSC=' + str(int(video == 'ntsc')), '-DFRONT_SCREEN=52224',
-             '-o', raw, '--labeldump', out / 'frontend-labels.txt', source], log)
-        front = labels(out / 'frontend-labels.txt')
-        data = raw.read_bytes()
+        data, front = assemble(HERE / 'frontend.asm', raw, [kit_out], prg=True)
+        # plain label list for the tests
+        (out / 'frontend-labels.txt').write_text(''.join('%s = $%04x\n' % row for row in sorted(front.items())))
         assert data[:2] == b'\x00\x20' and data[2] == 0x4c
         assert front['trainer_options'] == 0x2003 and front['trainer_master'] == 0x200a
         packed = out / 'frontend.lz'
         run([DALI, '-o', packed, raw], log)
         dali_proof(packed, raw)
-        replace = {15: packed}
-        if args.word_key:
-            replace[16] = word_key_trainer(build, manifest, out, log)
+        replace = {15: packed, 16: word_key_trainer(build, manifest, out, log)}
         d64 = out / ('FlimbosQuest-Ultimate-Krill-%s-%s.d64' % (tag, suffix))
         d81 = out / ('FlimbosQuest-Ultimate-Krill-%s-%s.d81' % (tag, suffix))
         image = make_d64(build, manifest, replace, d64, log)

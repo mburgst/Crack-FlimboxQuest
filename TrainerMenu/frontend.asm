@@ -1,23 +1,28 @@
-; Flimbo's Quest frontend with the shared TrainerMenuKit menu.
-; Same ABI as Source/trainer-menu.asm, so boot and story return are unchanged:
-;   JSR $2000 -> A=0 game, A=1 original story
-;   $2003..$2008 trainer flags, $2009 start world 0-6, $200a master
-; The menu screen is built once while blanked; only changed lines are
-; redrawn afterwards. The guide pages are drawn while blanked as well.
-!cpu 6510
-!ifndef FRONT_SCREEN { FRONT_SCREEN = $cc00 }
-!src "KIT_INC"
+// Flimbo's Quest frontend with the shared TrainerMenuKit menu.
+// Same ABI as Source/trainer-menu.asm, so boot and story return are unchanged:
+//   JSR $2000 -> A=0 game, A=1 original story
+//   $2003..$2008 trainer flags, $2009 start world 0-6, $200a master
+// The menu screen is built once while blanked; only changed lines are
+// redrawn afterwards. The guide pages are drawn while blanked as well.
+
+.const FRONT_SCREEN = $cc00
+.encoding "ascii"
+.macro Line(text) {             // one zero-terminated line of text
+        .text text
+        .byte 0
+}
+#import "trainer-menu-symbols.asm"
 * = $2000
         jmp menu_entry
-trainer_options
-        !byte 0,0,0,0,0,0,0
-trainer_master !byte 0
-!if * > TM_BASE { !error "ABI header overlaps the menu" }
-!fill TM_BASE-*,0
-!bin "KIT_BIN"
-!if * != TM_END { !error "menu binary size does not match its symbols" }
+trainer_options:
+        .byte 0,0,0,0,0,0,0
+trainer_master:            .byte 0
+.errorif * > TM_BASE, "ABI header overlaps the menu"
+.fill TM_BASE-*, 0
+.import binary "trainer-menu.bin"
+.errorif * != TM_END, "menu binary size does not match its symbols"
 
-menu_entry
+menu_entry:
         php
         sei
         cld
@@ -31,13 +36,13 @@ menu_entry
         lda $dc03
         sta saved_ddrb
         jsr TM_COLD
-menu_result
+menu_result:
         cmp #TM_RET_DOCS
         bne leave_menu
         jsr show_docs
         jsr TM_RESUME
         jmp menu_result
-leave_menu
+leave_menu:
         sta chosen_action
         lda #$0b
         sta $d011
@@ -55,16 +60,19 @@ leave_menu
         lda chosen_action
         rts
 
-; ---------------------------------------------------------------- guide
-DOC_TITLE = 1
-DOC_TEXT = 15
-DOC_HEAD = 3
-DOC_LINE = 6
-DOC_FOOT = 12
+// ---------------------------------------------------------------- guide
+.const DOC_TITLE = 1
+.const DOC_TEXT = 15
+.const DOC_HEAD = 3
+.const DOC_LINE = 6
+.const DOC_FOOT = 12
+.const page_digit = 6            // columns of the two digits in page_hint
+.const page_total = 11
+.const doc_page_count = 8        // pages in game-docs.asm
 
-show_docs
+show_docs:
         ldx #5
-save_zp
+save_zp:
         lda $f9,x
         sta saved_zp,x
         dex
@@ -78,14 +86,14 @@ save_zp
         sta $d021
         sta doc_page
         lda $dd00
-        and #$fc                 ; VIC bank 3 ($c000), charset copy at $c000
+        and #$fc                 // VIC bank 3 ($c000), charset copy at $c000
         sta $dd00
         lda #((FRONT_SCREEN-$c000)/$400)*$10
         sta $d018
         lda #$08
         sta $d016
         jsr wait_release
-draw_doc_page
+draw_doc_page:
         jsr wait_frame
         lda #$0b
         sta $d011
@@ -130,9 +138,9 @@ draw_doc_page
         sta $fc
         lda #3
         sta doc_row
-        lda #DOC_HEAD            ; first line of each page is its heading
+        lda #DOC_HEAD            // first line of each page is its heading
         sta doc_color
-draw_doc_line
+draw_doc_line:
         ldx doc_row
         lda doc_color
         jsr print_line
@@ -145,7 +153,7 @@ draw_doc_line
         sta $fb
         bcc doc_pointer_ready
         inc $fc
-doc_pointer_ready
+doc_pointer_ready:
         inc doc_row
         lda doc_row
         cmp #22
@@ -153,7 +161,7 @@ doc_pointer_ready
         jsr wait_frame
         lda #$1b
         sta $d011
-doc_wait
+doc_wait:
         jsr wait_event
         cmp #8
         beq docs_done
@@ -168,14 +176,14 @@ doc_wait
         cmp #5
         beq docs_done
         jmp doc_wait
-previous_page
+previous_page:
         dec doc_page
         bpl to_draw
         lda #doc_page_count-1
         sta doc_page
-to_draw
+to_draw:
         jmp draw_doc_page
-next_page
+next_page:
         inc doc_page
         lda doc_page
         cmp #doc_page_count
@@ -183,29 +191,29 @@ next_page
         lda #0
         sta doc_page
         beq to_draw
-docs_done
+docs_done:
         jsr wait_frame
         lda #$0b
         sta $d011
         ldx #5
-restore_zp
+restore_zp:
         lda saved_zp,x
         sta $f9,x
         dex
         bpl restore_zp
         rts
 
-wait_frame
+wait_frame:
         lda $d011
         bpl wait_frame
-wait_frame_top
+wait_frame_top:
         lda $d011
         bmi wait_frame_top
         rts
 
-clear_screen
+clear_screen:
         ldx #0
-clear_loop
+clear_loop:
         lda #32
         sta FRONT_SCREEN,x
         sta FRONT_SCREEN+$100,x
@@ -215,8 +223,8 @@ clear_loop
         bne clear_loop
         rts
 
-; X=row, A=colour: horizontal rule
-rule_line
+// X=row, A=colour: horizontal rule
+rule_line:
         pha
         lda rows_lo,x
         sta $fd
@@ -228,7 +236,7 @@ rule_line
         sta $fa
         pla
         ldy #39
-rule_loop
+rule_loop:
         sta ($f9),y
         pha
         lda #$40
@@ -238,8 +246,8 @@ rule_loop
         bpl rule_loop
         rts
 
-; X=row, A=colour, ($fb)=zero-terminated ASCII text. Y=length on return.
-print_line
+// X=row, A=colour, ($fb)=zero-terminated ASCII text. Y=length on return.
+print_line:
         sta line_color
         lda rows_lo,x
         sta $fd
@@ -250,7 +258,7 @@ print_line
         adc #>($d800-FRONT_SCREEN)
         sta $fa
         ldy #0
-print_character
+print_character:
         lda ($fb),y
         beq line_done
         cmp #97
@@ -258,33 +266,33 @@ print_character
         cmp #123
         bcs not_lowercase
         and #$df
-not_lowercase
+not_lowercase:
         cmp #64
         bcc screen_code_ready
         and #63
-screen_code_ready
+screen_code_ready:
         sta ($fd),y
         lda line_color
         sta ($f9),y
         iny
         cpy #40
         bne print_character
-line_done
+line_done:
         rts
 
-; Event codes: 1 up, 2 down, 3 left, 4 right, 5 fire/RETURN/SPACE, 8 D.
-wait_release
+// Event codes: 1 up, 2 down, 3 left, 4 right, 5 fire/RETURN/SPACE, 8 D.
+wait_release:
         jsr scan_input
         bne wait_release
         rts
-wait_event
+wait_event:
         jsr scan_input
         beq wait_event
         sta saved_event
         jsr wait_release
         lda saved_event
         rts
-scan_input
+scan_input:
         lda #0
         sta $dc02
         sta $dc03
@@ -309,19 +317,19 @@ scan_input
         beq input_right
         lda #5
         rts
-input_up
+input_up:
         lda #1
         rts
-input_down
+input_down:
         lda #2
         rts
-input_left
+input_left:
         lda #3
         rts
-input_right
+input_right:
         lda #4
         rts
-scan_keyboard
+scan_keyboard:
         lda #$ff
         sta $dc02
         lda #0
@@ -336,9 +344,9 @@ scan_keyboard
         lda $dc01
         and #$10
         bne shift_ready
-shift_found
+shift_found:
         inc shift_pressed
-shift_ready
+shift_ready:
         lda #$fe
         sta $dc00
         lda $dc01
@@ -362,45 +370,43 @@ shift_ready
         lda shift_pressed
         beq input_right
         bne input_left
-scan_cursor_down
+scan_cursor_down:
         lda $dc01
         and #$80
         bne no_input
         lda shift_pressed
         bne input_up
         beq input_down
-no_input
+no_input:
         lda #0
         rts
-input_fire
+input_fire:
         lda #5
         rts
-input_docs
+input_docs:
         lda #8
         rts
 
-page_digit = 6
-page_total = 11
-rows_lo
-!for row,0,24 { !byte <(FRONT_SCREEN+row*40) }
-rows_hi
-!for row,0,24 { !byte >(FRONT_SCREEN+row*40) }
-docs_title !text "       FLIMBO'S QUEST GAME GUIDE",0
-docs_navigation !text " LEFT/RIGHT: PAGE   FIRE OR D: MENU",0
-page_hint !text " PAGE 1 OF 8",0
-saved_mapping !byte 0
-saved_bank !byte 0
-saved_ddra !byte 0
-saved_ddrb !byte 0
-chosen_action !byte 0
-saved_event !byte 0
-shift_pressed !byte 0
-doc_page !byte 0
-doc_row !byte 0
-doc_color !byte 0
-line_color !byte 0
-saved_zp !fill 6,0
+rows_lo:
+        .fill 25, <(FRONT_SCREEN+i*40)
+rows_hi:
+        .fill 25, >(FRONT_SCREEN+i*40)
+docs_title:                Line("       FLIMBO'S QUEST GAME GUIDE")
+docs_navigation:           Line(" LEFT/RIGHT: PAGE   FIRE OR D: MENU")
+page_hint:                 Line(" PAGE 1 OF 8")
+saved_mapping:             .byte 0
+saved_bank:                .byte 0
+saved_ddra:                .byte 0
+saved_ddrb:                .byte 0
+chosen_action:             .byte 0
+saved_event:               .byte 0
+shift_pressed:             .byte 0
+doc_page:                  .byte 0
+doc_row:                   .byte 0
+doc_color:                 .byte 0
+line_color:                .byte 0
+saved_zp:                  .fill 6, 0
 
-!src "DOCS_SRC"
-menu_end = *
-!if * > $4000 { !error "Trainer frontend exceeds the original $2000-$3fff allocation" }
+#import "game-docs.asm"
+.label menu_end = *
+.errorif * > $4000, "Trainer frontend exceeds the original $2000-$3fff allocation"
