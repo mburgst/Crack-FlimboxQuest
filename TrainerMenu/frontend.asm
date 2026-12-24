@@ -173,6 +173,8 @@ doc_wait:
         beq next_page
         cmp #4
         beq next_page
+        cmp #6
+        beq next_page
         cmp #5
         beq docs_done
         jmp doc_wait
@@ -280,7 +282,8 @@ screen_code_ready:
 line_done:
         rts
 
-// Event codes: 1 up, 2 down, 3 left, 4 right, 5 fire/RETURN/SPACE, 8 D.
+// Event codes: 1 up, 2 down, 3 left, 4 right, 5 fire/RETURN, 6 SPACE,
+// 8 D, RUN/STOP or left arrow (same guide controls in every crack).
 wait_release:
         jsr scan_input
         bne wait_release
@@ -355,8 +358,13 @@ shift_ready:
         lda #$7f
         sta $dc00
         lda $dc01
+        tax
         and #$10
-        beq input_fire
+        beq input_space
+        txa
+        and #$82                // RUN/STOP, left arrow
+        cmp #$82
+        bne input_docs
         lda #$fb
         sta $dc00
         lda $dc01
@@ -386,13 +394,16 @@ input_fire:
 input_docs:
         lda #8
         rts
+input_space:
+        lda #6
+        rts
 
 rows_lo:
         .fill 25, <(FRONT_SCREEN+i*40)
 rows_hi:
         .fill 25, >(FRONT_SCREEN+i*40)
 docs_title:                Line("       FLIMBO'S QUEST GAME GUIDE")
-docs_navigation:           Line(" LEFT/RIGHT: PAGE   FIRE OR D: MENU")
+docs_navigation:           Line(" LEFT/RIGHT PAGE  SPACE NEXT  FIRE MENU")
 page_hint:                 Line(" PAGE 1 OF 8")
 saved_mapping:             .byte 0
 saved_bank:                .byte 0

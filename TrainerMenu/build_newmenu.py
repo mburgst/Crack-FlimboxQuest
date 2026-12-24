@@ -158,7 +158,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--videos', nargs='+', default=['pal', 'ntsc'])
     args = parser.parse_args()
-    suffix, menu = 'NewMenu-r3', HERE / 'flimbo_menu_wordkey.json'
+    suffix, menu = 'NewMenu-r4', HERE / 'flimbo_menu_wordkey.json'
     OUT.mkdir(parents=True, exist_ok=True)
     log = []
     kit_out = OUT / 'kit'

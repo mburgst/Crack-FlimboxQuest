@@ -14,21 +14,14 @@ sound, story and levels come from the unchanged original.
 
 | Disk | Description |
 |------|-------------|
-| `Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r3.d64` / `.d81` | **Newest PAL disk:** the Krill edition with the new trainer menu, W key and updated guide |
-| `Dist/FlimbosQuest-Ultimate-Krill-NTSC-NewMenu-r3.d64` / `.d81` | The same for NTSC |
-| `Dist/FlimbosQuest-Ultimate-Krill-PAL.d64` / `.d81` | **Recommended.** Ultimate edition for PAL, Krill's loader r194 with KERNAL fallback (see `Docs/KRILL-INTEGRATION-2026-10-28.md`) |
-| `Dist/FlimbosQuest-Ultimate-Krill-NTSC.d64` / `.d81` | Recommended NTSC adaptation with the same loader |
-| `Dist/FlimbosQuest-Ultimate-PAL.d64` / `-NTSC.d64` | Earlier Ultimate edition with Bitfire + Dali (1541 or true-drive emulation only) |
-| `Dist/FlimbosQuest-Bitfire-Dali.d64` | Untrained PAL conversion |
-| `Dist/FlimbosQuest-Extracted-Dali.d64` | Data archive with the 17 decoded resources (not runnable) |
-| `Dist/Backup-PAL-2026-10-25/` | Previous PAL release, kept byte for byte (`FlimbosQuest-Ultimate-Bitfire-Dali.d64` is the same image) |
-| `Dist/FlimbosQuest-Tester-*.zip` | Tester packs |
+| `Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r4.d64` / `.d81` | **Newest PAL disk:** the Krill edition with the trainer menu, in-game trainer keys and the eight-page guide |
+| `Dist/FlimbosQuest-Ultimate-Krill-NTSC-NewMenu-r4.d64` / `.d81` | The same for NTSC |
+| `Dist/FlimbosQuest-Ultimate-Krill-PAL.d64` / `.d81` | Krill edition with the earlier question-wizard menu; the NewMenu disks are built from it |
+| `Dist/FlimbosQuest-Ultimate-Krill-NTSC.d64` / `.d81` | The same for NTSC |
 
-The `.d81` images are exact DOS-file repacks of the Krill D64s for 1581 drives; both
-passed a native VICE 1581 boot into the first level (PAL and NTSC).
-`*-r2.d64` is a later Bitfire revision (2026-10-27, structure audit in
-`Analysis/r2-*-disk-audit.json`); `FlimbosQuest-Krill-PAL.d64` is an early Krill
-development snapshot. Neither is the recommended release.
+The `.d81` images are exact DOS-file repacks of the D64s for 1581 drives. Older disks
+(Bitfire editions, NewMenu up to r3, tester packs, the October backup) were removed from
+the repository on 2026-12-24; they are in the Git history.
 
 Checksums are in `Dist/*SHA256SUMS.txt`.
 
@@ -54,7 +47,20 @@ qualifications with the new menu: PAL/NTSC with and without trainers, story and
 return, 1581 (PAL/NTSC) and the KERNAL fallback all passed
 (`TrainerMenu/qualification-summary.json`). Checksums: `Dist/NEWMENU-SHA256SUMS.txt`.
 
-### W key: finish the spell word (`-NewMenu-r2` and `-r3` disks)
+### Keys as in the other cracks (`-NewMenu-r4` disks)
+
+r4 moves the two letter keys of the in-game trainer to keys that are easier to find:
+**SPACE** switches rapid/automatic fire (was S), **RETURN** finishes the spell word (was W).
+F1, F3, F5, F7, C= and left arrow stay. The guide reader now works like the readers of the
+other cracks: joystick or cursor keys turn the pages (both ends wrap), SPACE goes on, fire,
+RETURN, D, RUN/STOP or left arrow go back to the menu. Only `FP` (menu, guide) and `FQ`
+(low trainer, every address kept) differ from r3. Build: `python TrainerMenu/build_newmenu.py`.
+Tests: `bash TrainerMenu/run_wordkey.sh` (PAL/NTSC, 1541/1581, story, game start with and
+without trainers, KERNAL fallback, then RETURN, SPACE and left arrow in the game) and
+`python TrainerMenu/test_guide.py pal|ntsc`. Passed in hidden VICE. Not tested: real hardware.
+Checksums: `Dist/NEWMENU-R4-SHA256SUMS.txt`.
+
+### W key: finish the spell word (`-NewMenu-r2` and `-r3` disks, RETURN since r4)
 
 `Dist/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r2.d64` / `.d81` and the NTSC pair add one
 trainer key to the new-menu disks: **W** completes the current spell word at once. The

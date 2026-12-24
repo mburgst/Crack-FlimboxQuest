@@ -1,4 +1,5 @@
-// In-game trainer keys of the Krill disks: F1 F3 F5 F7 C= S toggle, W word, left arrow world.
+// In-game trainer keys of the Krill disks: F1 F3 F5 F7 C= SPACE toggle, RETURN word, left
+// arrow world (up to NewMenu-r3: S and W instead of SPACE and RETURN).
 // Independently derived from the protected original's decoded main program.
 // Retired selector/unused low RAM plus spare late-loader tail; $0250 is game scratch.
 
@@ -25,7 +26,7 @@ trainer_toggle_loop:
         lda trainer_edge7
         cpy #5
         bne trainer_key_selected
-        lda trainer_edge1
+        lda trainer_edge7       // SPACE is in row 7 too (was S, row 1); same length
 trainer_key_selected:
         and trainer_key_masks,y
         beq trainer_next_toggle
@@ -41,7 +42,7 @@ trainer_next_toggle:
         jsr trainer_apply_patches
 trainer_skip_key:
         lda trainer_edge7
-        ora trainer_edge1       // W is bit 1 of its row, like left arrow.
+        ora trainer_edge0       // RETURN is bit 1 of row 0, like left arrow in row 7.
         and #2
         beq trainer_resume_game
         lda $31
@@ -73,8 +74,8 @@ trainer_edge1:             .byte 0
 trainer_edge0:             .byte 0
 trainer_dirty:             .byte 0
 trainer_previous_frame:    .byte $ff
-trainer_key_masks:         .byte $10,$20,$40,$08,$20,$20 // F1,F3,F5,F7,C=,S
-trainer_word:                    // W: word only. Left arrow: word and world exit.
+trainer_key_masks:         .byte $10,$20,$40,$08,$20,$10 // F1,F3,F5,F7,C=,SPACE
+trainer_word:                    // RETURN: word only. Left arrow: word and world exit.
         jsr $2a2b
         lda trainer_edge7
         and #2

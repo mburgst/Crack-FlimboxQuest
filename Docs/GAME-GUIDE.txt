@@ -2,8 +2,8 @@ FLIMBO'S QUEST - EXPANDED GAME GUIDE AND TRAINER CONTROLS
 28 October 2026
 
 This newly written factual guide expands the previous short summary.
-The in-game Docs viewer now has eight pages. Use joystick LEFT/RIGHT
-(or UP/DOWN) to turn pages; FIRE or D returns to the trainer menu.
+The in-game Docs viewer has eight pages. Joystick or cursor keys turn
+the pages, SPACE goes on; FIRE, RETURN or D returns to the trainer menu.
 It covers the game rules and this conversion's controls. It is not a
 verbatim copy of the original manual, packaging or story narrative.
 
@@ -30,9 +30,9 @@ Hold SPACE on RUN for KERNAL loading.
 In this menu: F1 game, F3 story, D docs.
 Story: DOWN or RUN/STOP returns here.
 
-DOCS: JOYSTICK LEFT/RIGHT = PAGE.
-Joystick UP/DOWN also changes page.
-FIRE or D returns to the menu.
+DOCS: JOYSTICK OR CRSR = PAGE, SPACE
+= NEXT PAGE. FIRE, RETURN OR D = MENU.
+
 Pages wrap from the last to the first.
 
 Rules, items, shop and trainer help
@@ -147,12 +147,12 @@ F3  INFINITE TIME         ON/OFF
 F5  FREE SHOP PURCHASES   ON/OFF
 F7  INVULNERABILITY       ON/OFF
 C=  LONGER SHOOTING RANGE ON/OFF
-S   RAPID/AUTOMATIC FIRE  ON/OFF
-W   FINISH THE SPELL WORD
+SPACE  RAPID/AUTOMATIC FIRE ON/OFF
+RETURN FINISH THE SPELL WORD
 
 LEFT-ARROW: NEXT WORLD / ENDING
 
-After W, walk to Dazz's door as usual.
+After RETURN, walk to Dazz's door.
 The keys need TRAINERS AVAILABLE = YES.
 Release a key before using it again.
 

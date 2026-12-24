@@ -19,7 +19,7 @@ def codes(line):
 def main(machine):
     tag = machine.upper()
     out = ROOT / 'Build/Guide/qual' / ('guide-' + machine); out.mkdir(parents=True, exist_ok=True)
-    disk = ROOT / f'Build/Guide/{tag}/FlimbosQuest-Ultimate-Krill-{tag}-NewMenu-r3.d64'
+    disk = ROOT / f'Build/Guide/{tag}/FlimbosQuest-Ultimate-Krill-{tag}-NewMenu-r4.d64'
     l = menu.frontend_labels(ROOT / ('Build/Guide/Krill-' + tag))
     text = re.findall(r'^Line\("(.*)"\)', (HERE / 'game-docs.asm').read_text(), re.M)
     ok = True
@@ -45,7 +45,14 @@ def main(machine):
             v.screenshot(out / f'page-{page + 1}.png')
             if page < 8:                # stick right: next page
                 menu._device(v, 37); v.joystick(1, 255 ^ 8); v.run_instructions(60000); v.joystick(1, 255); menu._device(v, 0)
-        menu.set_keys(v, out / 'kbd', ['D']); v.run_instructions(60000); menu.set_keys(v, out / 'kbd', [])
+        def page_shown():
+            v.resume_until(l['doc_wait'], timeout=30)
+            for _ in range(3): v.run_instructions(30000)
+            return bytes(v.memory(0xcc00 + 24 * 40, 0xcc00 + 24 * 40 + 11, 'ram'))
+        for keys, n in ((['SPACE'], 2), (['LSHIFT', 'CRSR_RIGHT'], 1), (['CRSR_DOWN'], 2), (['LSHIFT', 'CRSR_DOWN'], 1)):
+            menu.set_keys(v, out / 'kbd', keys); v.run_instructions(60000); menu.set_keys(v, out / 'kbd', [])
+            check(f'{"+".join(keys)}: page {n}', page_shown() == codes(f' PAGE {n} OF 8')[:12])
+        menu.set_keys(v, out / 'kbd', ['RETURN']); v.run_instructions(60000); menu.set_keys(v, out / 'kbd', [])
         menu._frames(v, l, 20)
         check('back in the menu, choices kept', menu._values(v, l) == want, want)
     print('RESULT', machine, 'PASS' if ok else 'FAIL')

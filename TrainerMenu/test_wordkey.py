@@ -1,4 +1,4 @@
-"""Native check of the W key (complete the spell word) in the NewMenu-r3 disks.
+"""Native check of the RETURN key (W up to r3) (complete the spell word) in the NewMenu-r4 disks.
 
 python TrainerMenu/test_wordkey.py pal|ntsc
 Starts from the gameplay snapshots that run_wordkey.sh leaves behind (real boot and menu).
@@ -16,6 +16,8 @@ KEYCODE['LEFTARROW'] = 57
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
 QUAL = ROOT / 'Build/Guide/qual'
 FIELD, HOOK, COUNT, WORLD, LENGTHS, PANEL = 0x1c8a, 0x15c4, 0x2709, 0x998c, 0x73f9, 0x2d54
+import re as _re
+OPTIONS = int(_re.search(r'trainer_options_runtime\s*=\s*\$([0-9a-fA-F]+)', (ROOT / 'Build/Krill-PAL/trainer-engine-labels.txt').read_text())[1], 16)
 
 
 def run(machine, case, trainers):
@@ -46,17 +48,20 @@ def run(machine, case, trainers):
         exits = v.checkpoint(0x25de, stop=False)
         check('word starts empty', byte(COUNT) == 0, dict(world=world + 1, length=need))
         v.screenshot(out / '1-before.png')
-        for other in ('S', 'S'): tap(other)
+        for other in ('S', 'W'): tap(other)
         check('another key leaves the word alone', byte(COUNT) == 0)
-        tap('W')
+        rapid = OPTIONS + 5; was = byte(rapid); tap('SPACE')
+        check('SPACE toggles rapid fire' if trainers else 'trainers off: SPACE does nothing', byte(rapid) == (was ^ 1 if trainers else was), [was, byte(rapid)])
+        tap('SPACE'); check('SPACE again restores it', byte(rapid) == was)
+        tap('RETURN')
         panel = list(v.memory(PANEL, PANEL + 5))
         if not trainers:
-            check('trainers off: W does nothing', byte(COUNT) == 0 and not any(panel))
+            check('trainers off: RETURN does nothing', byte(COUNT) == 0 and not any(panel))
         else:
-            check('W fills the word and the panel', byte(COUNT) == need and all(panel[:need]) and not any(panel[need:]), dict(count=byte(COUNT), panel=panel))
+            check('RETURN fills the word and the panel', byte(COUNT) == need and all(panel[:need]) and not any(panel[need:]), dict(count=byte(COUNT), panel=panel))
             fields(150); v.screenshot(out / '2-after-w.png')
             check('the world goes on: no exit, no death', v.checkpoint_info(exits)['hits'] == 0 and byte(WORLD) == world and not byte(0x31) and not byte(0x13))
-            tap('W'); check('W again changes nothing', byte(COUNT) == need)
+            tap('RETURN'); check('RETURN again changes nothing', byte(COUNT) == need)
             v.snapshot(out / 'word-done.vsf')
             def door():
                 regs = v.registers(); v.call(0x25de, timeout=15)
@@ -66,10 +71,10 @@ def run(machine, case, trainers):
             v.resume_until(0x20fe, timeout=30); v.resume_until(0x7638, timeout=120)
             v.resume_until(FIELD, timeout=120); fields(60)
             check('the next world is loaded with an empty word', byte(WORLD) == world + 1 and byte(COUNT) == 0, byte(WORLD) + 1)
-            tap('W'); check('W works there too', byte(COUNT) == byte(LENGTHS + world + 1), byte(COUNT))
+            tap('RETURN'); check('RETURN works there too', byte(COUNT) == byte(LENGTHS + world + 1), byte(COUNT))
             v.screenshot(out / '3-next-world.png')
             v.restore(source); v.request(0x52, bytes([1, len(name)]) + name + b'\4' + bytes(4)); fields(3)
-            check('without W the shop stays open', door() == 0x1ff8)
+            check('without RETURN the shop stays open', door() == 0x1ff8)
             v.restore(out / 'word-done.vsf'); set_keys(v, out / 'kbd', ['LEFTARROW'])
             v.resume_until(0x25de, timeout=30); set_keys(v, out / 'kbd', [])
             check('left arrow still leaves the world', True)

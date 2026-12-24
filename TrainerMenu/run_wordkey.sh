@@ -1,9 +1,9 @@
-# Full qualification of the NewMenu-r3 disks (W key), then the W key itself. Hidden VICE.
+# Full qualification of the NewMenu-r4 disks (W key), then the W key itself. Hidden VICE.
 cd "$(dirname "$0")/.."
 export FLIMBO_MENU_BUILD=Build/Guide
 Q=Build/Guide/qual
-P=Build/Guide/PAL/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r3
-N=Build/Guide/NTSC/FlimbosQuest-Ultimate-Krill-NTSC-NewMenu-r3
+P=Build/Guide/PAL/FlimbosQuest-Ultimate-Krill-PAL-NewMenu-r4
+N=Build/Guide/NTSC/FlimbosQuest-Ultimate-Krill-NTSC-NewMenu-r4
 KP="--build-folder Build/Guide/Krill-PAL --video pal"; KN="--build-folder Build/Guide/Krill-NTSC --video ntsc"
 mkdir -p $Q
 run() { n=$1; s=$2; o=$3; shift 3
