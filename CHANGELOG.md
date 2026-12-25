@@ -3,6 +3,13 @@
 Newest first. Older disks (Bitfire editions, NewMenu up to r3, tester packs) are in the
 Git history.
 
+## Tests (2026-12-25, disks unchanged)
+
+New `TrainerMenu/test_playthrough.py`: a complete playthrough of r4 in one hidden VICE
+run, without snapshots. In all seven worlds it switches SPACE, C=, F1, F3, F5 and F7
+off and on, finishes the word with RETURN and leaves with left arrow; after world 7 the
+closing story screen comes up. Passed on PAL and NTSC, D64 (1541) and D81 (1581).
+
 ## NewMenu-r4 (2026-12-24): keys as in the other cracks
 
 r4 moves the two letter keys of the in-game trainer to keys that are easier to find:

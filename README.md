@@ -72,7 +72,10 @@ Only release pages on CSDb were compared; no foreign code was read.
 Hidden VICE 3.10, PAL and NTSC, 1541 and 1581: boot, menu, story and return, game start
 with and without trainers, the KERNAL fallback, every guide page with stick and keys,
 RETURN, SPACE and ← in the game, the word key in several worlds and with trainers off.
-Not tested: real hardware, a complete playthrough.
+A complete playthrough (`python TrainerMenu/test_playthrough.py pal|ntsc d64|d81`) plays
+all seven worlds in one run, switches all six trainer keys off and on in every world,
+finishes each word with RETURN, leaves with ← and reaches the closing story screen.
+Not tested: real hardware.
 
 ## Building
 
