@@ -124,5 +124,4 @@ Player documentation as text: [`README.txt`](README.txt) and `Docs/GAME-GUIDE.tx
 - Packer: Dali 0.3.5 by Tobias Bindhammer, based on Salvador by Emmanuel Marty.
 - Third-party tools keep their own licenses under `tools/vendor/`.
 
-This repository grants no license for the original game. It is a preservation and
-hobby project.
+Our own code (crack, loader glue, trainers, menu, guide, fixes, build and test tools) is under the MIT license, see [LICENSE](LICENSE). It does not cover the original game, its graphics, music and data, or the third-party tools, which keep their own rights. This is a preservation and hobby project.
