@@ -77,6 +77,8 @@ all seven worlds in one run, switches all six trainer keys off and on in every w
 finishes each word with RETURN, leaves with ← and reaches the closing story screen.
 Not tested: real hardware.
 
+A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
+
 ## Building
 
 ```bat
