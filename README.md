@@ -77,6 +77,9 @@ all seven worlds in one run, switches all six trainer keys off and on in every w
 finishes each word with RETURN, leaves with ← and reaches the closing story screen.
 Not tested: real hardware.
 
+Also checked in VICE: loading from the bus-level file system device (an SD2IEC stand-in)
+with the KERNAL fallback, a second drive on the bus and booting from drive 9.
+
 A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
 
 ## Building
